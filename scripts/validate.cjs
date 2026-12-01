@@ -13,7 +13,9 @@ for(const [key,entry] of Object.entries(manifest.catalogs)) {
  if(source==='lidl') {
    const {finalCatalogTitle}=require('./update-lidl.cjs');
    assert.ok(catalog.pipelineVersion>=5);
-   assert.ok(catalog.offers.every(o=>finalCatalogTitle(o.productName)));
+   // Titles from lidl.cz structured tiles are exact; the PDF title gate does not apply.
+   assert.ok(catalog.offers.every(o=>o.verification==='lidl-web'||finalCatalogTitle(o.productName)));
+   assert.ok(catalog.offers.every(o=>o.verification!=='lidl-web'||(o.sourceUrl.startsWith('https://www.lidl.cz/p/')&&/^https:\/\/assets\.leaflets\.schwarz\//.test(o.flyerUrl||''))));
    assert.ok(catalog.offers.every(o=>!o.imageUrl||o.imageUrl.startsWith('https://imgproxy-retcat.assets.schwarz/')));
  }
 }

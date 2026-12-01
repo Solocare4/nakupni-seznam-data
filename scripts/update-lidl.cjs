@@ -938,6 +938,34 @@ function stripInternalOfferFields(offer) {
   const { __pageNo, __pdfWidth, __pdfHeight, __crop, ...publicOffer } = offer;
   return publicOffer;
 }
+async function collectWebNonFood(flyers) {
+  const web = require('./lidl-web-nonfood.cjs');
+  const today = todayPrague();
+  const horizon = new Date(`${today}T12:00:00Z`); horizon.setUTCDate(horizon.getUTCDate() + 7);
+  const limit = horizon.toISOString().slice(0, 10);
+  const leaflets = flyers.filter((item) => /spotrebni zbozi/.test(normal(`${item.name ?? ''} ${item.title ?? ''}`))
+    && dateValue(item, true) && dateValue(item, true) <= limit && dateValue(item, false) >= today
+    && /^https:\/\/assets\.leaflets\.schwarz\//.test(clean(item.pdfUrl || '')));
+  if (!leaflets.length) return { offers: [], rejected: 0, issues: [] };
+  const crawl = await web.crawlTiles(fetchText);
+  const offers = [], issues = [];
+  let rejected = 0;
+  for (const leaflet of leaflets) {
+    try {
+      const pdf = await getPdfjsLib().getDocument({ data: await fetchBuffer(clean(leaflet.pdfUrl)), disableFontFace: true }).promise;
+      const pages = [];
+      try { for (let number = 1; number <= pdf.numPages; number++) pages.push({ number, text: (await (await pdf.getPage(number)).getTextContent()).items.map((item) => item.str ?? '').join(' ') }); }
+      finally { await pdf.destroy(); }
+      const result = web.webOffers(crawl.tiles, { validFrom: dateValue(leaflet, true), validTo: dateValue(leaflet, false), pdfUrl: clean(leaflet.pdfUrl), pages });
+      offers.push(...result.offers);
+      rejected += result.rejected.length;
+    } catch (error) {
+      issues.push({ id: clean(leaflet.id), reason: `web-nonfood: ${error instanceof Error ? error.message : String(error)}` });
+    }
+  }
+  return { offers, rejected, issues };
+}
+
 async function main() {
   const overview = await fetchJson(OVERVIEW_URL);
   const flyers = walkFlyers(overview);
@@ -989,6 +1017,17 @@ async function main() {
   const cleanedOffers = extracted.offers
     .filter((offer)=>finalCatalogTitle(offer.productName))
     .map(stripInternalOfferFields);
+  // Non-food: structured lidl.cz tiles verified against the national leaflet.
+  try {
+    const web = await collectWebNonFood(flyers);
+    const known = new Set(cleanedOffers.map((offer) => `${normal(offer.productName)}|${offer.price}`));
+    for (const offer of web.offers) if (!known.has(`${normal(offer.productName)}|${offer.price}`)) cleanedOffers.push(offer);
+    publicationIssues.push(...web.issues);
+    console.log(`[LIDL-DATA] webNonFood offers=${web.offers.length} notInLeaflet=${web.rejected}`);
+  } catch (error) {
+    publicationIssues.push({ id: 'lidl-web-nonfood', reason: error instanceof Error ? error.message : String(error) });
+    console.warn(`[LIDL-DATA] webNonFood error=${error instanceof Error ? error.message : String(error)}`);
+  }
   const catalog = {
     version: 1,
     pipelineVersion: 5,
