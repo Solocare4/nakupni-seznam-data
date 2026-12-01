@@ -17,6 +17,10 @@ const billaBranches=[{id:'billa-82-1',retailer:'Billa',city:'Benešov'},{id:'bil
 assert.deepEqual(billaCoverage([{flyerUrl:'https://view.publitas.com/1/2/pdfs/test.pdf#page=1'}],billaPage,storesPage,billaBranches)[0].applicableBranchIds,['billa-82-1']);
 assert.deepEqual(billaCoverage([{flyerUrl:'https://view.publitas.com/1/2/pdfs/other.pdf#page=1'}],billaPage,storesPage,billaBranches)[0].applicableBranchIds,[]);
 assert.throws(()=>billaCoverage([],page([]),storesPage,billaBranches));
+// Current and next leaflet each carry the rule: identical lists are fine, differing ones are ambiguous.
+const rule='Leták neplatí pro prodejny: BILLA Viva; BILLA Stop &amp; Shop; Praha: Radimova';
+assert.deepEqual(billaCoverage([{flyerUrl:'https://view.publitas.com/1/2/pdfs/test.pdf#page=1'}],page([rule,rule,'https://view.publitas.com/1/2/pdfs/test.pdf']),storesPage,billaBranches)[0].applicableBranchIds,['billa-82-1']);
+assert.throws(()=>billaCoverage([],page([rule,rule.replace('Radimova','Tyršova'),'https://view.publitas.com/1/2/pdfs/test.pdf']),storesPage,billaBranches),/ambiguous/);
 console.log('OK: BILLA current PDF, regular branch and excluded city; missing rules fail closed');
 const {lidlCoverage,pennyCoverage}=require('./branch-coverage.cjs');
 const lidlOffer={flyerUrl:'https://assets.leaflets.schwarz/a.pdf#page=1',validFrom:'2026-09-10',validTo:'2026-09-13'};

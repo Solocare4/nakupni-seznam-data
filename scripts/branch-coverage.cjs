@@ -44,8 +44,11 @@ function billaExcludedStores(exceptions,stores){
 
 function billaCoverage(offers,html,storeHtml,branches){
  const values=nuxtValues(html),rules=values.filter(v=>typeof v==='string'&&v.includes('Leták neplatí pro prodejny:'));
- if(rules.length!==1)throw Error('BILLA exceptions missing or ambiguous');
- const terms=norm(rules[0]).replace(/^.*letak neplati pro prodejny:\s*/,'');
+ // With next week's leaflet published, the page carries one rule per leaflet.
+ // Identical store lists are unambiguous; differing ones still fail closed.
+ const ruleTerms=[...new Set(rules.map(rule=>norm(rule).replace(/^.*letak neplati pro prodejny:\s*/,'')))];
+ if(!rules.length||ruleTerms.length!==1)throw Error('BILLA exceptions missing or ambiguous');
+ const terms=ruleTerms[0];
  const exceptions=terms.split(';').map(s=>s.trim()).filter(Boolean);
  if(exceptions.length<3||!exceptions.some(s=>s.includes('billa viva'))||!exceptions.some(s=>s.includes('stop')))throw Error('BILLA exception format changed');
  const stores=nuxtValues(storeHtml);
