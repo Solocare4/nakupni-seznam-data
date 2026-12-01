@@ -133,7 +133,7 @@ function extractPage(page, dates, publication, audit) {
     offers.push({id:`albert-${publication}-${key}`,productKey:`albert-${key}`,retailer:'Albert',productName:block.name,
       category:'pantry',subcategory:'',price:values[0],...pack,...(pack.packageQuantityUnknown?{quantity:1,unit:'ks'}:{}),...productDates,source:'albert',
       sourceUrl:`https://letaky.albert.cz/${publication}/page/${page.number}`,
-      storeName:publication.includes('hm_')?'Albert hypermarket · celostátní leták':'Albert supermarket · celostátní leták',
+      storeName:`${publication.includes('hm_')?'Albert hypermarket':'Albert supermarket'} · ${/_katalog/.test(publication)?'katalog':/_letak_/.test(publication)?'místní leták':'celostátní leták'}`,
       description:'Cena bez aplikace ověřená podle polohy v PDF a uvedeného balení. Nabídka platí pro uvedený formát prodejny.',
       verification:'pdf-layout-v1'});
     record(block,'accepted');

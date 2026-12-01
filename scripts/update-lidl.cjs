@@ -97,7 +97,9 @@ async function fetchBuffer(url) {
     try {
       if (attempt > 1) console.log(`[LIDL-DATA] pdfRetry attempt=${attempt}/${maxAttempts}`);
       const bytes = await downloadBufferHttps(url);
-      if (bytes.length < 1024 * 1024) throw new Error(`Downloaded PDF is suspiciously small (${bytes.length} bytes)`);
+      // Small brochures (e.g. weekly hits) are legitimately under 1 MB; detect truncation by the PDF trailer instead.
+      if (bytes.length < 64 * 1024) throw new Error(`Downloaded PDF is suspiciously small (${bytes.length} bytes)`);
+      if (Buffer.from(bytes.subarray(0, 5)).toString('latin1') !== '%PDF-' || !Buffer.from(bytes.subarray(-2048)).toString('latin1').includes('%%EOF')) throw new Error('Downloaded PDF is incomplete');
       return bytes;
     } catch (error) {
       lastError = error;
@@ -270,6 +272,22 @@ function chooseWeekly(flyers) {
       return /akcni letak/.test(text) && !/spotrebni|brozur|hity tydne/.test(text) && (!start || start <= today) && (!end || end >= today);
     })
     .sort((a, b) => dateValue(b, true).localeCompare(dateValue(a, true)))[0] || null;
+}
+// Every regular leaflet valid today or starting within the next week:
+// Monday, Thursday and weekend leaflets.
+function chooseActive(flyers, today = todayPrague()) {
+  const horizon = new Date(`${today}T12:00:00Z`); horizon.setUTCDate(horizon.getUTCDate() + 7);
+  const limit = horizon.toISOString().slice(0, 10);
+  return flyers
+    .filter((item) => {
+      const start = dateValue(item, true); const end = dateValue(item, false);
+      // Only regular leaflets: the layout parser yields unreliable titles/packs
+      // for non-food, weekly-hits and seasonal brochures (reviewed separately).
+      const text = normal(`${item.name ?? ''} ${item.title ?? ''}`);
+      if (!/akcni letak/.test(text) || /spotrebni|brozur|hity tydne|online/.test(text)) return false;
+      return start && end && start <= limit && end >= today && /^https:\/\/assets\.leaflets\.schwarz\//.test(clean(item.pdfUrl || item.hiResPdfUrl || '')) ;
+    })
+    .sort((a, b) => dateValue(a, true).localeCompare(dateValue(b, true)) || clean(a.id).localeCompare(clean(b.id)));
 }
 function categoryFor(name) {
   const v = normal(name);
@@ -768,23 +786,25 @@ async function extractPdfOffers(pdfBytes, flyer, sourceUrl) {
     const prices = priceCandidates(lines, items);
     let pageAccepted = 0;
     const pageSamples = [];
+    const rejected = [];
+    const reject = (reason, name) => { rejected.push({ reason, name: clean(name || '').slice(0, 80) }); };
 
     for (const candidate of prices) {
       const packInfo = choosePackInfo(candidate.line, lines);
       const nameBlock = chooseNameBlock(candidate.line, packInfo, lines, prices);
-      if (!nameBlock) continue;
+      if (!nameBlock) { reject('no-title'); continue; }
       const name = clean(nameBlock.title).slice(0, 140);
-      if (!relevantName(name) || titleQuality(name) < 2) continue;
-      if (/\bv libovolne kombinaci\b/i.test(normal(name))) continue;
+      if (!relevantName(name) || titleQuality(name) < 2) { reject(relevantName(name) ? 'weak-title' : 'irrelevant-title', name); continue; }
+      if (/\bv libovolne kombinaci\b/i.test(normal(name))) { reject('any-combination', name); continue; }
       // U balených výrobků musí být název dostatečně identifikovatelný. Samotné
       // „Kokosová tyčinka“ nebo „světlý ležák, retro edice“ bez značky raději
       // vynecháme; ovoce/zelenina a pečivo mohou být přirozeně neznačkové.
       // Slabý/brand-only název zatím ponecháme jako kandidáta: HTML enrichment
       // ho může bezpečně nahradit přesným názvem a obrázkem. Neobohacené slabé
       // názvy se odfiltrují až před zápisem finálního katalogu.
-      if (!packInfo) continue; // Missing pack is uncertainty, not one piece.
+      if (!packInfo) { reject('no-pack', name); continue; } // Missing pack is uncertainty, not one piece.
       const near = lines.filter(l => Math.abs(l.y - candidate.line.y) < 125 && inPriceColumn(candidate.line, l)).map(l => l.text).join(' ');
-      if (/lidl plus|kupon|pri nakupu|pri koupi|max\.?\s*\d+|\d+\s*\+\s*\d+/i.test(normal(near))) continue;
+      if (/lidl plus|kupon|pri nakupu|pri koupi|max\.?\s*\d+|\d+\s*\+\s*\d+/i.test(normal(near))) { reject('condition', name); continue; }
       const pkg = packInfo.pack;
       const oldPrice = findOldPrice(candidate.line, candidate.price, lines);
       const unitPrice = findUnitPrice(candidate.line, lines);
@@ -829,7 +849,7 @@ async function extractPdfOffers(pdfBytes, flyer, sourceUrl) {
       pageAccepted++;
       if (pageSamples.length < 6) pageSamples.push({ name, price: candidate.price, pack: pkg, oldPrice, unitPrice, confidence: candidate.confidence });
     }
-    debug.push({ page: pageNo, textItems: items.length, lines: lines.length, priceCandidates: prices.length, accepted: pageAccepted, samples: pageSamples });
+    debug.push({ page: pageNo, textItems: items.length, lines: lines.length, priceCandidates: prices.length, accepted: pageAccepted, samples: pageSamples, rejected });
     console.log(`[LIDL-DATA] page=${pageNo}/${pdf.numPages} items=${items.length} prices=${prices.length} accepted=${pageAccepted}`);
     if (pageNo <= 5 && pageSamples.length) console.log(`[LIDL-DATA] acceptedSamples page=${pageNo} ${pageSamples.map((s)=>`${s.name} => ${s.price.toFixed(2)} Kč / ${s.pack.quantity} ${s.pack.unit}`).join(' ; ')}`);
     if (pageNo <= 3 && prices.length) console.log(`[LIDL-DATA] priceSamples page=${pageNo} ${prices.slice(0,8).map(p=>`${p.price.toFixed(2)}:${p.confidence}:${p.parts.join('|')}`).join(' ; ')}`);
@@ -921,25 +941,48 @@ function stripInternalOfferFields(offer) {
 async function main() {
   const overview = await fetchJson(OVERVIEW_URL);
   const flyers = walkFlyers(overview);
+  const reviewedIds = new Set(require('./lidl-reviewed-publications.json').map((review) => review.id));
   const weekly = chooseWeekly(flyers);
-  if (!weekly) throw new Error('Lidl: aktivní potravinový leták nebyl nalezen.');
-  const id = clean(weekly.id);
-  console.log(`[LIDL-DATA] selected id=${id} name=${clean(weekly.name)} title=${clean(weekly.title)} start=${dateValue(weekly,true)} end=${dateValue(weekly,false)}`);
-
-  const detail = await fetchJson(DETAIL_URL(id));
-  const flyer = object(detail.flyer || detail);
-  const pdfUrl = clean(flyer.pdfUrl || flyer.hiResPdfUrl);
-  if (!/^https:\/\/assets\.leaflets\.schwarz\//.test(pdfUrl)) throw new Error('Lidl: detail neobsahuje bezpečný PDF odkaz.');
-  console.log(`[LIDL-DATA] pdf=${pdfUrl}`);
-  const bytes = await fetchBuffer(pdfUrl);
-  console.log(`[LIDL-DATA] pdfBytes=${bytes.length}`);
-
+  const selected = chooseActive(flyers).filter((item) => !reviewedIds.has(clean(item.id)));
+  if (weekly && !selected.some((item) => item.id === weekly.id)) selected.unshift(weekly);
+  if (!selected.length) throw new Error('Lidl: aktivní leták nebyl nalezen.');
   const sourceUrl = 'https://www.lidl.cz/c/akcni-letak/s10008644';
-  const extracted = await extractPdfOffers(bytes, weekly, sourceUrl);
+  const extracted = { offers: [], debug: [], pages: 0 };
+  const publications = [];
+  const publicationIssues = [];
+  const offerKeys = new Set();
+  for (const publication of selected) {
+    const id = clean(publication.id);
+    console.log(`[LIDL-DATA] selected id=${id} name=${clean(publication.name)} title=${clean(publication.title)} start=${dateValue(publication,true)} end=${dateValue(publication,false)}`);
+    try {
+      const detail = await fetchJson(DETAIL_URL(id));
+      const flyer = object(detail.flyer || detail);
+      const pdfUrl = clean(flyer.pdfUrl || flyer.hiResPdfUrl);
+      if (!/^https:\/\/assets\.leaflets\.schwarz\//.test(pdfUrl)) throw new Error('detail neobsahuje bezpečný PDF odkaz');
+      const bytes = await fetchBuffer(pdfUrl);
+      console.log(`[LIDL-DATA] pdf=${pdfUrl} bytes=${bytes.length}`);
+      const result = await extractPdfOffers(bytes, publication, sourceUrl);
+      await attachFlyerCropImages(result.offers, Array.isArray(flyer.pages)?flyer.pages:[]);
+      let added = 0;
+      for (const offer of result.offers) {
+        offer.flyerUrl = `${pdfUrl}#page=${offer.__pageNo}`;
+        const key = `${offer.id}|${offer.validTo}`;
+        if (offerKeys.has(key)) continue;
+        offerKeys.add(key); extracted.offers.push(offer); added++;
+      }
+      extracted.debug.push({ id, pages: result.debug });
+      extracted.pages += result.pages;
+      publications.push({ id, title: clean(publication.title || publication.name), validFrom: dateValue(publication,true), validTo: dateValue(publication,false), pdfUrl, pages: result.pages, offers: added });
+      console.log(`[LIDL-DATA] publication id=${id} pages=${result.pages} offers=${added}`);
+    } catch (error) {
+      // One broken brochure must not discard the other publications.
+      publicationIssues.push({ id, reason: error instanceof Error ? error.message : String(error) });
+      console.warn(`[LIDL-DATA] publication id=${id} error=${error instanceof Error ? error.message : String(error)}`);
+    }
+  }
+  if (weekly && !publications.some((item) => item.id === clean(weekly.id))) throw new Error('Lidl: hlavní akční leták se nepodařilo zpracovat.');
   let htmlProducts=[];
   try { htmlProducts=await collectHtmlEnrichment(); enrichOffersFromHtml(extracted.offers,htmlProducts); } catch (error) { console.log(`[LIDL-DATA] htmlEnrichment error=${error instanceof Error?error.message:String(error)}`); }
-  await attachFlyerCropImages(extracted.offers, Array.isArray(flyer.pages)?flyer.pages:[]);
-  for (const offer of extracted.offers) offer.flyerUrl = `${pdfUrl}#page=${offer.__pageNo}`;
   const supplemental = await require('./lidl-reviewed-publications.cjs').collectReviewedPublications(flyers, fetchBuffer, todayPrague());
   extracted.offers.push(...supplemental.offers);
   for (const issue of supplemental.issues) console.warn('[LIDL-REVIEW]', JSON.stringify(issue));
@@ -949,7 +992,8 @@ async function main() {
   const catalog = {
     version: 1,
     pipelineVersion: 5,
-    publicationIssues: supplemental.issues,
+    publications,
+    publicationIssues: [...publicationIssues, ...supplemental.issues],
     source: 'lidl',
     fetchedAt: new Date().toISOString(),
     scope: 'CZ',
@@ -960,7 +1004,7 @@ async function main() {
 
   fs.mkdirSync(path.dirname(OUTPUT_FILE), { recursive: true });
   fs.writeFileSync(OUTPUT_FILE, JSON.stringify(catalog, null, 2) + '\n');
-  fs.writeFileSync(DEBUG_FILE, JSON.stringify({ selected: { id, name: weekly.name, title: weekly.title, validFrom: dateValue(weekly,true), validTo: dateValue(weekly,false), pdfUrl }, pages: extracted.pages, offers: catalog.offers.length, diagnostics: extracted.debug }, null, 2) + '\n');
+  fs.writeFileSync(DEBUG_FILE, JSON.stringify({ selected: publications, pages: extracted.pages, offers: catalog.offers.length, diagnostics: extracted.debug }, null, 2) + '\n');
 
   // Při lokálním vývoji máme datový projekt a mobilní aplikaci jako sourozence.
   // Po úspěšném vygenerování proto čerstvý Lidl katalog rovnou synchronizujeme
@@ -987,7 +1031,7 @@ if (require.main === module) {
   });
 }
 
-module.exports = { pageValidity,
+module.exports = { extractPdfOffers, pageValidity, chooseActive, chooseWeekly,
   clean, normal, groupLines, chooseNameBlock, normalizeCandidateTitle, composeTitleLines, ambiguousCandidateTitle,
   parsePack, priceCandidates, relevantName, titleQuality,
   isPromoOrLegalText, isMeasurementOnlyText, isTechnicalOrCampaignTitle, finalCatalogTitle, hasBrandSignal, isWeakPackagedTitle, isBrandOnlyTitle,

@@ -11,10 +11,8 @@ function albertCoverage(offers, data, branches) {
 }
 async function enrichAlbert(source,offers,branches){
  if(source!=='albert')return offers;
- const query='query {hypermarket:getLeaflets(locationType:"HYPERMARKET" onlyDefault:false){leaflets{viewUrl validityStartDateFormatted validityEndDateFormatted stores{localizedName}}}supermarket:getLeaflets(locationType:"SUPERMARKET" onlyDefault:false){leaflets{viewUrl validityStartDateFormatted validityEndDateFormatted stores{localizedName}}}}';
- const url=new URL('https://www.albert.cz/api/v1/');url.searchParams.set('query',query);
- const response=await fetch(url,{headers:{'Content-Type':'application/json'},signal:AbortSignal.timeout(30000)});if(!response.ok)throw Error('Albert coverage HTTP '+response.status);
- const body=await response.json();if(body.errors)throw Error('Albert coverage query failed');return albertCoverage(offers,body.data,branches);
+ // Same named query as publication discovery; anonymous queries are rejected.
+ return albertCoverage(offers,await require('./albert-publications.cjs').fetchAlbertOverview(),branches);
 }
 
 function nuxtValues(html){const m=html.match(/<script[^>]+id=["']__NUXT_DATA__["'][^>]*>([\s\S]*?)<\/script>/);if(!m)throw Error('Missing public page data');return JSON.parse(m[1]);}
@@ -96,9 +94,9 @@ enrich=async function(source,offers,branches){
  if(source==='lidl'){const r=await get('https://endpoints.leaflets.schwarz/v4/overview?client_locale=lidl%2Fcs-CZ&region_id=0&store_id=0');return lidlCoverage(offers,await r.json(),branches);}
  if(source==='penny'){
   const landing=await(await get('https://www.penny.cz/nabidky/letaky')).text();
-  const bases=[...new Set(offers.map(o=>o.sourceUrl?.match(/^https:\/\/files\.rewe\.co\.at\/PennyIntLeaflet\/CZ\/\d{2}_\d{2}_\d{4}(?:_[a-z0-9]+)?\//i)?.[0]).filter(Boolean))];
+  const bases=[...new Set(offers.map(o=>o.sourceUrl?.match(/^https:\/\/files\.rewe\.co\.at\/PennyIntLeaflet\/CZ\/\d{2}_\d{2}_\d{4}(?:_[a-z0-9_]+)?\//i)?.[0]).filter(Boolean))];
   let result=offers.map(o=>({...o,applicableBranchIds:[],branchVerificationUrl:'https://www.penny.cz/nabidky/letaky'}));
-  for(const base of bases){if(!landing.replace(/\\u002F/g,'/').includes(base))continue;
+  for(const base of bases){if(!landing.replace(/\\u002F/g,'/').includes(base.slice(0,-1)))continue; // penny.cz may omit the trailing slash
    const root=await(await get(base)).text();const nums=[...root.matchAll(/href=["'](?:\.\/)?(\d+)\/["']/g)].map(m=>+m[1]);const max=Math.max(...nums);
    if(!Number.isInteger(max)||max<2||max>100)throw Error('PENNY page count unavailable');
    const pages={};for(let start=1;start<=max;start+=5)await Promise.all(Array.from({length:Math.min(5,max-start+1)},(_,n)=>start+n).map(async n=>{pages[n]=await(await get(base+n+'/')).text()}));

@@ -187,28 +187,25 @@ async function fetchBuffer(
   }
 }
 
-async function currentLeafletRoot() {
-  const html =
-    decodeHtml(
-      await fetchText(
-        PENNY_LEAFLETS_URL
-      )
-    );
+// penny.cz lists several publications (weekly leaflet, next week's leaflet,
+// seasonal catalogues). Return each one valid today or starting within a week,
+// the regular current leaflet first.
+async function currentLeafletRoots() {
+  const html = decodeHtml(await fetchText(PENNY_LEAFLETS_URL));
+  return selectLeafletRoots(html);
+}
 
-  const match =
-    html.match(
-      /https:\/\/files\.rewe\.co\.at\/PennyIntLeaflet\/CZ\/([^"'<>\\\s/]+)\/?/i
-    );
-
-  if (!match) {
-    throw new Error(
-      'Aktuální PENNY leták nebyl nalezen.'
-    );
-  }
-
-  return (
-    `https://files.rewe.co.at/PennyIntLeaflet/CZ/${match[1]}/`
-  );
+function selectLeafletRoots(html, today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Prague', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date())) {
+  const horizon = new Date(`${today}T12:00:00Z`);
+  horizon.setUTCDate(horizon.getUTCDate() + 7);
+  const limit = toIsoDate(horizon);
+  const roots = [...new Set([...decodeHtml(html).matchAll(/https:\/\/files\.rewe\.co\.at\/PennyIntLeaflet\/CZ\/([^"'<>\\\s/]+)\/?/gi)].map(match => `https://files.rewe.co.at/PennyIntLeaflet/CZ/${match[1]}/`))];
+  const candidates = roots.flatMap(root => { try { return [{ root, ...parseGlobalValidity(root) }]; } catch { return []; } })
+    .filter(c => c.validFrom <= limit && c.validTo >= today);
+  const seasonal = root => /katalog/i.test(root);
+  const current = candidates.filter(c => c.validFrom <= today && !seasonal(c.root)).sort((a, b) => b.validFrom.localeCompare(a.validFrom));
+  if (!current.length) throw new Error('PENNY: na oficiální stránce zatím není leták platný pro dnešní den. Staré ani budoucí ceny nepublikujeme jako aktuální.');
+  return [current[0], ...candidates.filter(c => c.root !== current[0].root).sort((a, b) => a.validFrom.localeCompare(b.validFrom))];
 }
 
 function toIsoDate(
@@ -227,7 +224,7 @@ function parseGlobalValidity(
 ) {
   const match =
     root.match(
-      /\/CZ\/(\d{2})_(\d{2})_(\d{4})(?:_[a-z0-9]+)?\/$/i
+      /\/CZ\/(\d{2})_(\d{2})_(\d{4})(?:_[a-z0-9_]+)?\/?$/i
     );
 
   if (!match) {
@@ -2430,89 +2427,88 @@ async function main() {
     '========================'
   );
 
-  const root =
-    await currentLeafletRoot();
+  const publications = await currentLeafletRoots();
+  const processed = [];
+  const issues = [];
+  const pageResults = [];
+  const allOffers = [];
+  for (const [index, publication] of publications.entries()) {
+    const root = publication.root;
+    const globalValidity = { validFrom: publication.validFrom, validTo: publication.validTo, year: publication.year };
+    console.log('Leták: ' + root);
+    console.log('Základní platnost: ' + globalValidity.validFrom + ' až ' + globalValidity.validTo);
+    console.log('');
+    const pagesBefore = pageResults.length, offersBefore = allOffers.length;
+    try {
+      const overview = await fetchText(root);
+      const pageNumbers = [...overview.matchAll(/href=["'](?:\.\/)?(\d+)\/["']/g)].map(m => Number(m[1]));
+      const lastPage = Math.max(...pageNumbers);
+      if (!Number.isInteger(lastPage) || lastPage < 2 || lastPage > LAST_PAGE) throw new Error('Nelze ověřit počet stránek PENNY letáku.');
+        for (
+          let pageNumber =
+            FIRST_PAGE;
+          pageNumber <=
+            lastPage;
+          pageNumber++
+        ) {
+          const result =
+            await processPage(
+              root,
+              pageNumber,
+              globalValidity
+            );
 
-  const globalValidity =
-    parseGlobalValidity(
-      root
-    );
+          if (!result) throw new Error(`Chybí stránka ${pageNumber} z ${lastPage}; neúplný PENNY katalog nebyl uložen.`);
 
-  console.log(
-    `Leták: ${root}`
-  );
+          pageResults.push(
+            result
+          );
 
-  console.log(
-    `Základní platnost: ${globalValidity.validFrom} až ${globalValidity.validTo}`
-  );
+          allOffers.push(
+            ...result.offers
+          );
 
-  console.log('');
+          const s =
+            result.stats;
 
-  const pageResults =
-    [];
-
-  const allOffers =
-    [];
-
-  const overview = await fetchText(root);
-  const pageNumbers = [...overview.matchAll(/href=["'](?:\.\/)?(\d+)\/["']/g)].map(m => Number(m[1]));
-  const lastPage = Math.max(...pageNumbers);
-  if (!Number.isInteger(lastPage) || lastPage < 2 || lastPage > LAST_PAGE) throw new Error('Nelze ověřit počet stránek PENNY letáku.');
-
-  for (
-    let pageNumber =
-      FIRST_PAGE;
-    pageNumber <=
-      lastPage;
-    pageNumber++
-  ) {
-    const result =
-      await processPage(
-        root,
-        pageNumber,
-        globalValidity
-      );
-
-    if (!result) throw new Error(`Chybí stránka ${pageNumber} z ${lastPage}; neúplný PENNY katalog nebyl uložen.`);
-
-    pageResults.push(
-      result
-    );
-
-    allOffers.push(
-      ...result.offers
-    );
-
-    const s =
-      result.stats;
-
-    console.log(
-      `Strana ${String(
-        pageNumber
-      ).padStart(
-        2
-      )} | +${String(
-        s.accepted
-      ).padStart(
-        2
-      )} | ` +
-        `bez výpočtu ${String(
-          s.unresolved
-        ).padStart(
-          2
-        )} | ` +
-        `podezřelé ${String(
-          s.suspicious
-        ).padStart(
-          2
-        )} | ` +
-        `podmíněné ${String(
-          s.conditionalSkipped
-        ).padStart(
-          2
-        )}`
-    );
+          console.log(
+            `Strana ${String(
+              pageNumber
+            ).padStart(
+              2
+            )} | +${String(
+              s.accepted
+            ).padStart(
+              2
+            )} | ` +
+              `bez výpočtu ${String(
+                s.unresolved
+              ).padStart(
+                2
+              )} | ` +
+              `podezřelé ${String(
+                s.suspicious
+              ).padStart(
+                2
+              )} | ` +
+              `podmíněné ${String(
+                s.conditionalSkipped
+              ).padStart(
+                2
+              )}`
+          );
+        }
+      for (const page of pageResults.slice(pagesBefore)) page.root = root;
+      processed.push({ root, validFrom: globalValidity.validFrom, validTo: globalValidity.validTo, expectedPages: lastPage });
+    } catch (error) {
+      // The current weekly leaflet is mandatory; extra publications are best effort.
+      if (index === 0) throw error;
+      pageResults.length = pagesBefore; allOffers.length = offersBefore;
+      issues.push({ root, reason: error instanceof Error ? error.message : String(error) });
+      console.warn('PENNY: publikaci ' + root + ' se nepodařilo zpracovat: ' + (error instanceof Error ? error.message : error));
+    }
   }
+  const root = processed[0].root;
 
   const offers =
     deduplicate(
@@ -2583,17 +2579,23 @@ async function main() {
     leafletUrl:
       root,
 
+    leafletUrls:
+      processed.map(item => item.root),
+
+    publicationIssues:
+      issues,
+
     validFrom:
-      globalValidity.validFrom,
+      processed.map(item => item.validFrom).sort()[0],
 
     validTo:
-      globalValidity.validTo,
+      processed.map(item => item.validTo).sort().at(-1),
 
     verification:
       'unit-price-arithmetic',
 
     offers,
-    coverage: { expectedPages: lastPage, processedPages: pageResults.length, pages: pageResults.map(p => ({page:p.pageNumber,...p.stats,rejected:p.rejected ?? []})) },
+    coverage: { expectedPages: processed.reduce((sum, item) => sum + item.expectedPages, 0), processedPages: pageResults.length, publications: processed, publicationIssues: issues, pages: pageResults.map(p => ({page:p.pageNumber,leaflet:p.root,...p.stats,rejected:p.rejected ?? []})) },
   };
 
   fs.mkdirSync(
@@ -2728,4 +2730,4 @@ if (require.main === module) main().catch(
       1;
   }
 );
-module.exports = { parseGlobalValidity, parsePageValidity, unitInfo, invalidOfferName, unsafeCondition, locateTitles, productBlocks };
+module.exports = { selectLeafletRoots, parseGlobalValidity, parsePageValidity, unitInfo, invalidOfferName, unsafeCondition, locateTitles, productBlocks };

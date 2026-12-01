@@ -1,0 +1,46 @@
+// Publication discovery regressions (12/2026): every current leaflet must be found.
+const assert = require('node:assert/strict');
+
+// PENNY lists the weekly leaflet, next week's leaflet and seasonal catalogues
+// with suffixed folder names; the first match on the page used to be taken.
+const penny = require('./update-penny.cjs');
+const pennyHtml = ['25_11_2026_katalog_vanoce/', '25_11_2026_kvod/', '02_12_2026_cp', '11_11_2026/', '16_12_2026/']
+  .map(root => `"https://files.rewe.co.at/PennyIntLeaflet/CZ/${root}"`).join(' ');
+const roots = penny.selectLeafletRoots(pennyHtml, '2026-12-01');
+assert.deepEqual(roots.map(r => r.root.split('/CZ/')[1]), ['25_11_2026_kvod/', '25_11_2026_katalog_vanoce/', '02_12_2026_cp/']);
+assert.equal(penny.parseGlobalValidity('https://files.rewe.co.at/PennyIntLeaflet/CZ/25_11_2026_katalog_vanoce/').validTo, '2026-12-01');
+assert.throws(() => penny.selectLeafletRoots('"https://files.rewe.co.at/PennyIntLeaflet/CZ/25_11_2026_katalog_vanoce/"', '2026-12-01'), /platný pro dnešní den/);
+console.log('OK: PENNY weekly, upcoming and catalogue publications');
+
+// Lidl: Monday and Thursday leaflets, not brochures the layout parser misreads.
+const lidl = require('./update-lidl.cjs');
+const flyer = (id, name, from, to) => ({ id, name, title: '', offerStartDate: from, offerEndDate: to, pdfUrl: `https://assets.leaflets.schwarz/leaflets/pdfs/${id}/x.pdf` });
+const flyers = [
+  flyer('mon', 'Akční leták OD PONDĚLÍ', '2026-11-30', '2026-12-06'),
+  flyer('thu', 'Akční leták OD ČTVRTKA', '2026-12-03', '2026-12-06'),
+  flyer('next', 'Akční leták OD PONDĚLÍ', '2026-12-07', '2026-12-13'),
+  flyer('old', 'Akční leták OD PONDĚLÍ', '2026-11-23', '2026-11-29'),
+  flyer('far', 'Akční leták OD PONDĚLÍ', '2026-12-14', '2026-12-20'),
+  flyer('nonfood', 'Spotřební zboží', '2026-11-30', '2026-12-06'),
+  flyer('hits', 'Hity týdne se slevou až 50 %', '2026-11-30', '2026-12-06'),
+  flyer('online', 'Online magazín prosinec lidl.cz', '2026-11-30', '2026-12-13'),
+];
+assert.deepEqual(lidl.chooseActive(flyers, '2026-12-01').map(f => f.id), ['mon', 'thu', 'next']);
+console.log('OK: Lidl regular Monday/Thursday leaflets');
+
+// Albert: named GraphQL operation; regular leaflets first, catalogues and store variants kept.
+const albert = require('./albert-publications.cjs');
+const leaflet = (slug, from, to) => ({ viewUrl: `https://letaky.albert.cz/${slug}/`, validityStartDateFormatted: from, validityEndDateFormatted: to });
+const publications = albert.albertPublications({
+  hypermarket: { leaflets: [leaflet('49hm_akcni_katalog_deli', '02.12.2026', '03.01.2027'), leaflet('49hm_akcni_letak_melnik', '02.12.2026', '08.12.2026'), leaflet('49hm_akcni_letak', '02.12.2026', '08.12.2026')] },
+  supermarket: { leaflets: [leaflet('49sm_akcni_letak', '02.12.2026', '08.12.2026'), { viewUrl: 'https://www.albert.cz/jine' }] },
+});
+assert.deepEqual(publications.map(p => p.publication), ['49hm_akcni_letak', '49sm_akcni_letak', '49hm_akcni_katalog_deli', '49hm_akcni_letak_melnik']);
+assert.throws(() => albert.albertPublications({ hypermarket: { leaflets: [leaflet('49hm_akcni_katalog_deli', '02.12.2026', '03.01.2027')] }, supermarket: { leaflets: [] } }), /No regular/);
+const source = require('node:fs').readFileSync(require.resolve('./albert-publications.cjs'), 'utf8');
+assert.match(source, /X-Apollo-Operation-Name/);
+console.log('OK: Albert catalogues, store variants and named overview query');
+
+// pdf-reader must work with the PDF.js version pinned in package.json.
+require('./pdf-reader.cjs').getDocument({ data: new Uint8Array([37, 80, 68, 70]) }).promise
+  .then(() => assert.fail('invalid PDF accepted'), error => { assert.notEqual(error.code, 'ERR_MODULE_NOT_FOUND'); console.log('OK: PDF reader loads the installed PDF.js'); });
