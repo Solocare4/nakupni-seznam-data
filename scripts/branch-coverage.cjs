@@ -54,7 +54,11 @@ function billaCoverage(offers,html,storeHtml,branches){
  const excluded=billaExcludedStores(exceptions,regular);
  const ids=branches.filter(b=>b.retailer==='Billa'&&regular.some(s=>s.id===b.id)&&!excluded.has(b.id)).map(b=>b.id);
  const pdfs=values.filter(v=>typeof v==='string'&&/^https:\/\/view\.publitas\.com\/\d+\/\d+\/pdfs\//.test(v)).map(v=>v.split('?')[0]);
- return offers.map(o=>({...o,applicableBranchIds:pdfs.includes(o.flyerUrl?.split('#')[0])?ids:[],branchVerificationUrl:'https://www.billa.cz/letaky-billa/velky-letak-aktualni'}));
+ // The page may link a different PDF file of the same publication than the
+ // Publitas API returns, so also match the publication slug (offer ids end with it).
+ const slugs=[...new Set(values.filter(v=>typeof v==='string').flatMap(v=>[...v.matchAll(/https:\/\/view\.publitas\.com\/billa-cz\/((?:velky|maly)-letak-[a-z0-9-]+?)(?:\/|$)/g)].map(m=>m[1])))];
+ const listed=o=>pdfs.includes(o.flyerUrl?.split('#')[0])||slugs.some(slug=>o.id.endsWith('-'+slug));
+ return offers.map(o=>({...o,applicableBranchIds:listed(o)?ids:[],branchVerificationUrl:'https://www.billa.cz/letaky-billa/velky-letak-aktualni'}));
 }
 
 async function enrich(source,offers,branches){

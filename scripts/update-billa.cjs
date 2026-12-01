@@ -571,6 +571,24 @@ function conditionalText(text) {
   );
 }
 
+// Club-only discounts print the unit price twice: "100 g = 10,98 Kč s Klubem"
+// and "… bez Klubu". The headline price is the club price; accept it only when
+// the club unit price multiplied by the pack reproduces it.
+function clubUnitPrice(text) {
+  const match = String(text).replace(/\s+/g, ' ').match(/(\d+(?:[,.]\d+)?)\s*(g|kg|ml|l|ks)\s*=\s*(\d+[,.]\d{2})\s*Kč\s*s\s*Klubem/i);
+  if (!match || !/bez\s+Klubu/i.test(text)) return null;
+  return { basis: Number(match[1].replace(',', '.')), unit: match[2].toLowerCase(), price: Number(match[3].replace(',', '.')) };
+}
+
+function clubPriceMatches(club, pack, price) {
+  const factor = { g: ['g', 1], kg: ['g', 1000], ml: ['ml', 1], l: ['ml', 1000], ks: ['ks', 1] };
+  const [packBase, packScale] = factor[pack.unit] ?? [];
+  const [clubBase, clubScale] = factor[club.unit] ?? [];
+  if (!packBase || packBase !== clubBase || !(club.basis > 0)) return false;
+  const expected = club.price * (pack.quantity * packScale) / (club.basis * clubScale);
+  return Math.abs(expected - price) <= Math.max(0.1, price * 0.01);
+}
+
 function clubText(text) {
   return (
     /s\s+klubem/i.test(text) ||
@@ -1370,10 +1388,11 @@ async function main(options = {}) {
     const safetyText =
       candidate.safetyText;
 
+    const club =
+      clubText(safetyText) ? clubUnitPrice(safetyText) : null;
+
     if (
-      clubText(
-        safetyText
-      )
+      clubText(safetyText) && !club
     ) {
       clubSkipped++;
       continue;
@@ -1443,14 +1462,21 @@ async function main(options = {}) {
       continue;
     }
 
-    const offer =
-      createOffer(
+    if (club && !clubPriceMatches(club, pack, candidate.price)) {
+      clubSkipped++;
+      continue;
+    }
+
+    const offer = {
+      ...createOffer(
         candidate,
         title,
         pack,
         dates,
         regular
-      );
+      ),
+      ...(club ? { loyaltyOnly: true, loyaltyProgram: 'BILLA Klub' } : {}),
+    };
 
     const duplicateKey = [
       normal(
@@ -1510,7 +1536,7 @@ async function main(options = {}) {
     partial: false,
   };
 
-  if(options.returnOnly) return {...catalog, publicationText:publicationText.join(' '), publicationSlug:slug, offers:catalog.offers.map(o=>({...o,id:o.id+'-'+slug,sourceUrl:BILLA_PAGE,storeName:options.label||o.storeName,description:'Cena z letáku BILLA. Klubové a množstevně podmíněné ceny nejsou zahrnuty.'}))};
+  if(options.returnOnly) return {...catalog, publicationText:publicationText.join(' '), publicationSlug:slug, offers:catalog.offers.map(o=>({...o,id:o.id+'-'+slug,sourceUrl:BILLA_PAGE,storeName:options.label||o.storeName,description:o.loyaltyOnly?'Klubová cena z letáku BILLA, platí jen s BILLA Klubem. Bez klubu platí běžná cena.':'Cena z letáku BILLA. Množstevně podmíněné ceny nejsou zahrnuty.'}))};
 
   fs.mkdirSync(
     path.dirname(
@@ -1619,4 +1645,4 @@ if (require.main === module) main().catch(
     process.exitCode = 1;
   }
 );
-module.exports = { fetchPublication:main, selectPublicationSlug, selectUpcomingSlug, slugDates, repairTitle, plausibleTitle, conditionalText, clubText };
+module.exports = { clubUnitPrice, clubPriceMatches, fetchPublication:main, selectPublicationSlug, selectUpcomingSlug, slugDates, repairTitle, plausibleTitle, conditionalText, clubText };

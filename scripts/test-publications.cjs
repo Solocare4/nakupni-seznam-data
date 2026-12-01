@@ -56,3 +56,13 @@ assert.equal(billa.selectPublicationSlug(billaHtml, large, '2026-12-02'), 'velky
 assert.equal(billa.selectUpcomingSlug(billaHtml, large, '2026-12-02'), null);
 assert.throws(() => billa.selectPublicationSlug(billaHtml, large, '2026-12-20'), /nejednoznačný/);
 console.log('OK: BILLA current and next large leaflet');
+
+// BILLA club-only discounts: published as loyalty prices only when provable.
+const clubText = 'Hrozny révy vinné / balení, 500 g / 100 g = 10,98 Kč s Klubem/ / 13,98 Kč bez Klubu / -21% / běžná cena 69,90';
+const club = billa.clubUnitPrice(clubText);
+assert.deepEqual(club, { basis: 100, unit: 'g', price: 10.98 });
+assert.equal(billa.clubPriceMatches(club, { quantity: 500, unit: 'g' }, 54.9), true);
+assert.equal(billa.clubPriceMatches(club, { quantity: 500, unit: 'g' }, 69.9), false);
+assert.equal(billa.clubPriceMatches(club, { quantity: 1, unit: 'ks' }, 54.9), false);
+assert.equal(billa.clubUnitPrice('Šunka / 100 g = 10,98 Kč s Klubem'), null, 'needs the printed non-club price too');
+console.log('OK: BILLA club prices verified by printed unit price');
