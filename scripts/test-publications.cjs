@@ -44,3 +44,15 @@ console.log('OK: Albert catalogues, store variants and named overview query');
 // pdf-reader must work with the PDF.js version pinned in package.json.
 require('./pdf-reader.cjs').getDocument({ data: new Uint8Array([37, 80, 68, 70]) }).promise
   .then(() => assert.fail('invalid PDF accepted'), error => { assert.notEqual(error.code, 'ERR_MODULE_NOT_FOUND'); console.log('OK: PDF reader loads the installed PDF.js'); });
+
+// BILLA lists next week's leaflet next to the current one from about Friday.
+const billa = require('./update-billa.cjs');
+const billaHtml = ['velky-letak-25-11-1-12-2026', 'velky-letak-2-12-8-12-2026', 'maly-letak-25-11-1-12-2026']
+  .map(slug => `https://view.publitas.com/billa-cz/${slug}/page/1`).join(' ');
+const large = 'https://www.billa.cz/letaky-billa?tab=letaky-billa/velky-letak';
+assert.equal(billa.selectPublicationSlug(billaHtml, large, '2026-12-01'), 'velky-letak-25-11-1-12-2026');
+assert.equal(billa.selectUpcomingSlug(billaHtml, large, '2026-12-01'), 'velky-letak-2-12-8-12-2026');
+assert.equal(billa.selectPublicationSlug(billaHtml, large, '2026-12-02'), 'velky-letak-2-12-8-12-2026');
+assert.equal(billa.selectUpcomingSlug(billaHtml, large, '2026-12-02'), null);
+assert.throws(() => billa.selectPublicationSlug(billaHtml, large, '2026-12-20'), /nejednoznačný/);
+console.log('OK: BILLA current and next large leaflet');

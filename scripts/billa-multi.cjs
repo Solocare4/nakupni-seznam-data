@@ -15,8 +15,12 @@ async function fetchCatalog(){
  const smallHtml=await get(smallUrl);
  const large=await parser.fetchPublication({pageUrl:largeUrl,returnOnly:true});
  let offers=coverage.billaCoverage(large.offers,largeHtml,storesHtml,branches);
+ // Next week's large leaflet appears from about Friday; it must not block the current one.
+ let upcoming=null;
+ try { upcoming=await parser.fetchPublication({pageUrl:largeUrl,returnOnly:true,upcoming:true}); offers.push(...coverage.billaCoverage(upcoming.offers,largeHtml,storesHtml,branches)); }
+ catch(error){ console.warn('BILLA: next large leaflet: '+error.message); }
  const small=await parser.fetchPublication({pageUrl:smallUrl,returnOnly:true,minOffers:20,label:'BILLA · malý leták'});
- skipped+=(large.skipped??0)+(small.skipped??0);
+ skipped+=(large.skipped??0)+(small.skipped??0)+(upcoming?.skipped??0);
  const rule=values(smallHtml).find(v=>typeof v==='string'&&v.includes('Leták platí pro prodejny:'));
  if(!rule)throw Error('BILLA small leaflet scope missing');
  const terms=rule.replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/^.*letak plati pro prodejny:\s*/,'').trim().split(';').map(s=>s.trim().replace(/\.$/,''));
@@ -30,7 +34,7 @@ async function fetchCatalog(){
  const specials=await collectSpecials(links,stores,branches,options=>parser.fetchPublication(options));
  offers.push(...specials.offers);skipped+=specials.skipped;
  for(const issue of specials.issues)console.warn(`BILLA: ${issue.url}: ${issue.reason}`);
- return {version:1,pipelineVersion:2,source:'billa',storeId:'cz',fetchedAt:new Date().toISOString(),offers,skipped,partial:specials.skipped>0||specials.issues.length>0,publicationIssues:specials.issues,publications:[large,small].map(p=>({slug:p.publicationSlug,accepted:p.offers.length,skipped:p.skipped}))};
+ return {version:1,pipelineVersion:2,source:'billa',storeId:'cz',fetchedAt:new Date().toISOString(),offers,skipped,partial:specials.skipped>0||specials.issues.length>0,publicationIssues:specials.issues,publications:[large,upcoming,small].filter(Boolean).map(p=>({slug:p.publicationSlug,accepted:p.offers.length,skipped:p.skipped}))};
 }
 module.exports={fetchCatalog};
 

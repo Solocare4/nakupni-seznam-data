@@ -1194,7 +1194,17 @@ function comparableCatalog(catalog) {
   };
 }
 
-function selectPublicationSlug(html, pageUrl) {
+function pragueToday() {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Prague', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+}
+
+function datedSlugs(slugs) {
+  return slugs.flatMap(slug => { try { return [{ slug, ...slugDates(slug) }]; } catch { return []; } });
+}
+
+// The regular leaflet pages list the current and, from about Friday, next
+// week's publication. Pick the one valid today; special leaflets stay strict.
+function selectPublicationSlug(html, pageUrl, today = pragueToday()) {
   const url = new URL(pageUrl);
   const kind = url.pathname.includes('/special-') ? url.pathname.split('/').at(-1) :
     (url.searchParams.get('tab') || url.pathname).includes('maly-letak') ? 'maly-letak' : 'velky-letak';
@@ -1205,8 +1215,21 @@ function selectPublicationSlug(html, pageUrl) {
   if (!slugs.length && /^special-.*\d$/.test(kind)) {
     slugs = available.filter(slug => slug.startsWith(kind.replace(/\d+$/, '') + '-'));
   }
+  if (slugs.length > 1 && (kind === 'velky-letak' || kind === 'maly-letak')) {
+    const current = datedSlugs(slugs).filter(item => item.validFrom <= today && item.validTo >= today);
+    if (current.length === 1) return current[0].slug;
+  }
   if (slugs.length !== 1) throw new Error('BILLA: chybějící nebo nejednoznačný leták ' + kind);
   return slugs[0];
+}
+
+function selectUpcomingSlug(html, pageUrl, today = pragueToday()) {
+  const kind = (new URL(pageUrl).searchParams.get('tab') || '').includes('maly-letak') ? 'maly-letak' : 'velky-letak';
+  const available = [...new Set([...html.matchAll(/https:\/\/view\.publitas\.com\/billa-cz\/([a-z0-9-]+)/gi)].map(m => m[1]))];
+  const upcoming = datedSlugs(available.filter(slug => slug.startsWith(kind + '-')))
+    .filter(item => item.validFrom > today)
+    .sort((a, b) => a.validFrom.localeCompare(b.validFrom));
+  return upcoming[0]?.slug ?? null;
 }
 
 async function main(options = {}) {
@@ -1221,7 +1244,8 @@ async function main(options = {}) {
     )
   );
 
-  const slug = selectPublicationSlug(html, BILLA_PAGE);
+  const slug = options.upcoming ? selectUpcomingSlug(html, BILLA_PAGE) : selectPublicationSlug(html, BILLA_PAGE);
+  if (!slug) throw new Error('BILLA: příští leták zatím není zveřejněný');
 
   const dates =
     slugDates(slug);
@@ -1595,4 +1619,4 @@ if (require.main === module) main().catch(
     process.exitCode = 1;
   }
 );
-module.exports = { fetchPublication:main, selectPublicationSlug, slugDates, repairTitle, plausibleTitle, conditionalText, clubText };
+module.exports = { fetchPublication:main, selectPublicationSlug, selectUpcomingSlug, slugDates, repairTitle, plausibleTitle, conditionalText, clubText };
