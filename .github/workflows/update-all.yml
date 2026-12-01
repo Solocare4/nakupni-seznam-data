@@ -1,6 +1,15 @@
 name: Update all validated catalogs
 on:
   workflow_dispatch:
+  # Publish right after a pipeline fix instead of waiting up to six hours.
+  # Bot commits touch only public/ and therefore do not retrigger this.
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/update-all.yml'
   schedule:
     - cron: '23 */6 * * *'
 permissions:
@@ -20,6 +29,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
+      - run: node scripts/test-freshness.cjs
       - name: Generate independently validated catalogs
         id: generate
         continue-on-error: true
@@ -34,9 +44,11 @@ jobs:
             git commit -m 'Update validated offer catalogs'
             git push
           fi
-      - name: Report source failures
-        if: steps.generate.outcome == 'failure'
+      # Fails only when the app would lack current offers for a retailer; other
+      # source errors become warnings in the run summary.
+      - name: Check catalog freshness
+        if: always()
         run: |
-          cat update-report.json
-          exit 1
+          cat update-report.json || true
+          node scripts/freshness.cjs
 
