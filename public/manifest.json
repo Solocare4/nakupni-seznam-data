@@ -2,1356 +2,1356 @@
   "version": 1,
   "catalogs": {
     "penny": {
-      "path": "catalogs/penny/b37d4cd547b14d2c2925333ebbba7a14f2f0cb11073b3b71051bd8c45e79dfb3.json",
-      "catalogVersion": "b37d4cd547b14d2c2925333ebbba7a14f2f0cb11073b3b71051bd8c45e79dfb3",
-      "generatedAt": "2026-12-01T16:51:14.222Z",
-      "validFrom": "2026-11-25",
+      "path": "catalogs/penny/bea364e4403cca0494ade4b5823ffed1c3206ebd1543d4e97ec0d7e3a050ee1f.json",
+      "catalogVersion": "bea364e4403cca0494ade4b5823ffed1c3206ebd1543d4e97ec0d7e3a050ee1f",
+      "generatedAt": "2026-12-02T03:09:41.055Z",
+      "validFrom": "2026-12-02",
       "validTo": "2026-12-08",
-      "count": 834
+      "count": 417
     },
     "billa": {
-      "path": "catalogs/billa/aaa810e4149495861076eb652a0f6c1d008a1dafdc0093b5d74653aa52a92bc7.json",
-      "catalogVersion": "aaa810e4149495861076eb652a0f6c1d008a1dafdc0093b5d74653aa52a92bc7",
-      "generatedAt": "2026-12-01T17:54:14.009Z",
-      "validFrom": "2026-11-25",
+      "path": "catalogs/billa/0e8e90ecda4ef727f8f72d7bb039dccabb60ecd139075fdfc19cc8460df667ad.json",
+      "catalogVersion": "0e8e90ecda4ef727f8f72d7bb039dccabb60ecd139075fdfc19cc8460df667ad",
+      "generatedAt": "2026-12-02T03:21:49.297Z",
+      "validFrom": "2026-12-02",
       "validTo": "2026-12-08",
-      "count": 636
+      "count": 285
     },
     "lidl": {
-      "path": "catalogs/lidl/daf99ca7321b2ad7859bdf8b3fd49f9b2e0d54ff6c561ff893448e8670c2872e.json",
-      "catalogVersion": "daf99ca7321b2ad7859bdf8b3fd49f9b2e0d54ff6c561ff893448e8670c2872e",
-      "generatedAt": "2026-12-01T17:40:56.861Z",
+      "path": "catalogs/lidl/72aca2f9958cf692c73cc4d8d54a722e96020b3b278f4a9a75316a1c392c8967.json",
+      "catalogVersion": "72aca2f9958cf692c73cc4d8d54a722e96020b3b278f4a9a75316a1c392c8967",
+      "generatedAt": "2026-12-01T16:51:08.960Z",
       "validFrom": "2026-11-30",
       "validTo": "2026-12-06",
       "count": 237
     },
     "kaufland/CZ3710": {
-      "path": "catalogs/kaufland/CZ3710/56a85e5c46b1cf609f933683fc9b1f65ce77ce402a97d695c4f9359b4b73732e.json",
-      "catalogVersion": "56a85e5c46b1cf609f933683fc9b1f65ce77ce402a97d695c4f9359b4b73732e",
-      "generatedAt": "2026-12-01T12:11:29.119Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3710/93d5c6910ae47677e9800a0b5d77cebf1b5003985f7c9d1846bbc08d4d32dfad.json",
+      "catalogVersion": "93d5c6910ae47677e9800a0b5d77cebf1b5003985f7c9d1846bbc08d4d32dfad",
+      "generatedAt": "2026-12-02T03:10:14.503Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1512
+      "count": 828
     },
     "kaufland/CZ3300": {
-      "path": "catalogs/kaufland/CZ3300/5de89141e95cc6c74878c6c9d0e27a041154ca70028f3de160fb6610734b40b1.json",
-      "catalogVersion": "5de89141e95cc6c74878c6c9d0e27a041154ca70028f3de160fb6610734b40b1",
-      "generatedAt": "2026-12-01T17:42:46.882Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3300/918760e62dec63b51515cf69e0e124b27013d0ca02c24c51e4c9c68d7ab16fb7.json",
+      "catalogVersion": "918760e62dec63b51515cf69e0e124b27013d0ca02c24c51e4c9c68d7ab16fb7",
+      "generatedAt": "2026-12-02T03:11:57.337Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1505
+      "count": 827
     },
     "albert": {
-      "path": "catalogs/albert/2012cddae937b9b640d7bc1d838b5e3298fee3fcf85455e2105f6ebe1d60da42.json",
-      "catalogVersion": "2012cddae937b9b640d7bc1d838b5e3298fee3fcf85455e2105f6ebe1d60da42",
-      "generatedAt": "2026-12-01T16:51:07.079Z",
+      "path": "catalogs/albert/2b878c31ceeb74f8af8829f0d18afdd8839722140b383fbf53942f75ea21427b.json",
+      "catalogVersion": "2b878c31ceeb74f8af8829f0d18afdd8839722140b383fbf53942f75ea21427b",
+      "generatedAt": "2026-12-02T03:10:22.553Z",
       "validFrom": "2026-11-11",
       "validTo": "2027-01-03",
-      "count": 1910
+      "count": 1186
     },
     "globus/brno": {
-      "path": "catalogs/globus/brno/fee0f6c0c07328845e578d67798d77775f9e0d7632932fcec1d8a4a3a06a5248.json",
-      "catalogVersion": "fee0f6c0c07328845e578d67798d77775f9e0d7632932fcec1d8a4a3a06a5248",
-      "generatedAt": "2026-12-01T16:43:51.643Z",
+      "path": "catalogs/globus/brno/54223e47222f0308e85ee529e11a27240007cb97a916955f44eb95e1a56b6dbb.json",
+      "catalogVersion": "54223e47222f0308e85ee529e11a27240007cb97a916955f44eb95e1a56b6dbb",
+      "generatedAt": "2026-12-02T03:15:13.590Z",
       "validFrom": "2026-09-29",
       "validTo": "2027-01-04",
-      "count": 1596
+      "count": 1581
     },
     "globus/cerny-most": {
-      "path": "catalogs/globus/cerny-most/59f41ceeddf847a137160fd918bef774292b49d9f79719f5363ea7d94afb8a46.json",
-      "catalogVersion": "59f41ceeddf847a137160fd918bef774292b49d9f79719f5363ea7d94afb8a46",
-      "generatedAt": "2026-12-01T17:44:44.097Z",
+      "path": "catalogs/globus/cerny-most/c0bde4e3000c84f579b7cd1f5cffd23d5ad1689d867b9ef223a29e45124203df.json",
+      "catalogVersion": "c0bde4e3000c84f579b7cd1f5cffd23d5ad1689d867b9ef223a29e45124203df",
+      "generatedAt": "2026-12-02T03:13:43.700Z",
       "validFrom": "2026-09-29",
       "validTo": "2027-01-04",
-      "count": 1517
+      "count": 1505
     },
     "kaufland/CZ2210": {
-      "path": "catalogs/kaufland/CZ2210/354c0a206f9be194af237d56573ff555b49817f92dbd03a74b99a8611df384ca.json",
-      "catalogVersion": "354c0a206f9be194af237d56573ff555b49817f92dbd03a74b99a8611df384ca",
-      "generatedAt": "2026-12-01T12:11:57.068Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2210/ed3b7598cd71eae0a160f588435617ff6daa1083dcdbd8f16ea0055cdf5a10fb.json",
+      "catalogVersion": "ed3b7598cd71eae0a160f588435617ff6daa1083dcdbd8f16ea0055cdf5a10fb",
+      "generatedAt": "2026-12-02T03:10:25.538Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 828
     },
     "kaufland/CZ7000": {
-      "path": "catalogs/kaufland/CZ7000/41fb0f6e5adc43f64da2954e932bedce77122616e5cb2d64f8acfc55db4b46b7.json",
-      "catalogVersion": "41fb0f6e5adc43f64da2954e932bedce77122616e5cb2d64f8acfc55db4b46b7",
-      "generatedAt": "2026-12-01T17:41:31.068Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ7000/5b246af3d80de9c362a3a4f28d3e8fc139d41886896d989a3c9ed3ab79099e04.json",
+      "catalogVersion": "5b246af3d80de9c362a3a4f28d3e8fc139d41886896d989a3c9ed3ab79099e04",
+      "generatedAt": "2026-12-02T03:10:28.267Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1508
+      "count": 825
     },
     "kaufland/CZ5700": {
-      "path": "catalogs/kaufland/CZ5700/753687471a6742fffc94f4ab545dc4b682320dc6c1c6bf3f037524c608979d45.json",
-      "catalogVersion": "753687471a6742fffc94f4ab545dc4b682320dc6c1c6bf3f037524c608979d45",
-      "generatedAt": "2026-12-01T12:11:56.952Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5700/e599ab6f4416a34f4b592b6647fb03bcbad0c767384183766176aad5ad814a1e.json",
+      "catalogVersion": "e599ab6f4416a34f4b592b6647fb03bcbad0c767384183766176aad5ad814a1e",
+      "generatedAt": "2026-12-02T03:10:25.388Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1507
+      "count": 828
     },
     "kaufland/CZ4910": {
-      "path": "catalogs/kaufland/CZ4910/5b1ae31bcc593850cf920eb357e82e83b814ca392bdc6df8e79393c91e63b9c2.json",
-      "catalogVersion": "5b1ae31bcc593850cf920eb357e82e83b814ca392bdc6df8e79393c91e63b9c2",
-      "generatedAt": "2026-12-01T17:41:29.858Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4910/fbd8f3252aac16e1353856fad7c4acfcf4486679f723f48fedd8bd86822478e9.json",
+      "catalogVersion": "fbd8f3252aac16e1353856fad7c4acfcf4486679f723f48fedd8bd86822478e9",
+      "generatedAt": "2026-12-02T03:10:25.647Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1518
+      "count": 826
     },
     "kaufland/CZ6100": {
-      "path": "catalogs/kaufland/CZ6100/798cc13d535b40c03cf55ce0bb617cae780cab1b8ca8bafd924c14031a0ce32f.json",
-      "catalogVersion": "798cc13d535b40c03cf55ce0bb617cae780cab1b8ca8bafd924c14031a0ce32f",
-      "generatedAt": "2026-12-01T16:38:08.035Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6100/556c73a8f0cbe1d4afe11950757724dee5a8967f995ff501a3d37a74d7bbbd10.json",
+      "catalogVersion": "556c73a8f0cbe1d4afe11950757724dee5a8967f995ff501a3d37a74d7bbbd10",
+      "generatedAt": "2026-12-02T03:10:31.173Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1520
+      "count": 828
     },
     "kaufland/CZ1950": {
-      "path": "catalogs/kaufland/CZ1950/46eda195a5757cac9d86c2e6b547992eb5bb16c289350cae5fa49b4db45c3bd0.json",
-      "catalogVersion": "46eda195a5757cac9d86c2e6b547992eb5bb16c289350cae5fa49b4db45c3bd0",
-      "generatedAt": "2026-12-01T17:41:30.916Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1950/f1f95821e2463d26aaec5d7a86bde7ad267a2bbaa3f0d229ebfa7ab654e4c4f8.json",
+      "catalogVersion": "f1f95821e2463d26aaec5d7a86bde7ad267a2bbaa3f0d229ebfa7ab654e4c4f8",
+      "generatedAt": "2026-12-02T03:10:28.322Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1496
+      "count": 825
     },
     "kaufland/CZ5110": {
-      "path": "catalogs/kaufland/CZ5110/8c2b8cc05e44c0d99ebd8b744d4debd836d12c1a50231725a90010ffd017f0d3.json",
-      "catalogVersion": "8c2b8cc05e44c0d99ebd8b744d4debd836d12c1a50231725a90010ffd017f0d3",
-      "generatedAt": "2026-12-01T16:38:07.563Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5110/a45716690ea2ccd7f2622ae4558a2a55f5a6637c722224568960a3e5a96c75bf.json",
+      "catalogVersion": "a45716690ea2ccd7f2622ae4558a2a55f5a6637c722224568960a3e5a96c75bf",
+      "generatedAt": "2026-12-02T03:10:26.413Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1503
+      "count": 828
     },
     "kaufland/CZ3110": {
-      "path": "catalogs/kaufland/CZ3110/19da5c182bc6bc6b308b13af9e4e064ee54bd6e2bf76be7abe525bb31ca79f1c.json",
-      "catalogVersion": "19da5c182bc6bc6b308b13af9e4e064ee54bd6e2bf76be7abe525bb31ca79f1c",
-      "generatedAt": "2026-12-01T12:12:03.850Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3110/4ceb4a4a3898dba067fe55f4183d98c5c916937ea9bf1e9b0f5fa32853506496.json",
+      "catalogVersion": "4ceb4a4a3898dba067fe55f4183d98c5c916937ea9bf1e9b0f5fa32853506496",
+      "generatedAt": "2026-12-02T03:10:30.923Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 826
     },
     "kaufland/CZ5710": {
-      "path": "catalogs/kaufland/CZ5710/9dad74558e32e3cec86f97c268ca6fb84b57349ab2ac001945656281c1e47993.json",
-      "catalogVersion": "9dad74558e32e3cec86f97c268ca6fb84b57349ab2ac001945656281c1e47993",
-      "generatedAt": "2026-12-01T12:12:08.335Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5710/7c7b73e94f8558940a70e1c4695e33d99ddbf8ccef020ee82aa44e6e21c43bb1.json",
+      "catalogVersion": "7c7b73e94f8558940a70e1c4695e33d99ddbf8ccef020ee82aa44e6e21c43bb1",
+      "generatedAt": "2026-12-02T03:10:34.024Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1513
+      "count": 827
     },
     "kaufland/CZ4310": {
-      "path": "catalogs/kaufland/CZ4310/b643e62f2590f9e0592631e3433c385d8b0fbe569776b18eff001d1763ff5eee.json",
-      "catalogVersion": "b643e62f2590f9e0592631e3433c385d8b0fbe569776b18eff001d1763ff5eee",
-      "generatedAt": "2026-12-01T12:12:01.115Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4310/041af1185440cee19427e40ab22c9a9f21eb5955e0f22978f28f259151000dce.json",
+      "catalogVersion": "041af1185440cee19427e40ab22c9a9f21eb5955e0f22978f28f259151000dce",
+      "generatedAt": "2026-12-02T03:10:29.223Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1501
+      "count": 826
     },
     "kaufland/CZ6110": {
-      "path": "catalogs/kaufland/CZ6110/516894e5f437bb690670c64f99ad05f9cd91e28e23802e28291726495c4a5dcc.json",
-      "catalogVersion": "516894e5f437bb690670c64f99ad05f9cd91e28e23802e28291726495c4a5dcc",
-      "generatedAt": "2026-12-01T12:12:11.797Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6110/8d9b41f8880d4ee439c70c773a06b1ab0a2eb0b6e5eb893ae6ee1390830c6f41.json",
+      "catalogVersion": "8d9b41f8880d4ee439c70c773a06b1ab0a2eb0b6e5eb893ae6ee1390830c6f41",
+      "generatedAt": "2026-12-02T03:10:36.256Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1516
+      "count": 825
     },
     "kaufland/CZ5600": {
-      "path": "catalogs/kaufland/CZ5600/404da7042b2bb6c0f910cd8131329ad8dd6d9c5071540a918271cd2423d51586.json",
-      "catalogVersion": "404da7042b2bb6c0f910cd8131329ad8dd6d9c5071540a918271cd2423d51586",
-      "generatedAt": "2026-12-01T12:12:07.302Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5600/37e55eef3754d939a4e42240a15c87f18f22fc7bab451822650c669770074b08.json",
+      "catalogVersion": "37e55eef3754d939a4e42240a15c87f18f22fc7bab451822650c669770074b08",
+      "generatedAt": "2026-12-02T03:10:33.799Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1491
+      "count": 823
     },
     "kaufland/CZ7300": {
-      "path": "catalogs/kaufland/CZ7300/98ca4b07ee8e0cb04e86a60a2f70090b08da27dd045bc443dc95e8690b4117b7.json",
-      "catalogVersion": "98ca4b07ee8e0cb04e86a60a2f70090b08da27dd045bc443dc95e8690b4117b7",
-      "generatedAt": "2026-12-01T16:38:09.735Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ7300/6c6dc01a1251262a7a801b0fcff7e8e0351cb1fcfe476d1963951f6b12b9cc0a.json",
+      "catalogVersion": "6c6dc01a1251262a7a801b0fcff7e8e0351cb1fcfe476d1963951f6b12b9cc0a",
+      "generatedAt": "2026-12-02T03:10:32.058Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1492
+      "count": 821
     },
     "kaufland/CZ4050": {
-      "path": "catalogs/kaufland/CZ4050/33e819e9d3064ea885c5f4191b309edcf97144ff57748f9640cddb3e070eb10b.json",
-      "catalogVersion": "33e819e9d3064ea885c5f4191b309edcf97144ff57748f9640cddb3e070eb10b",
-      "generatedAt": "2026-12-01T17:41:36.694Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4050/fb05f5a92414d93df71669e4e509803864fdf11e28b801fbb1f6c3fe299bcd18.json",
+      "catalogVersion": "fb05f5a92414d93df71669e4e509803864fdf11e28b801fbb1f6c3fe299bcd18",
+      "generatedAt": "2026-12-02T03:10:34.908Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1512
+      "count": 827
     },
     "kaufland/CZ2300": {
-      "path": "catalogs/kaufland/CZ2300/6d72db45771c014a641d5a86262a7a2b0947e98de1cfbc7f2d6ef10389c9c70f.json",
-      "catalogVersion": "6d72db45771c014a641d5a86262a7a2b0947e98de1cfbc7f2d6ef10389c9c70f",
-      "generatedAt": "2026-12-01T16:38:10.700Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2300/e2add5b6deefc0562a752f4de08f52c772588db99e13a408d543607e50cc0acd.json",
+      "catalogVersion": "e2add5b6deefc0562a752f4de08f52c772588db99e13a408d543607e50cc0acd",
+      "generatedAt": "2026-12-02T03:10:36.712Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1510
+      "count": 826
     },
     "kaufland/CZ6010": {
-      "path": "catalogs/kaufland/CZ6010/65201044ae001ee1899ac2cc3e75d5ea72903d078ea7e407eed253a5064f3f27.json",
-      "catalogVersion": "65201044ae001ee1899ac2cc3e75d5ea72903d078ea7e407eed253a5064f3f27",
-      "generatedAt": "2026-12-01T12:12:12.975Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6010/5da52baad5ab91e41bf37bacd2ca078d9dba7506ba54f724275023c177860b00.json",
+      "catalogVersion": "5da52baad5ab91e41bf37bacd2ca078d9dba7506ba54f724275023c177860b00",
+      "generatedAt": "2026-12-02T03:10:39.555Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1508
+      "count": 828
     },
     "kaufland/CZ6400": {
-      "path": "catalogs/kaufland/CZ6400/87b08752fdd37c639166a95626fd7184d4027324761a7707713e99834c018892.json",
-      "catalogVersion": "87b08752fdd37c639166a95626fd7184d4027324761a7707713e99834c018892",
-      "generatedAt": "2026-12-01T17:41:37.873Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6400/df7448bf769b336fcf743813833b3060037f1f247fd752f0f88f1d67e0028ec1.json",
+      "catalogVersion": "df7448bf769b336fcf743813833b3060037f1f247fd752f0f88f1d67e0028ec1",
+      "generatedAt": "2026-12-02T03:10:39.939Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1514
+      "count": 826
     },
     "kaufland/CZ5750": {
-      "path": "catalogs/kaufland/CZ5750/e17a86b09d2d0aa3d901a12d500a90a31cc917a1b117da2ae918281490163160.json",
-      "catalogVersion": "e17a86b09d2d0aa3d901a12d500a90a31cc917a1b117da2ae918281490163160",
-      "generatedAt": "2026-12-01T16:38:14.573Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5750/004c15a92ff56165cc0d0c4036f333f0347edafd104e2e3369d35f187b52f5ad.json",
+      "catalogVersion": "004c15a92ff56165cc0d0c4036f333f0347edafd104e2e3369d35f187b52f5ad",
+      "generatedAt": "2026-12-02T03:10:39.458Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1526
+      "count": 826
     },
     "kaufland/CZ1500": {
-      "path": "catalogs/kaufland/CZ1500/1cec8001bb5de671b50a466a8721ddd9ffd572309e3fcc7f492b6350f26198a6.json",
-      "catalogVersion": "1cec8001bb5de671b50a466a8721ddd9ffd572309e3fcc7f492b6350f26198a6",
-      "generatedAt": "2026-12-01T16:38:15.803Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1500/fbbf2fb2b02508af8ecb9ad4602c7121c800e84ae2b69812ad4dc8911c5a931b.json",
+      "catalogVersion": "fbbf2fb2b02508af8ecb9ad4602c7121c800e84ae2b69812ad4dc8911c5a931b",
+      "generatedAt": "2026-12-02T03:10:40.323Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1510
+      "count": 828
     },
     "kaufland/CZ4410": {
-      "path": "catalogs/kaufland/CZ4410/30137d89837ca8a189a7872c7dca6c1b537695a4b596515e32ca4da87c3209ab.json",
-      "catalogVersion": "30137d89837ca8a189a7872c7dca6c1b537695a4b596515e32ca4da87c3209ab",
-      "generatedAt": "2026-12-01T17:41:40.577Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4410/4aa2509d00fbfcf29a6a970b6138875315f68a0bcc0393af546e955aaa9e1249.json",
+      "catalogVersion": "4aa2509d00fbfcf29a6a970b6138875315f68a0bcc0393af546e955aaa9e1249",
+      "generatedAt": "2026-12-02T03:10:40.376Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 828
     },
     "kaufland/CZ3210": {
-      "path": "catalogs/kaufland/CZ3210/41d1ca210aac26beaff919fd8dcb94d9514b3729bfcf54ec0f9dacc732df119b.json",
-      "catalogVersion": "41d1ca210aac26beaff919fd8dcb94d9514b3729bfcf54ec0f9dacc732df119b",
-      "generatedAt": "2026-12-01T16:38:15.675Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3210/c8fb6a9b65dfaeb6ecc4b60da04723671b22e8571448350bc045f1a1ae49c46e.json",
+      "catalogVersion": "c8fb6a9b65dfaeb6ecc4b60da04723671b22e8571448350bc045f1a1ae49c46e",
+      "generatedAt": "2026-12-02T03:10:42.787Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1507
+      "count": 825
     },
     "kaufland/CZ2500": {
-      "path": "catalogs/kaufland/CZ2500/c571621671c02ca9882ac72ebbb1a6554aa62e5833200fa17ed7acda5d4bd7d1.json",
-      "catalogVersion": "c571621671c02ca9882ac72ebbb1a6554aa62e5833200fa17ed7acda5d4bd7d1",
-      "generatedAt": "2026-12-01T17:41:43.566Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2500/68297bcd4f3818bc640aa0ef0d02c60bde27d1df145c62d3d62ac930936feb68.json",
+      "catalogVersion": "68297bcd4f3818bc640aa0ef0d02c60bde27d1df145c62d3d62ac930936feb68",
+      "generatedAt": "2026-12-02T03:10:43.091Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1515
+      "count": 826
     },
     "kaufland/CZ6500": {
-      "path": "catalogs/kaufland/CZ6500/c18dd6a025bc3ccd7e20e1a34d824636945dff399e3908f43a25706d1d8817e0.json",
-      "catalogVersion": "c18dd6a025bc3ccd7e20e1a34d824636945dff399e3908f43a25706d1d8817e0",
-      "generatedAt": "2026-12-01T17:41:47.485Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6500/3ede0aef6db058520da8f6c4e282bc80bb7e35b9267b7c4baee33d449e326130.json",
+      "catalogVersion": "3ede0aef6db058520da8f6c4e282bc80bb7e35b9267b7c4baee33d449e326130",
+      "generatedAt": "2026-12-02T03:10:48.320Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1506
+      "count": 825
     },
     "kaufland/CZ3200": {
-      "path": "catalogs/kaufland/CZ3200/e39906b77e124087cf06f66d9478355751f7ba19523d1d0c327d7e202014fa2a.json",
-      "catalogVersion": "e39906b77e124087cf06f66d9478355751f7ba19523d1d0c327d7e202014fa2a",
-      "generatedAt": "2026-12-01T12:12:21.650Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3200/f6607775c02e0fb06b483aede717bf1dc80c4fd62baee92cda7cf964cd0dfdfa.json",
+      "catalogVersion": "f6607775c02e0fb06b483aede717bf1dc80c4fd62baee92cda7cf964cd0dfdfa",
+      "generatedAt": "2026-12-02T03:10:45.001Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1515
+      "count": 826
     },
     "kaufland/CZ4200": {
-      "path": "catalogs/kaufland/CZ4200/a64a409210781aca69b7a2f81b9ea93124a0f0573ffa3293118bed3c493b0370.json",
-      "catalogVersion": "a64a409210781aca69b7a2f81b9ea93124a0f0573ffa3293118bed3c493b0370",
-      "generatedAt": "2026-12-01T12:12:21.083Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4200/8a908c772a5c3e1630e65dada3f4627be5b174a989363041d239d9acddad4f16.json",
+      "catalogVersion": "8a908c772a5c3e1630e65dada3f4627be5b174a989363041d239d9acddad4f16",
+      "generatedAt": "2026-12-02T03:10:45.559Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1514
+      "count": 826
     },
     "kaufland/CZ4710": {
-      "path": "catalogs/kaufland/CZ4710/e9fc580f7b0e22c43da71507d2398be8ff0b1a3d0eda5fd2d5073dcc56ac1267.json",
-      "catalogVersion": "e9fc580f7b0e22c43da71507d2398be8ff0b1a3d0eda5fd2d5073dcc56ac1267",
-      "generatedAt": "2026-12-01T12:12:25.090Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4710/b4ed8ccdd86c919d4a986b2d4950b99d192894719918032dd5f851cc6ca44df5.json",
+      "catalogVersion": "b4ed8ccdd86c919d4a986b2d4950b99d192894719918032dd5f851cc6ca44df5",
+      "generatedAt": "2026-12-02T03:10:48.375Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1514
+      "count": 826
     },
     "kaufland/CZ5950": {
-      "path": "catalogs/kaufland/CZ5950/fa14c0c411330ca173bdeac108aca46660448fa8ab4e73c57974dfe720d2d584.json",
-      "catalogVersion": "fa14c0c411330ca173bdeac108aca46660448fa8ab4e73c57974dfe720d2d584",
-      "generatedAt": "2026-12-01T12:12:28.757Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5950/3463ce54a16824fa404ca9fd678a7fc9b68e42d2d0dfb60f603de3683462a920.json",
+      "catalogVersion": "3463ce54a16824fa404ca9fd678a7fc9b68e42d2d0dfb60f603de3683462a920",
+      "generatedAt": "2026-12-02T03:10:51.461Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1507
+      "count": 827
     },
     "kaufland/CZ5300": {
-      "path": "catalogs/kaufland/CZ5300/93d490cf9474fdf7ca917c9bff5ae14c0aa8d89640beddf1bb22c8bd436e4f5b.json",
-      "catalogVersion": "93d490cf9474fdf7ca917c9bff5ae14c0aa8d89640beddf1bb22c8bd436e4f5b",
-      "generatedAt": "2026-12-01T12:12:25.214Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5300/a89720e8845331b1c53d4aae3bf12eddeb751a1f31feadf8ba9e2519a3bbeabd.json",
+      "catalogVersion": "a89720e8845331b1c53d4aae3bf12eddeb751a1f31feadf8ba9e2519a3bbeabd",
+      "generatedAt": "2026-12-02T03:10:48.267Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1512
+      "count": 826
     },
     "kaufland/CZ4350": {
-      "path": "catalogs/kaufland/CZ4350/640ad29185b16e8587fa5391130e4368a6ee182f54793e531c815e84540e73e7.json",
-      "catalogVersion": "640ad29185b16e8587fa5391130e4368a6ee182f54793e531c815e84540e73e7",
-      "generatedAt": "2026-12-01T12:12:32.223Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4350/f70de3b18e3eac1ec56deb3eb0b78336a02d878e867834471bd6f648750328dc.json",
+      "catalogVersion": "f70de3b18e3eac1ec56deb3eb0b78336a02d878e867834471bd6f648750328dc",
+      "generatedAt": "2026-12-02T03:10:54.335Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1515
+      "count": 828
     },
     "kaufland/CZ4600": {
-      "path": "catalogs/kaufland/CZ4600/f7cb22d2fd88f02819d5daddc8996279b57b5fc8e9dc8a64b7f30b70ca6999a2.json",
-      "catalogVersion": "f7cb22d2fd88f02819d5daddc8996279b57b5fc8e9dc8a64b7f30b70ca6999a2",
-      "generatedAt": "2026-12-01T16:38:20.390Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4600/e5862cd736a2ae6383ca01b7a4dbe800462c04dc9d07263daf6cfd9b2f3b16c3.json",
+      "catalogVersion": "e5862cd736a2ae6383ca01b7a4dbe800462c04dc9d07263daf6cfd9b2f3b16c3",
+      "generatedAt": "2026-12-02T03:10:50.981Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1502
+      "count": 828
     },
     "kaufland/CZ2110": {
-      "path": "catalogs/kaufland/CZ2110/e32c807113e31de694afba5efc5bce336688b3916c965788316e8285ce6e3b5e.json",
-      "catalogVersion": "e32c807113e31de694afba5efc5bce336688b3916c965788316e8285ce6e3b5e",
-      "generatedAt": "2026-12-01T12:12:28.655Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2110/79b461969880ad46eebdfa195b1f89aaaebf6fe63efc6df4012a600b3115d6d2.json",
+      "catalogVersion": "79b461969880ad46eebdfa195b1f89aaaebf6fe63efc6df4012a600b3115d6d2",
+      "generatedAt": "2026-12-02T03:10:50.699Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1514
+      "count": 826
     },
     "kaufland/CZ4850": {
-      "path": "catalogs/kaufland/CZ4850/1135d0b434859cd534f96ef9d2cffa91d734316e663adc05f7543c69d671318d.json",
-      "catalogVersion": "1135d0b434859cd534f96ef9d2cffa91d734316e663adc05f7543c69d671318d",
-      "generatedAt": "2026-12-01T17:41:56.675Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4850/55f4142700d789a1df36638b248711857e1db0e9ad56ddc27eddfc7fc2c9b3a2.json",
+      "catalogVersion": "55f4142700d789a1df36638b248711857e1db0e9ad56ddc27eddfc7fc2c9b3a2",
+      "generatedAt": "2026-12-02T03:10:54.278Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1510
+      "count": 825
     },
     "kaufland/CZ7110": {
-      "path": "catalogs/kaufland/CZ7110/519b2329dbfd4e3971469222abcc1a922770038b651379ddc8d784849f972fa7.json",
-      "catalogVersion": "519b2329dbfd4e3971469222abcc1a922770038b651379ddc8d784849f972fa7",
-      "generatedAt": "2026-12-01T16:38:27.220Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ7110/fd72425f1cc2675c0f807f4888bdb3146245fb37b6bb41db105594988d7a4acc.json",
+      "catalogVersion": "fd72425f1cc2675c0f807f4888bdb3146245fb37b6bb41db105594988d7a4acc",
+      "generatedAt": "2026-12-02T03:10:56.983Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1498
+      "count": 822
     },
     "kaufland/CZ1100": {
-      "path": "catalogs/kaufland/CZ1100/0ca311b20aa815aa61d3763248bb33ae449fce751cfe7f8704d1840fd399d594.json",
-      "catalogVersion": "0ca311b20aa815aa61d3763248bb33ae449fce751cfe7f8704d1840fd399d594",
-      "generatedAt": "2026-12-01T12:12:29.978Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1100/4f13625ac0b1810c7604b7d3b8e2030357d1a391b9871b396fbf67fb21699bb7.json",
+      "catalogVersion": "4f13625ac0b1810c7604b7d3b8e2030357d1a391b9871b396fbf67fb21699bb7",
+      "generatedAt": "2026-12-02T03:10:51.831Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1498
+      "count": 828
     },
     "kaufland/CZ2610": {
-      "path": "catalogs/kaufland/CZ2610/8fa72720bf308c33804d53638618465881764bdcf822e41d6589151ba7e758d8.json",
-      "catalogVersion": "8fa72720bf308c33804d53638618465881764bdcf822e41d6589151ba7e758d8",
-      "generatedAt": "2026-12-01T12:12:32.832Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2610/4a9214db766dc31a120a787345f1776f4715eff6c4b2ebab1108ba8048c7c4d8.json",
+      "catalogVersion": "4a9214db766dc31a120a787345f1776f4715eff6c4b2ebab1108ba8048c7c4d8",
+      "generatedAt": "2026-12-02T03:10:56.932Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1512
+      "count": 828
     },
     "kaufland/CZ1400": {
-      "path": "catalogs/kaufland/CZ1400/79a95ffd5cddcf07dd0b191478ae0cf459f1ba0db7505e482b96eaf9f6d00953.json",
-      "catalogVersion": "79a95ffd5cddcf07dd0b191478ae0cf459f1ba0db7505e482b96eaf9f6d00953",
-      "generatedAt": "2026-12-01T16:38:27.364Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1400/a49c1c9ec8fb7fffcf2c630a15b6c7bc10549963bec1dd62ecb2cf4f9d53a98f.json",
+      "catalogVersion": "a49c1c9ec8fb7fffcf2c630a15b6c7bc10549963bec1dd62ecb2cf4f9d53a98f",
+      "generatedAt": "2026-12-02T03:10:57.322Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1512
+      "count": 826
     },
     "kaufland/CZ3700": {
-      "path": "catalogs/kaufland/CZ3700/780c405dde6c1b2d488fa5db968ddd73febb338f3027bd2fe881d77611e1215c.json",
-      "catalogVersion": "780c405dde6c1b2d488fa5db968ddd73febb338f3027bd2fe881d77611e1215c",
-      "generatedAt": "2026-12-01T12:12:34.451Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3700/93e0be16edde3bdd1a673bcb1e2ee7f8812ca8e65a01c1405da5308745b5782d.json",
+      "catalogVersion": "93e0be16edde3bdd1a673bcb1e2ee7f8812ca8e65a01c1405da5308745b5782d",
+      "generatedAt": "2026-12-02T03:10:58.176Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1509
+      "count": 828
     },
     "kaufland/CZ1850": {
-      "path": "catalogs/kaufland/CZ1850/bdca1a6a6f761d55184fe37dad9824ebf22a06f0ba6f7a58ba172b3e1cec210e.json",
-      "catalogVersion": "bdca1a6a6f761d55184fe37dad9824ebf22a06f0ba6f7a58ba172b3e1cec210e",
-      "generatedAt": "2026-12-01T12:12:36.180Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1850/51af0f66dd4725364ff619e01318d0ed7913cd5d8f65b9dd30b8dde3f2ac06c9.json",
+      "catalogVersion": "51af0f66dd4725364ff619e01318d0ed7913cd5d8f65b9dd30b8dde3f2ac06c9",
+      "generatedAt": "2026-12-02T03:11:00.162Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 828
     },
     "kaufland/CZ5410": {
-      "path": "catalogs/kaufland/CZ5410/6b6d93ce26ee8d7f4ccc82bbccc1e273de5aa861263eee0ab269f2e8ae80d5f4.json",
-      "catalogVersion": "6b6d93ce26ee8d7f4ccc82bbccc1e273de5aa861263eee0ab269f2e8ae80d5f4",
-      "generatedAt": "2026-12-01T12:12:39.632Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5410/57da8674b95102b0a08fcf6b3af04a262d141ed610f861e178c4cf6cf5b7ccb4.json",
+      "catalogVersion": "57da8674b95102b0a08fcf6b3af04a262d141ed610f861e178c4cf6cf5b7ccb4",
+      "generatedAt": "2026-12-02T03:11:03.025Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1515
+      "count": 827
     },
     "kaufland/CZ6810": {
-      "path": "catalogs/kaufland/CZ6810/948931aca7ceb2d98ef098abba2997f7cfd0bca2b083738440ff4aa8a53c789e.json",
-      "catalogVersion": "948931aca7ceb2d98ef098abba2997f7cfd0bca2b083738440ff4aa8a53c789e",
-      "generatedAt": "2026-12-01T17:41:58.721Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6810/35738a0c969d0df7ab178df6485ef150183d35d966b01cff38ae242e94625e1f.json",
+      "catalogVersion": "35738a0c969d0df7ab178df6485ef150183d35d966b01cff38ae242e94625e1f",
+      "generatedAt": "2026-12-02T03:11:00.107Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1507
+      "count": 828
     },
     "kaufland/CZ3500": {
-      "path": "catalogs/kaufland/CZ3500/d7a9391a6514ae01532d5e44ccb179d76bc44bf6d1d66625c98371a772818417.json",
-      "catalogVersion": "d7a9391a6514ae01532d5e44ccb179d76bc44bf6d1d66625c98371a772818417",
-      "generatedAt": "2026-12-01T16:38:29.664Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3500/8368113581b18c48d953a402fc70fdf9bf4296fb588515f0e483fe8f3ad5715c.json",
+      "catalogVersion": "8368113581b18c48d953a402fc70fdf9bf4296fb588515f0e483fe8f3ad5715c",
+      "generatedAt": "2026-12-02T03:11:02.921Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1502
+      "count": 825
     },
     "kaufland/CZ5910": {
-      "path": "catalogs/kaufland/CZ5910/8af2095885e3f7547de6a3c434d1634ddace6161dd51bf14d8c17663b280fb4b.json",
-      "catalogVersion": "8af2095885e3f7547de6a3c434d1634ddace6161dd51bf14d8c17663b280fb4b",
-      "generatedAt": "2026-12-01T12:12:38.800Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5910/25ee9d7a007d47014ec80c1922ba5d0a14a0c37700a19ae1239cb98bf80ac6d3.json",
+      "catalogVersion": "25ee9d7a007d47014ec80c1922ba5d0a14a0c37700a19ae1239cb98bf80ac6d3",
+      "generatedAt": "2026-12-02T03:11:02.806Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1508
+      "count": 828
     },
     "kaufland/CZ6600": {
-      "path": "catalogs/kaufland/CZ6600/89d711c394dd6ca8b7ac90d2d62e0b4bf613aa1300237d20f998781a7ae71131.json",
-      "catalogVersion": "89d711c394dd6ca8b7ac90d2d62e0b4bf613aa1300237d20f998781a7ae71131",
-      "generatedAt": "2026-12-01T17:42:00.741Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6600/f2427cc1c2eca35af81cce5c8967d7fc50b7560c887773d6f40ec7b38df30caf.json",
+      "catalogVersion": "f2427cc1c2eca35af81cce5c8967d7fc50b7560c887773d6f40ec7b38df30caf",
+      "generatedAt": "2026-12-02T03:11:05.827Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 828
     },
     "kaufland/CZ3800": {
-      "path": "catalogs/kaufland/CZ3800/b6ab75f0bc0ff95b14b1623391b284c4fe7718de5ef54ad6d6202e4268748cc4.json",
-      "catalogVersion": "b6ab75f0bc0ff95b14b1623391b284c4fe7718de5ef54ad6d6202e4268748cc4",
-      "generatedAt": "2026-12-01T12:12:46.642Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3800/fc173d04e8b444e8aeb9f5f261bc3ed433592076468337e9f99a48435d321ec3.json",
+      "catalogVersion": "fc173d04e8b444e8aeb9f5f261bc3ed433592076468337e9f99a48435d321ec3",
+      "generatedAt": "2026-12-02T03:11:08.331Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1515
+      "count": 826
     },
     "kaufland/CZ7700": {
-      "path": "catalogs/kaufland/CZ7700/a4d8bf1c0d33acc9b80c28766329b9e1ca90496abb5e9c842f8dcc1b21ed918b.json",
-      "catalogVersion": "a4d8bf1c0d33acc9b80c28766329b9e1ca90496abb5e9c842f8dcc1b21ed918b",
-      "generatedAt": "2026-12-01T17:42:03.493Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ7700/922bb111a05759d4d553f64b338c2cd9a09dd447cb981a0d3fe3dfa31e5c2e8d.json",
+      "catalogVersion": "922bb111a05759d4d553f64b338c2cd9a09dd447cb981a0d3fe3dfa31e5c2e8d",
+      "generatedAt": "2026-12-02T03:11:05.320Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1509
+      "count": 825
     },
     "kaufland/CZ3100": {
-      "path": "catalogs/kaufland/CZ3100/969199d9f209552867c7fee7d9d59584c01aae6a400a4a95876d43055f862b24.json",
-      "catalogVersion": "969199d9f209552867c7fee7d9d59584c01aae6a400a4a95876d43055f862b24",
-      "generatedAt": "2026-12-01T17:42:01.041Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3100/a59450c8e5e14e2699597131bde819ef60bec1131fe66458b8b275ac7cf3e147.json",
+      "catalogVersion": "a59450c8e5e14e2699597131bde819ef60bec1131fe66458b8b275ac7cf3e147",
+      "generatedAt": "2026-12-02T03:11:05.768Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1505
+      "count": 826
     },
     "kaufland/CZ1800": {
-      "path": "catalogs/kaufland/CZ1800/afdd943e953a8217fcd07cd65de4d4bb91badc792e70d17bbe3c94dd8907ff03.json",
-      "catalogVersion": "afdd943e953a8217fcd07cd65de4d4bb91badc792e70d17bbe3c94dd8907ff03",
-      "generatedAt": "2026-12-01T12:12:44.249Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1800/fdb6b6b24b7cfa44ce525190d09d168c67859f54b25238449c5e320ac397b0e1.json",
+      "catalogVersion": "fdb6b6b24b7cfa44ce525190d09d168c67859f54b25238449c5e320ac397b0e1",
+      "generatedAt": "2026-12-02T03:11:07.843Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1508
+      "count": 828
     },
     "kaufland/CZ6700": {
-      "path": "catalogs/kaufland/CZ6700/a0ce057fce546077de551f02c4f2a41f1ede88feb92c4e1a1c6a09ceeb56848f.json",
-      "catalogVersion": "a0ce057fce546077de551f02c4f2a41f1ede88feb92c4e1a1c6a09ceeb56848f",
-      "generatedAt": "2026-12-01T12:12:43.498Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6700/f4e78ac5a8f2335146a6ea3dd6cd6965acfe19c5af4d7e4aea6af251e5c18152.json",
+      "catalogVersion": "f4e78ac5a8f2335146a6ea3dd6cd6965acfe19c5af4d7e4aea6af251e5c18152",
+      "generatedAt": "2026-12-02T03:11:08.530Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1509
+      "count": 828
     },
     "kaufland/CZ3900": {
-      "path": "catalogs/kaufland/CZ3900/e61c24f5d2ec58e4f1f1ea3a59eb1f0621a4240fdced9fc262cfb33701a796b6.json",
-      "catalogVersion": "e61c24f5d2ec58e4f1f1ea3a59eb1f0621a4240fdced9fc262cfb33701a796b6",
-      "generatedAt": "2026-12-01T17:42:07.583Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3900/d922db6b9e73539e4da566760e3e7ecee2dc9384a52c30181b81cb50cbd4e201.json",
+      "catalogVersion": "d922db6b9e73539e4da566760e3e7ecee2dc9384a52c30181b81cb50cbd4e201",
+      "generatedAt": "2026-12-02T03:11:11.377Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1502
+      "count": 828
     },
     "kaufland/CZ4700": {
-      "path": "catalogs/kaufland/CZ4700/e07d4ac8a2d0a0e3fb9acbea2eb0c21896e30fe5e970d3a8c0c38991e658ca30.json",
-      "catalogVersion": "e07d4ac8a2d0a0e3fb9acbea2eb0c21896e30fe5e970d3a8c0c38991e658ca30",
-      "generatedAt": "2026-12-01T12:12:52.811Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4700/c9a2e2597fb1c0f3a3465f5c2e87e5453854c9b2662d802879ca2bfc206696db.json",
+      "catalogVersion": "c9a2e2597fb1c0f3a3465f5c2e87e5453854c9b2662d802879ca2bfc206696db",
+      "generatedAt": "2026-12-02T03:11:12.245Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1506
+      "count": 825
     },
     "kaufland/CZ5800": {
-      "path": "catalogs/kaufland/CZ5800/3b659e88254443df4c488f060559c5278278f8f23d5575bcd26b9461aff3e528.json",
-      "catalogVersion": "3b659e88254443df4c488f060559c5278278f8f23d5575bcd26b9461aff3e528",
-      "generatedAt": "2026-12-01T12:12:47.814Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5800/d8f2d203d887e9808bf4c6dba1c0d25a56b8b3fa1feb83c017281dccb09a2587.json",
+      "catalogVersion": "d8f2d203d887e9808bf4c6dba1c0d25a56b8b3fa1feb83c017281dccb09a2587",
+      "generatedAt": "2026-12-02T03:11:10.790Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1504
+      "count": 826
     },
     "kaufland/CZ6800": {
-      "path": "catalogs/kaufland/CZ6800/b28a4d19a4f9cbcd8cb82f3d0711eb2c8b9e002278308785df1c5c8b24e8786a.json",
-      "catalogVersion": "b28a4d19a4f9cbcd8cb82f3d0711eb2c8b9e002278308785df1c5c8b24e8786a",
-      "generatedAt": "2026-12-01T12:12:49.892Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6800/e6846e9ab3ef94b8f2834939ed0dbd7e9015cc23a921957d16716ba882a0dc2d.json",
+      "catalogVersion": "e6846e9ab3ef94b8f2834939ed0dbd7e9015cc23a921957d16716ba882a0dc2d",
+      "generatedAt": "2026-12-02T03:11:11.244Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1515
+      "count": 825
     },
     "kaufland/CZ6310": {
-      "path": "catalogs/kaufland/CZ6310/b82f3c61fd10df3bead82e2b5829d253f26df746d85fc4163e9572fbb80484b9.json",
-      "catalogVersion": "b82f3c61fd10df3bead82e2b5829d253f26df746d85fc4163e9572fbb80484b9",
-      "generatedAt": "2026-12-01T16:38:46.883Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6310/0fc69539cfb2e155b17f74d99c05ac2b1f55d437f2e14dc422cc1647944d2561.json",
+      "catalogVersion": "0fc69539cfb2e155b17f74d99c05ac2b1f55d437f2e14dc422cc1647944d2561",
+      "generatedAt": "2026-12-02T03:11:16.228Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1513
+      "count": 828
     },
     "kaufland/CZ2650": {
-      "path": "catalogs/kaufland/CZ2650/0266fee2189949d32f4b4e63d9f60dce7f7585e89dbdd2d5131a1759442e9a92.json",
-      "catalogVersion": "0266fee2189949d32f4b4e63d9f60dce7f7585e89dbdd2d5131a1759442e9a92",
-      "generatedAt": "2026-12-01T12:12:52.706Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2650/a58c0a2f03c68e10aedbf9d52a98973d78627887bcca180d8af8f1cf7d3d252b.json",
+      "catalogVersion": "a58c0a2f03c68e10aedbf9d52a98973d78627887bcca180d8af8f1cf7d3d252b",
+      "generatedAt": "2026-12-02T03:11:13.631Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1514
+      "count": 825
     },
     "kaufland/CZ6900": {
-      "path": "catalogs/kaufland/CZ6900/7d090a4adc6e9a8125d36ad0669f02f4e7887d6d2d6c2c6b857407bd212a47b4.json",
-      "catalogVersion": "7d090a4adc6e9a8125d36ad0669f02f4e7887d6d2d6c2c6b857407bd212a47b4",
-      "generatedAt": "2026-12-01T12:12:53.255Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6900/c297c8845da2eb1fd781daf2c12e0b747035c67f9a32728c1614e2eebde48bc7.json",
+      "catalogVersion": "c297c8845da2eb1fd781daf2c12e0b747035c67f9a32728c1614e2eebde48bc7",
+      "generatedAt": "2026-12-02T03:11:14.234Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1510
+      "count": 825
     },
     "kaufland/CZ1150": {
-      "path": "catalogs/kaufland/CZ1150/62281f5530e2301f08daeed479722254a89425600164c4e8153e22e1897bdb6d.json",
-      "catalogVersion": "62281f5530e2301f08daeed479722254a89425600164c4e8153e22e1897bdb6d",
-      "generatedAt": "2026-12-01T17:42:11.864Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1150/8404e16cf9975cb0730e3c8c88cca6d70743a0f701bc6d6f87812886eedf1863.json",
+      "catalogVersion": "8404e16cf9975cb0730e3c8c88cca6d70743a0f701bc6d6f87812886eedf1863",
+      "generatedAt": "2026-12-02T03:11:16.920Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1512
+      "count": 828
     },
     "kaufland/CZ2100": {
-      "path": "catalogs/kaufland/CZ2100/b444b1b597254573a413537a0e0c0c69dcdb655df44abfb2ac1f0cc69119c7f5.json",
-      "catalogVersion": "b444b1b597254573a413537a0e0c0c69dcdb655df44abfb2ac1f0cc69119c7f5",
-      "generatedAt": "2026-12-01T16:38:48.457Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2100/4ae726fe3d0560f95286e84a006110eddd936e22cfe63f42eaf7c38ba4e7a975.json",
+      "catalogVersion": "4ae726fe3d0560f95286e84a006110eddd936e22cfe63f42eaf7c38ba4e7a975",
+      "generatedAt": "2026-12-02T03:11:19.639Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 826
     },
     "kaufland/CZ3410": {
-      "path": "catalogs/kaufland/CZ3410/df20a5f74eaa657c969bc83afc80611fa3da1623be0ff479745f66a9c5ef0464.json",
-      "catalogVersion": "df20a5f74eaa657c969bc83afc80611fa3da1623be0ff479745f66a9c5ef0464",
-      "generatedAt": "2026-12-01T12:12:55.997Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3410/095e5892f529355cb27d22cbbf2bf8760174432127175406d2dfcce5a201fbb5.json",
+      "catalogVersion": "095e5892f529355cb27d22cbbf2bf8760174432127175406d2dfcce5a201fbb5",
+      "generatedAt": "2026-12-02T03:11:14.610Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 826
     },
     "kaufland/CZ1110": {
-      "path": "catalogs/kaufland/CZ1110/bfd41ebf3c7b21c40c306a3ffd18f2ee8b951ba2895c1ce72e07723fd904dde2.json",
-      "catalogVersion": "bfd41ebf3c7b21c40c306a3ffd18f2ee8b951ba2895c1ce72e07723fd904dde2",
-      "generatedAt": "2026-12-01T16:38:50.900Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1110/616b606cf2afb6f38b2c7009c04da777dd6b3ab945a74a82208496ea78d3f3be.json",
+      "catalogVersion": "616b606cf2afb6f38b2c7009c04da777dd6b3ab945a74a82208496ea78d3f3be",
+      "generatedAt": "2026-12-02T03:11:19.709Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1507
+      "count": 828
     },
     "kaufland/CZ7100": {
-      "path": "catalogs/kaufland/CZ7100/2a777639c101b913e411de3b1e72210fe645535da03bc279f585741e9aa1ee4e.json",
-      "catalogVersion": "2a777639c101b913e411de3b1e72210fe645535da03bc279f585741e9aa1ee4e",
-      "generatedAt": "2026-12-01T16:38:50.680Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ7100/0cb7e29ea57ce6093e5505bca786f854f82ac5e9cd92ac20f652d54d6ec864dc.json",
+      "catalogVersion": "0cb7e29ea57ce6093e5505bca786f854f82ac5e9cd92ac20f652d54d6ec864dc",
+      "generatedAt": "2026-12-02T03:11:19.468Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 828
     },
     "kaufland/CZ1210": {
-      "path": "catalogs/kaufland/CZ1210/9095842847ea9cfae33da91fd2e31ef6d1b827dc9cb0d99e0336dd4c50c5df72.json",
-      "catalogVersion": "9095842847ea9cfae33da91fd2e31ef6d1b827dc9cb0d99e0336dd4c50c5df72",
-      "generatedAt": "2026-12-01T12:13:01.336Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1210/bfcc293eb7f37ed8800606f8c520c4eb8b2b13b63e3eaf0d60110031a32179e5.json",
+      "catalogVersion": "bfcc293eb7f37ed8800606f8c520c4eb8b2b13b63e3eaf0d60110031a32179e5",
+      "generatedAt": "2026-12-02T03:11:22.140Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1507
+      "count": 825
     },
     "kaufland/CZ2310": {
-      "path": "catalogs/kaufland/CZ2310/3b5b3258c96d3d063b62205fdc464949126d53b5e927a8d10102cbb76c3a44ab.json",
-      "catalogVersion": "3b5b3258c96d3d063b62205fdc464949126d53b5e927a8d10102cbb76c3a44ab",
-      "generatedAt": "2026-12-01T17:42:18.248Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2310/6e9029958b3e411cabccb2e311c8191f77c708d5c8286aa8d1968ec310e5d863.json",
+      "catalogVersion": "6e9029958b3e411cabccb2e311c8191f77c708d5c8286aa8d1968ec310e5d863",
+      "generatedAt": "2026-12-02T03:11:24.779Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1507
+      "count": 828
     },
     "kaufland/CZ1310": {
-      "path": "catalogs/kaufland/CZ1310/7cb760d8adc193a5420b924b2f4d57e0578ce426ae769ea6a3efbf1d41bd6eab.json",
-      "catalogVersion": "7cb760d8adc193a5420b924b2f4d57e0578ce426ae769ea6a3efbf1d41bd6eab",
-      "generatedAt": "2026-12-01T16:38:51.361Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1310/966d0af971a2734f7aac9efd9fbdb287771bd7d7fb2e13f508e9e5db7b3689ef.json",
+      "catalogVersion": "966d0af971a2734f7aac9efd9fbdb287771bd7d7fb2e13f508e9e5db7b3689ef",
+      "generatedAt": "2026-12-02T03:11:22.540Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1505
+      "count": 830
     },
     "kaufland/CZ4950": {
-      "path": "catalogs/kaufland/CZ4950/c79e97b9ef0d16532f2595e32692869126a239bb2c2562039056c5bcc2b1f1b3.json",
-      "catalogVersion": "c79e97b9ef0d16532f2595e32692869126a239bb2c2562039056c5bcc2b1f1b3",
-      "generatedAt": "2026-12-01T16:38:53.527Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4950/39ff45d108ab885e1d1ee30d911e1db907f031ffeb5d39683f4f43169b27dcef.json",
+      "catalogVersion": "39ff45d108ab885e1d1ee30d911e1db907f031ffeb5d39683f4f43169b27dcef",
+      "generatedAt": "2026-12-02T03:11:19.927Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 828
     },
     "kaufland/CZ4750": {
-      "path": "catalogs/kaufland/CZ4750/07598be84f7cefc0ddb57977631d046de6c466dac04dd1be1e6b87780df022df.json",
-      "catalogVersion": "07598be84f7cefc0ddb57977631d046de6c466dac04dd1be1e6b87780df022df",
-      "generatedAt": "2026-12-01T12:13:11.996Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4750/9a0dee3f37af167e864b07ce025432d46cdca441c08138ea562ed10313acf8b9.json",
+      "catalogVersion": "9a0dee3f37af167e864b07ce025432d46cdca441c08138ea562ed10313acf8b9",
+      "generatedAt": "2026-12-02T03:11:26.845Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1510
+      "count": 825
     },
     "kaufland/CZ1900": {
-      "path": "catalogs/kaufland/CZ1900/f8f32870fc5eb1d916a01ed81dc11d63ef4c07bc437b80103b8d159f6cbb554c.json",
-      "catalogVersion": "f8f32870fc5eb1d916a01ed81dc11d63ef4c07bc437b80103b8d159f6cbb554c",
-      "generatedAt": "2026-12-01T16:38:54.672Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1900/39a8ada1bed998b5d863349a7529b3e9d73aed508c87ceaf2fa334c65ffbc0ea.json",
+      "catalogVersion": "39a8ada1bed998b5d863349a7529b3e9d73aed508c87ceaf2fa334c65ffbc0ea",
+      "generatedAt": "2026-12-02T03:11:24.462Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1519
+      "count": 830
     },
     "kaufland/CZ7800": {
-      "path": "catalogs/kaufland/CZ7800/3425f91c562e81dfb6e8154509cd76321564fb703fbd83fccc5e129d371c6c21.json",
-      "catalogVersion": "3425f91c562e81dfb6e8154509cd76321564fb703fbd83fccc5e129d371c6c21",
-      "generatedAt": "2026-12-01T12:13:06.438Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ7800/b58c89e4bc949b00cc14a7c53d4d426bca18ecfb239db0bbe6ac6cbae186bd50.json",
+      "catalogVersion": "b58c89e4bc949b00cc14a7c53d4d426bca18ecfb239db0bbe6ac6cbae186bd50",
+      "generatedAt": "2026-12-02T03:11:22.918Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1512
+      "count": 825
     },
     "kaufland/CZ7010": {
-      "path": "catalogs/kaufland/CZ7010/14b3d6f4ac1dcae8d8880b5b58e31279f7ca1698c10a16d2bf83d04cb6a6bf73.json",
-      "catalogVersion": "14b3d6f4ac1dcae8d8880b5b58e31279f7ca1698c10a16d2bf83d04cb6a6bf73",
-      "generatedAt": "2026-12-01T12:13:14.916Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ7010/28ee91781cefed61440e057bbbedf99e5286a7e9283782c763384ef07c6a5903.json",
+      "catalogVersion": "28ee91781cefed61440e057bbbedf99e5286a7e9283782c763384ef07c6a5903",
+      "generatedAt": "2026-12-02T03:11:30.129Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1509
+      "count": 828
     },
     "kaufland/CZ1410": {
-      "path": "catalogs/kaufland/CZ1410/6b04408fddd5f93629c83eebce4d4176f32506133a7f155914041ef8110926ab.json",
-      "catalogVersion": "6b04408fddd5f93629c83eebce4d4176f32506133a7f155914041ef8110926ab",
-      "generatedAt": "2026-12-01T16:39:01.171Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1410/05948c78e429bea5b58c3459c72a325c6931d31d0dddd4180cf22c8a466b9e74.json",
+      "catalogVersion": "05948c78e429bea5b58c3459c72a325c6931d31d0dddd4180cf22c8a466b9e74",
+      "generatedAt": "2026-12-02T03:11:27.554Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1514
+      "count": 828
     },
     "kaufland/CZ1600": {
-      "path": "catalogs/kaufland/CZ1600/328958cb44968fe1e47060af5d8d2aa6534152123d4e7cae46f972494d202981.json",
-      "catalogVersion": "328958cb44968fe1e47060af5d8d2aa6534152123d4e7cae46f972494d202981",
-      "generatedAt": "2026-12-01T17:42:22.091Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1600/9730d619edd8a4f92287877a16a2fda9b70d326cfe2034d5cac06d655530d65f.json",
+      "catalogVersion": "9730d619edd8a4f92287877a16a2fda9b70d326cfe2034d5cac06d655530d65f",
+      "generatedAt": "2026-12-02T03:11:25.616Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1510
+      "count": 828
     },
     "kaufland/CZ5200": {
-      "path": "catalogs/kaufland/CZ5200/548cfd7bad65eed92dd7be048b87f729bda0ac6481d545936eef685049bbb46c.json",
-      "catalogVersion": "548cfd7bad65eed92dd7be048b87f729bda0ac6481d545936eef685049bbb46c",
-      "generatedAt": "2026-12-01T12:13:15.516Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5200/c5a149cc0236c3151f73abb56fa02329156360f4868c9f9e5c6f440d3991e700.json",
+      "catalogVersion": "c5a149cc0236c3151f73abb56fa02329156360f4868c9f9e5c6f440d3991e700",
+      "generatedAt": "2026-12-02T03:11:29.742Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1513
+      "count": 826
     },
     "kaufland/CZ5900": {
-      "path": "catalogs/kaufland/CZ5900/01303525e8eab4882e8aeeeaa7f18263bfcc9a9f14c8ff840e1394d09e5889a3.json",
-      "catalogVersion": "01303525e8eab4882e8aeeeaa7f18263bfcc9a9f14c8ff840e1394d09e5889a3",
-      "generatedAt": "2026-12-01T16:39:03.232Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5900/a5aa3de8485214e213cff84ca0360247cc36cf31248c0375a7ca7ca690ffc1fa.json",
+      "catalogVersion": "a5aa3de8485214e213cff84ca0360247cc36cf31248c0375a7ca7ca690ffc1fa",
+      "generatedAt": "2026-12-02T03:11:32.326Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1505
+      "count": 826
     },
     "kaufland/CZ5010": {
-      "path": "catalogs/kaufland/CZ5010/751f75cf4674119d190b25483fe0c6d657721a4600a855d344e3504bfcbdedac.json",
-      "catalogVersion": "751f75cf4674119d190b25483fe0c6d657721a4600a855d344e3504bfcbdedac",
-      "generatedAt": "2026-12-01T16:39:01.985Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5010/60f0e89abb79e65a231e97dffbd3c5b1ebdb6877cbe00bbfc3d7b49caae5cbca.json",
+      "catalogVersion": "60f0e89abb79e65a231e97dffbd3c5b1ebdb6877cbe00bbfc3d7b49caae5cbca",
+      "generatedAt": "2026-12-02T03:11:29.808Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1516
+      "count": 828
     },
     "kaufland/CZ3350": {
-      "path": "catalogs/kaufland/CZ3350/e1896205b6a7c0c50506b42038c140123cee73e4f34156382c0e57de9f80bddd.json",
-      "catalogVersion": "e1896205b6a7c0c50506b42038c140123cee73e4f34156382c0e57de9f80bddd",
-      "generatedAt": "2026-12-01T12:13:18.934Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3350/82fa81c2141d6a59bb50f9cba91fd3f9cd482682a29fc76e885e67f7c1e955eb.json",
+      "catalogVersion": "82fa81c2141d6a59bb50f9cba91fd3f9cd482682a29fc76e885e67f7c1e955eb",
+      "generatedAt": "2026-12-02T03:11:32.474Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1516
+      "count": 828
     },
     "kaufland/CZ3600": {
-      "path": "catalogs/kaufland/CZ3600/d36bb5cb21e9b22a7c90dfff94d73efc8fb8ed3e8a79f657a27fdd2a6ef84782.json",
-      "catalogVersion": "d36bb5cb21e9b22a7c90dfff94d73efc8fb8ed3e8a79f657a27fdd2a6ef84782",
-      "generatedAt": "2026-12-01T12:13:16.683Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3600/d77e6d6ec4121603bd1bf8d9474fa802b2d69530190d261ef94cb7a3e5646361.json",
+      "catalogVersion": "d77e6d6ec4121603bd1bf8d9474fa802b2d69530190d261ef94cb7a3e5646361",
+      "generatedAt": "2026-12-02T03:11:32.751Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1514
+      "count": 826
     },
     "kaufland/CZ7210": {
-      "path": "catalogs/kaufland/CZ7210/227a654dc2a9dea48315c473cc68003b90dfac4d4285fed429a142176cd4851f.json",
-      "catalogVersion": "227a654dc2a9dea48315c473cc68003b90dfac4d4285fed429a142176cd4851f",
-      "generatedAt": "2026-12-01T16:39:06.569Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ7210/fb2c882cc7bb7fdc2af6ac78915fba7c7d16112f4cf3195b0d14bee306954668.json",
+      "catalogVersion": "fb2c882cc7bb7fdc2af6ac78915fba7c7d16112f4cf3195b0d14bee306954668",
+      "generatedAt": "2026-12-02T03:11:33.630Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1513
+      "count": 825
     },
     "kaufland/CZ1700": {
-      "path": "catalogs/kaufland/CZ1700/12d1d7a45ea29e7270bb4aec7e7040daf2f56e66925dc025e0f32ec19c9055ba.json",
-      "catalogVersion": "12d1d7a45ea29e7270bb4aec7e7040daf2f56e66925dc025e0f32ec19c9055ba",
-      "generatedAt": "2026-12-01T12:13:20.018Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1700/cb4e29db905eca8a05902f16af02b98ba07847be2b93e9b18310e452e8e80a99.json",
+      "catalogVersion": "cb4e29db905eca8a05902f16af02b98ba07847be2b93e9b18310e452e8e80a99",
+      "generatedAt": "2026-12-02T03:11:33.016Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1510
+      "count": 826
     },
     "kaufland/CZ5400": {
-      "path": "catalogs/kaufland/CZ5400/7cbb2f6cafd7adb4bd0825a0c8f8e93c676b8b931aecd9f68dd5d20bafdcdf54.json",
-      "catalogVersion": "7cbb2f6cafd7adb4bd0825a0c8f8e93c676b8b931aecd9f68dd5d20bafdcdf54",
-      "generatedAt": "2026-12-01T16:39:09.757Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5400/d3e83966121358168417edb53fe75eb90d11f712886a0f0e6a736b334bb0d76a.json",
+      "catalogVersion": "d3e83966121358168417edb53fe75eb90d11f712886a0f0e6a736b334bb0d76a",
+      "generatedAt": "2026-12-02T03:11:36.411Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1508
+      "count": 826
     },
     "kaufland/CZ5610": {
-      "path": "catalogs/kaufland/CZ5610/b850a0cdd3b29d5f19b09ad14023504c7b65d4decd83748ba2b201707e097f01.json",
-      "catalogVersion": "b850a0cdd3b29d5f19b09ad14023504c7b65d4decd83748ba2b201707e097f01",
-      "generatedAt": "2026-12-01T12:13:22.281Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5610/258837ab820259b6de6233128ee6b6d9561ab0be6453e8d92a822383a128dee0.json",
+      "catalogVersion": "258837ab820259b6de6233128ee6b6d9561ab0be6453e8d92a822383a128dee0",
+      "generatedAt": "2026-12-02T03:11:32.962Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1500
+      "count": 822
     },
     "kaufland/CZ1010": {
-      "path": "catalogs/kaufland/CZ1010/dd0fc0ece312c08248c86595805d62cc6406cdad5bae780f9bdfbb70708b3d26.json",
-      "catalogVersion": "dd0fc0ece312c08248c86595805d62cc6406cdad5bae780f9bdfbb70708b3d26",
-      "generatedAt": "2026-12-01T16:39:09.909Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1010/cae1c16a19a1402b7442a71ab4178b52ce0d7c784f579ff92c84f24bb1921297.json",
+      "catalogVersion": "cae1c16a19a1402b7442a71ab4178b52ce0d7c784f579ff92c84f24bb1921297",
+      "generatedAt": "2026-12-02T03:11:34.539Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1514
+      "count": 826
     },
     "kaufland/CZ1000": {
-      "path": "catalogs/kaufland/CZ1000/b71a360e9b1675ae326a3013f1bf6e0c201d9d72d84f692d0c1524aca46e9cbc.json",
-      "catalogVersion": "b71a360e9b1675ae326a3013f1bf6e0c201d9d72d84f692d0c1524aca46e9cbc",
-      "generatedAt": "2026-12-01T12:13:23.341Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1000/128cec37d50a1a25c2d9277e3df0dc7303ed917f765fd4aa6141de0e432b337a.json",
+      "catalogVersion": "128cec37d50a1a25c2d9277e3df0dc7303ed917f765fd4aa6141de0e432b337a",
+      "generatedAt": "2026-12-02T03:11:34.476Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1517
+      "count": 828
     },
     "kaufland/CZ1250": {
-      "path": "catalogs/kaufland/CZ1250/634205cd96d1f238a1cfc8101329b0061865bfc6bdf970b3a230d6dcf57517e6.json",
-      "catalogVersion": "634205cd96d1f238a1cfc8101329b0061865bfc6bdf970b3a230d6dcf57517e6",
-      "generatedAt": "2026-12-01T12:13:26.936Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1250/dbb4528f3edc60170ee11a5e7d29f18ecd371925c83e6b241a242f5b3dc22c63.json",
+      "catalogVersion": "dbb4528f3edc60170ee11a5e7d29f18ecd371925c83e6b241a242f5b3dc22c63",
+      "generatedAt": "2026-12-02T03:11:39.192Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 828
     },
     "kaufland/CZ1300": {
-      "path": "catalogs/kaufland/CZ1300/7709d951bc2a95fdffd7b0781584bc1e36487edd8c2cfc900de96413bf2bf54b.json",
-      "catalogVersion": "7709d951bc2a95fdffd7b0781584bc1e36487edd8c2cfc900de96413bf2bf54b",
-      "generatedAt": "2026-12-01T16:39:15.212Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1300/dde8db33edfe85405ab59c0b476eeecd1a756612794fd76444d22227f30c1e65.json",
+      "catalogVersion": "dde8db33edfe85405ab59c0b476eeecd1a756612794fd76444d22227f30c1e65",
+      "generatedAt": "2026-12-02T03:11:41.870Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1508
+      "count": 826
     },
     "kaufland/CZ6410": {
-      "path": "catalogs/kaufland/CZ6410/2902d4f852318d5fc0dfe2c567885d3e4e424755e637262896e58bec1b6aa2bd.json",
-      "catalogVersion": "2902d4f852318d5fc0dfe2c567885d3e4e424755e637262896e58bec1b6aa2bd",
-      "generatedAt": "2026-12-01T16:39:12.658Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6410/129e6feb07f779e971e563144f3b136dae61ed18afa644e3db2f3beed4b975a6.json",
+      "catalogVersion": "129e6feb07f779e971e563144f3b136dae61ed18afa644e3db2f3beed4b975a6",
+      "generatedAt": "2026-12-02T03:11:38.633Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1509
+      "count": 826
     },
     "kaufland/CZ7200": {
-      "path": "catalogs/kaufland/CZ7200/fc5c60e6f9706f56853c0760a6ba6591fbe7727fc269fe67fe7d8f07bd84a29c.json",
-      "catalogVersion": "fc5c60e6f9706f56853c0760a6ba6591fbe7727fc269fe67fe7d8f07bd84a29c",
-      "generatedAt": "2026-12-01T12:13:26.840Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ7200/4e68eac1fa798ed9ab8a638231270c7c0ffec24ff6fe372b0d0e33a180383834.json",
+      "catalogVersion": "4e68eac1fa798ed9ab8a638231270c7c0ffec24ff6fe372b0d0e33a180383834",
+      "generatedAt": "2026-12-02T03:11:38.562Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1514
+      "count": 825
     },
     "kaufland/CZ1510": {
-      "path": "catalogs/kaufland/CZ1510/7f4924a04d74fd95503058dc682bd73225486335311d9399e9713362497bb868.json",
-      "catalogVersion": "7f4924a04d74fd95503058dc682bd73225486335311d9399e9713362497bb868",
-      "generatedAt": "2026-12-01T12:13:33.663Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1510/ad20fd1696f1f22300365b081681f4c453e64225fe156091f971eb6502179b82.json",
+      "catalogVersion": "ad20fd1696f1f22300365b081681f4c453e64225fe156091f971eb6502179b82",
+      "generatedAt": "2026-12-02T03:11:44.351Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1510
+      "count": 826
     },
     "kaufland/CZ3010": {
-      "path": "catalogs/kaufland/CZ3010/00ffafcb7bfd811031bbc95aa7383879d4975f4bdc4b1bf952d927939d67b88b.json",
-      "catalogVersion": "00ffafcb7bfd811031bbc95aa7383879d4975f4bdc4b1bf952d927939d67b88b",
-      "generatedAt": "2026-12-01T12:13:27.244Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3010/ad77919ea1cbb6a254ae6e858816b485af63d5a968c4226fbf93fb648e8f4e35.json",
+      "catalogVersion": "ad77919ea1cbb6a254ae6e858816b485af63d5a968c4226fbf93fb648e8f4e35",
+      "generatedAt": "2026-12-02T03:11:40.038Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1501
+      "count": 828
     },
     "kaufland/CZ2410": {
-      "path": "catalogs/kaufland/CZ2410/33fd95ff6503dd9d99f98210455cb3da8b40901d69800faa80f501fe5668d37d.json",
-      "catalogVersion": "33fd95ff6503dd9d99f98210455cb3da8b40901d69800faa80f501fe5668d37d",
-      "generatedAt": "2026-12-01T16:39:15.086Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2410/3cdd3f34e0ac7d5ab1dcfc01a8d7ebc0c86844929ede1a4f71a76ef9801bd4c9.json",
+      "catalogVersion": "3cdd3f34e0ac7d5ab1dcfc01a8d7ebc0c86844929ede1a4f71a76ef9801bd4c9",
+      "generatedAt": "2026-12-02T03:11:41.433Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1514
+      "count": 828
     },
     "kaufland/CZ2200": {
-      "path": "catalogs/kaufland/CZ2200/5f8e8df7f0dd4be76ffb6b85948a06b8dec8c97fd76feada6235c90f7f8b4dd5.json",
-      "catalogVersion": "5f8e8df7f0dd4be76ffb6b85948a06b8dec8c97fd76feada6235c90f7f8b4dd5",
-      "generatedAt": "2026-12-01T17:42:37.910Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2200/16a97acd3491b446791fb2b8dffa0f5b8c79873d8b98ac96735f3cb0a3ae912c.json",
+      "catalogVersion": "16a97acd3491b446791fb2b8dffa0f5b8c79873d8b98ac96735f3cb0a3ae912c",
+      "generatedAt": "2026-12-02T03:11:42.732Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 826
     },
     "kaufland/CZ3150": {
-      "path": "catalogs/kaufland/CZ3150/1cc1eae0e3bcc0372a1fc2e08b09fc2697e06756fb4135e03b7f1bd33b57c93a.json",
-      "catalogVersion": "1cc1eae0e3bcc0372a1fc2e08b09fc2697e06756fb4135e03b7f1bd33b57c93a",
-      "generatedAt": "2026-12-01T16:39:21.623Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3150/a92b32d0eea6fdedfa51022f1ad93c01370f642ea8df614bd2bbd29166125b9b.json",
+      "catalogVersion": "a92b32d0eea6fdedfa51022f1ad93c01370f642ea8df614bd2bbd29166125b9b",
+      "generatedAt": "2026-12-02T03:11:47.300Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1506
+      "count": 828
     },
     "kaufland/CZ5050": {
-      "path": "catalogs/kaufland/CZ5050/e8b40d16943accfff9d8beaa2c39c670f732d29c796e98399a8200784beec1f3.json",
-      "catalogVersion": "e8b40d16943accfff9d8beaa2c39c670f732d29c796e98399a8200784beec1f3",
-      "generatedAt": "2026-12-01T12:13:31.028Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5050/4008dd331b0dfa79d84720e8daa35acc3c8fd89eb4914ca52e51e892f8d2b917.json",
+      "catalogVersion": "4008dd331b0dfa79d84720e8daa35acc3c8fd89eb4914ca52e51e892f8d2b917",
+      "generatedAt": "2026-12-02T03:11:44.790Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1507
+      "count": 826
     },
     "kaufland/CZ2710": {
-      "path": "catalogs/kaufland/CZ2710/5976de6efe59622b6e0ad6207985eb84597c7b9f9f3a529ab89cf709b8ed42d0.json",
-      "catalogVersion": "5976de6efe59622b6e0ad6207985eb84597c7b9f9f3a529ab89cf709b8ed42d0",
-      "generatedAt": "2026-12-01T12:13:33.967Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2710/20dd54d3aebe713f3ddf81fb4467231936ec3523e50cdec3fbad2699930307dd.json",
+      "catalogVersion": "20dd54d3aebe713f3ddf81fb4467231936ec3523e50cdec3fbad2699930307dd",
+      "generatedAt": "2026-12-02T03:11:45.693Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1493
+      "count": 825
     },
     "kaufland/CZ7810": {
-      "path": "catalogs/kaufland/CZ7810/e68966e9617061d925d0334dcccaaba25431d059ac673a9074d15c65b7473761.json",
-      "catalogVersion": "e68966e9617061d925d0334dcccaaba25431d059ac673a9074d15c65b7473761",
-      "generatedAt": "2026-12-01T12:13:38.026Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ7810/62f5835e9565ad14a614743b8335a79ca7051e18b72f75a76225f27bd36edd30.json",
+      "catalogVersion": "62f5835e9565ad14a614743b8335a79ca7051e18b72f75a76225f27bd36edd30",
+      "generatedAt": "2026-12-02T03:11:49.397Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1506
+      "count": 825
     },
     "kaufland/CZ3910": {
-      "path": "catalogs/kaufland/CZ3910/6b68d819f35486ec197edb4e91beccc752bf61a38f3c72301f6e587d7cb5f541.json",
-      "catalogVersion": "6b68d819f35486ec197edb4e91beccc752bf61a38f3c72301f6e587d7cb5f541",
-      "generatedAt": "2026-12-01T12:13:34.596Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3910/103d3f13bce262c4350bd6d97830c5a0dbdd4f90c89fa731613bfbb7fd434349.json",
+      "catalogVersion": "103d3f13bce262c4350bd6d97830c5a0dbdd4f90c89fa731613bfbb7fd434349",
+      "generatedAt": "2026-12-02T03:11:45.646Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1507
+      "count": 827
     },
     "kaufland/CZ2050": {
-      "path": "catalogs/kaufland/CZ2050/70fa1525beff53d252add0e02488e2d74aefb05c16517cd50d3b6bf960137233.json",
-      "catalogVersion": "70fa1525beff53d252add0e02488e2d74aefb05c16517cd50d3b6bf960137233",
-      "generatedAt": "2026-12-01T17:42:44.633Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2050/3821cb8640d818c3efc49dca9750dcf49ea52180780837521f2e1e3f1fa9d8b9.json",
+      "catalogVersion": "3821cb8640d818c3efc49dca9750dcf49ea52180780837521f2e1e3f1fa9d8b9",
+      "generatedAt": "2026-12-02T03:11:50.695Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1504
+      "count": 825
     },
     "kaufland/CZ3850": {
-      "path": "catalogs/kaufland/CZ3850/284bf7237d4f870fef86d38f7da5e041ffd0ca39df205986088e113cd6c83a47.json",
-      "catalogVersion": "284bf7237d4f870fef86d38f7da5e041ffd0ca39df205986088e113cd6c83a47",
-      "generatedAt": "2026-12-01T16:39:21.966Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3850/f54fb315a031618a60d1f132a4bfc8d32d17702501e6404f69e97212a56a205a.json",
+      "catalogVersion": "f54fb315a031618a60d1f132a4bfc8d32d17702501e6404f69e97212a56a205a",
+      "generatedAt": "2026-12-02T03:11:49.653Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1509
+      "count": 827
     },
     "kaufland/CZ3550": {
-      "path": "catalogs/kaufland/CZ3550/7f87c23268caeeae5c06329457e9007e32ce1a97667172f00001ff5e72deb29b.json",
-      "catalogVersion": "7f87c23268caeeae5c06329457e9007e32ce1a97667172f00001ff5e72deb29b",
-      "generatedAt": "2026-12-01T12:13:35.642Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3550/d2395701ec337cdddc7763d52db8fc12249851b129258d735776375ee92f9723.json",
+      "catalogVersion": "d2395701ec337cdddc7763d52db8fc12249851b129258d735776375ee92f9723",
+      "generatedAt": "2026-12-02T03:11:49.945Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1497
+      "count": 825
     },
     "kaufland/CZ4500": {
-      "path": "catalogs/kaufland/CZ4500/4a753d4c396ca4181db709214ccdc08b82a167fba3968554b4a423b6cb5cbedf.json",
-      "catalogVersion": "4a753d4c396ca4181db709214ccdc08b82a167fba3968554b4a423b6cb5cbedf",
-      "generatedAt": "2026-12-01T17:42:45.961Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4500/0c437d2cc5c92b645a1de7c941009186d6be1f4c57ff939444e82c0ef4c3722d.json",
+      "catalogVersion": "0c437d2cc5c92b645a1de7c941009186d6be1f4c57ff939444e82c0ef4c3722d",
+      "generatedAt": "2026-12-02T03:11:52.769Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1514
+      "count": 827
     },
     "kaufland/CZ2910": {
-      "path": "catalogs/kaufland/CZ2910/f0f66bed242bc508f6f23a9780663b425bc3e49e1ffa9e348d6083d0eb38be0d.json",
-      "catalogVersion": "f0f66bed242bc508f6f23a9780663b425bc3e49e1ffa9e348d6083d0eb38be0d",
-      "generatedAt": "2026-12-01T16:39:23.466Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2910/380d94598efad394f63bffa688a30a5b210729f3f93a187acc8be91f928acf0c.json",
+      "catalogVersion": "380d94598efad394f63bffa688a30a5b210729f3f93a187acc8be91f928acf0c",
+      "generatedAt": "2026-12-02T03:11:50.322Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1507
+      "count": 827
     },
     "kaufland/CZ1810": {
-      "path": "catalogs/kaufland/CZ1810/5b14b13eddeff531259226cf26674d45c217e4892418de33527b496f0cad38b2.json",
-      "catalogVersion": "5b14b13eddeff531259226cf26674d45c217e4892418de33527b496f0cad38b2",
-      "generatedAt": "2026-12-01T12:13:38.333Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1810/43620b1c9b7f5595a46b78c19ec3e7259a7d1f02e33f3703ca635a6ae23ad757.json",
+      "catalogVersion": "43620b1c9b7f5595a46b78c19ec3e7259a7d1f02e33f3703ca635a6ae23ad757",
+      "generatedAt": "2026-12-02T03:11:51.893Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1502
+      "count": 825
     },
     "kaufland/CZ5500": {
-      "path": "catalogs/kaufland/CZ5500/6efa70e168ce6ba22e6ca4ad4c521ccf9d0525d96cbc75ee9f2a02884bb01583.json",
-      "catalogVersion": "6efa70e168ce6ba22e6ca4ad4c521ccf9d0525d96cbc75ee9f2a02884bb01583",
-      "generatedAt": "2026-12-01T17:42:46.072Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5500/fcc17de23c3d96b92b88e9a054352f48411292b0fdfbc5d53b73955a57f38882.json",
+      "catalogVersion": "fcc17de23c3d96b92b88e9a054352f48411292b0fdfbc5d53b73955a57f38882",
+      "generatedAt": "2026-12-02T03:11:54.685Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1497
+      "count": 825
     },
     "kaufland/CZ5810": {
-      "path": "catalogs/kaufland/CZ5810/6db79e06bd034bccf95a42b59a5628e4cfea4300a15fc0fda867d1bd4fcb1841.json",
-      "catalogVersion": "6db79e06bd034bccf95a42b59a5628e4cfea4300a15fc0fda867d1bd4fcb1841",
-      "generatedAt": "2026-12-01T12:13:39.455Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5810/982b3d3bae28e65068c7300e94f01295a019add2ba7e6ea72483220c263176db.json",
+      "catalogVersion": "982b3d3bae28e65068c7300e94f01295a019add2ba7e6ea72483220c263176db",
+      "generatedAt": "2026-12-02T03:11:54.534Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1499
+      "count": 825
     },
     "kaufland/CZ7410": {
-      "path": "catalogs/kaufland/CZ7410/416ae5d787addf5b608361b2acdb4e4fa2cc949ff2485d85ddb7ad1eadbe75d5.json",
-      "catalogVersion": "416ae5d787addf5b608361b2acdb4e4fa2cc949ff2485d85ddb7ad1eadbe75d5",
-      "generatedAt": "2026-12-01T17:42:47.565Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ7410/9bdb62194e103fca34e222be1121166912ac0319f1ae059d15e6223f7544780a.json",
+      "catalogVersion": "9bdb62194e103fca34e222be1121166912ac0319f1ae059d15e6223f7544780a",
+      "generatedAt": "2026-12-02T03:11:59.592Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1508
+      "count": 825
     },
     "kaufland/CZ1050": {
-      "path": "catalogs/kaufland/CZ1050/c27e15d8a478a66eacb5de68431acfb43e8396fae25f346dd6b58fcfe6269099.json",
-      "catalogVersion": "c27e15d8a478a66eacb5de68431acfb43e8396fae25f346dd6b58fcfe6269099",
-      "generatedAt": "2026-12-01T16:39:27.468Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1050/5f4555962e8fdb6c31b3b29e569384c6a92b4608e311b5772d1bf438f4e21712.json",
+      "catalogVersion": "5f4555962e8fdb6c31b3b29e569384c6a92b4608e311b5772d1bf438f4e21712",
+      "generatedAt": "2026-12-02T03:11:56.741Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1498
+      "count": 821
     },
     "kaufland/CZ3000": {
-      "path": "catalogs/kaufland/CZ3000/2bfac7027b061220fb3f5b7e7be8f2aab8244b5ccc6d14cac105b9e972ff9ae3.json",
-      "catalogVersion": "2bfac7027b061220fb3f5b7e7be8f2aab8244b5ccc6d14cac105b9e972ff9ae3",
-      "generatedAt": "2026-12-01T12:13:41.293Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3000/87d419e2f8fa5bf7ca08e529c9d40c1388a579b728d42a894b93476de8ccb822.json",
+      "catalogVersion": "87d419e2f8fa5bf7ca08e529c9d40c1388a579b728d42a894b93476de8ccb822",
+      "generatedAt": "2026-12-02T03:11:57.241Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1510
+      "count": 825
     },
     "kaufland/CZ5000": {
-      "path": "catalogs/kaufland/CZ5000/031a69934d0346257723a96c7cc14c208c436bfa93d898cc28033c607b51054c.json",
-      "catalogVersion": "031a69934d0346257723a96c7cc14c208c436bfa93d898cc28033c607b51054c",
-      "generatedAt": "2026-12-01T12:13:49.162Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5000/fc1afc3d7d1aa0262e63f12fb3fb35126f02f8636b27ed44f111d5f747ca16eb.json",
+      "catalogVersion": "fc1afc3d7d1aa0262e63f12fb3fb35126f02f8636b27ed44f111d5f747ca16eb",
+      "generatedAt": "2026-12-02T03:12:00.312Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1504
+      "count": 828
     },
     "kaufland/CZ5100": {
-      "path": "catalogs/kaufland/CZ5100/c1189de25f7bc3c5e0178008487d744714bab2b6fc96f2eac0859181596c6a92.json",
-      "catalogVersion": "c1189de25f7bc3c5e0178008487d744714bab2b6fc96f2eac0859181596c6a92",
-      "generatedAt": "2026-12-01T12:13:46.106Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5100/e8e7b2bcfe15186d2ce965c4704b1cf1097281319b7285362aac8f9617c83a5c.json",
+      "catalogVersion": "e8e7b2bcfe15186d2ce965c4704b1cf1097281319b7285362aac8f9617c83a5c",
+      "generatedAt": "2026-12-02T03:11:57.552Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1507
+      "count": 825
     },
     "kaufland/CZ2550": {
-      "path": "catalogs/kaufland/CZ2550/a2d6249a750083f385a8c7a794cba5da5650596c4974d876c8e83c490d5a936d.json",
-      "catalogVersion": "a2d6249a750083f385a8c7a794cba5da5650596c4974d876c8e83c490d5a936d",
-      "generatedAt": "2026-12-01T16:39:31.130Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2550/b75ff37b74483e351c57be81aef2e2ce1b33fb88415fb5fb7d648f404e4f0ed5.json",
+      "catalogVersion": "b75ff37b74483e351c57be81aef2e2ce1b33fb88415fb5fb7d648f404e4f0ed5",
+      "generatedAt": "2026-12-02T03:12:00.083Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1508
+      "count": 825
     },
     "kaufland/CZ3750": {
-      "path": "catalogs/kaufland/CZ3750/1d9028c608414babbb451b6da58b7e2a522ea404619954e1148e1b461ce269f4.json",
-      "catalogVersion": "1d9028c608414babbb451b6da58b7e2a522ea404619954e1148e1b461ce269f4",
-      "generatedAt": "2026-12-01T12:13:49.751Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3750/d387d633cbead22a5a5b85d29d058d5951058d2ad9ffda57fb867bd78eac50f6.json",
+      "catalogVersion": "d387d633cbead22a5a5b85d29d058d5951058d2ad9ffda57fb867bd78eac50f6",
+      "generatedAt": "2026-12-02T03:12:02.638Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1509
+      "count": 828
     },
     "kaufland/CZ6710": {
-      "path": "catalogs/kaufland/CZ6710/d1c8a6bd5eea418ce078d7d6157ed1bf3ab6a6267050d90708cc74357ac231f9.json",
-      "catalogVersion": "d1c8a6bd5eea418ce078d7d6157ed1bf3ab6a6267050d90708cc74357ac231f9",
-      "generatedAt": "2026-12-01T12:13:50.797Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6710/fe54184d7ebbfca8af307e37b9d782f507b9e720d909abb63b3b3204b1b93822.json",
+      "catalogVersion": "fe54184d7ebbfca8af307e37b9d782f507b9e720d909abb63b3b3204b1b93822",
+      "generatedAt": "2026-12-02T03:12:05.692Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1507
+      "count": 825
     },
     "kaufland/CZ4110": {
-      "path": "catalogs/kaufland/CZ4110/fab634a385370f7cf23776c5380285d94399be77babec6039d86c172f4dfe24c.json",
-      "catalogVersion": "fab634a385370f7cf23776c5380285d94399be77babec6039d86c172f4dfe24c",
-      "generatedAt": "2026-12-01T16:39:35.279Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4110/ae0e86e3b9e66e38bb5b5a1da85b006dc218447a377978d2c14009bf9c37a45c.json",
+      "catalogVersion": "ae0e86e3b9e66e38bb5b5a1da85b006dc218447a377978d2c14009bf9c37a45c",
+      "generatedAt": "2026-12-02T03:12:03.094Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1507
+      "count": 825
     },
     "kaufland/CZ7610": {
-      "path": "catalogs/kaufland/CZ7610/dec5b67cf6c8bafe687a64592e72d4ab7a580a08e599da257bbf4848e53ab9e9.json",
-      "catalogVersion": "dec5b67cf6c8bafe687a64592e72d4ab7a580a08e599da257bbf4848e53ab9e9",
-      "generatedAt": "2026-12-01T12:13:53.204Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ7610/643d1139a7465e75806b4f6525a4b4315b440fdf88d984605e55708b892d42f1.json",
+      "catalogVersion": "643d1139a7465e75806b4f6525a4b4315b440fdf88d984605e55708b892d42f1",
+      "generatedAt": "2026-12-02T03:12:05.785Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1510
+      "count": 825
     },
     "kaufland/CZ4210": {
-      "path": "catalogs/kaufland/CZ4210/424e2cbd00df80747c6ab336d9f05b6fc297aa5f73f5859c347f106be34990bc.json",
-      "catalogVersion": "424e2cbd00df80747c6ab336d9f05b6fc297aa5f73f5859c347f106be34990bc",
-      "generatedAt": "2026-12-01T16:39:39.705Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4210/f47c4e3b4cb1ef4d64d3df477e0f9786fc94eb9ffc52a4b3ce384dcc76930d51.json",
+      "catalogVersion": "f47c4e3b4cb1ef4d64d3df477e0f9786fc94eb9ffc52a4b3ce384dcc76930d51",
+      "generatedAt": "2026-12-02T03:12:09.437Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1512
+      "count": 828
     },
     "kaufland/CZ4510": {
-      "path": "catalogs/kaufland/CZ4510/52dddfdc4cb1e27d5b35814d81a9be62f1be22729512a0181fb2f0a08d9c9094.json",
-      "catalogVersion": "52dddfdc4cb1e27d5b35814d81a9be62f1be22729512a0181fb2f0a08d9c9094",
-      "generatedAt": "2026-12-01T17:42:53.831Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4510/7cb2aba81e34bdcfd381e81f5aa5552630cc21c4dcff870d98648b930bedd9b7.json",
+      "catalogVersion": "7cb2aba81e34bdcfd381e81f5aa5552630cc21c4dcff870d98648b930bedd9b7",
+      "generatedAt": "2026-12-02T03:12:06.488Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 825
     },
     "kaufland/CZ3610": {
-      "path": "catalogs/kaufland/CZ3610/0cf47d480a7ba288b3ce4a4d2f7e0d88d2aa93d60d5c5c2c140a6afa3f49d263.json",
-      "catalogVersion": "0cf47d480a7ba288b3ce4a4d2f7e0d88d2aa93d60d5c5c2c140a6afa3f49d263",
-      "generatedAt": "2026-12-01T17:43:00.316Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3610/2874b6ff68a8ba966fb02b0dded2f2d28384c3641f2a7dfa706f8c31ed879226.json",
+      "catalogVersion": "2874b6ff68a8ba966fb02b0dded2f2d28384c3641f2a7dfa706f8c31ed879226",
+      "generatedAt": "2026-12-02T03:12:11.726Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1513
+      "count": 825
     },
     "kaufland/CZ4150": {
-      "path": "catalogs/kaufland/CZ4150/589e442a2e140aa5a58276ef91ce642446be66b840651e832dce8fd8978853cc.json",
-      "catalogVersion": "589e442a2e140aa5a58276ef91ce642446be66b840651e832dce8fd8978853cc",
-      "generatedAt": "2026-12-01T12:13:56.634Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4150/a9101db54df43bb268df5e2495e8213f1cf18bc818b8deed64f57303637e35c0.json",
+      "catalogVersion": "a9101db54df43bb268df5e2495e8213f1cf18bc818b8deed64f57303637e35c0",
+      "generatedAt": "2026-12-02T03:12:09.213Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1508
+      "count": 826
     },
     "kaufland/CZ2600": {
-      "path": "catalogs/kaufland/CZ2600/9e0ac9b13c0af82ec3d4acc694e4520aa15035a408f93f0aea67b406d0334ac4.json",
-      "catalogVersion": "9e0ac9b13c0af82ec3d4acc694e4520aa15035a408f93f0aea67b406d0334ac4",
-      "generatedAt": "2026-12-01T17:43:00.006Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2600/2d8cf02a17c795a8773394f14e758fe61607c8ecbdc34d5e68327f335eae8de2.json",
+      "catalogVersion": "2d8cf02a17c795a8773394f14e758fe61607c8ecbdc34d5e68327f335eae8de2",
+      "generatedAt": "2026-12-02T03:12:09.137Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1504
+      "count": 828
     },
     "kaufland/CZ2400": {
-      "path": "catalogs/kaufland/CZ2400/1c98be1809a3f632eb991e311259ee52687751eb378923479dd52574c0120ccb.json",
-      "catalogVersion": "1c98be1809a3f632eb991e311259ee52687751eb378923479dd52574c0120ccb",
-      "generatedAt": "2026-12-01T16:39:43.157Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2400/b69f087d0925f90650c8517a802081ec2b5bf4e950d391bf1988ab82f4c7d668.json",
+      "catalogVersion": "b69f087d0925f90650c8517a802081ec2b5bf4e950d391bf1988ab82f4c7d668",
+      "generatedAt": "2026-12-02T03:12:09.799Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1508
+      "count": 825
     },
     "kaufland/CZ3400": {
-      "path": "catalogs/kaufland/CZ3400/91738774a5d4bcb5ed4fa2bc98f400e4e72f0385f6dddab1e79bc935ea4eb7ce.json",
-      "catalogVersion": "91738774a5d4bcb5ed4fa2bc98f400e4e72f0385f6dddab1e79bc935ea4eb7ce",
-      "generatedAt": "2026-12-01T17:43:01.246Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3400/198e829d167d24ce76b36a6858e7c15f9f4241bcd85bce80cedca68972fcdf24.json",
+      "catalogVersion": "198e829d167d24ce76b36a6858e7c15f9f4241bcd85bce80cedca68972fcdf24",
+      "generatedAt": "2026-12-02T03:12:14.281Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1510
+      "count": 828
     },
     "kaufland/CZ3650": {
-      "path": "catalogs/kaufland/CZ3650/34d26225affe4ececa0f0378a035757241d71edd0ab8e0614d99496407c4a113.json",
-      "catalogVersion": "34d26225affe4ececa0f0378a035757241d71edd0ab8e0614d99496407c4a113",
-      "generatedAt": "2026-12-01T12:13:59.728Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3650/1b1b0e0eee99886ca899ae898e07056563fa5738bd84878ee72decfca0f23d71.json",
+      "catalogVersion": "1b1b0e0eee99886ca899ae898e07056563fa5738bd84878ee72decfca0f23d71",
+      "generatedAt": "2026-12-02T03:12:11.648Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1517
+      "count": 828
     },
     "kaufland/CZ2450": {
-      "path": "catalogs/kaufland/CZ2450/2e9eb11f656c41bb4b638385653d0c0951699bab62d966403c5d323725f33c7f.json",
-      "catalogVersion": "2e9eb11f656c41bb4b638385653d0c0951699bab62d966403c5d323725f33c7f",
-      "generatedAt": "2026-12-01T12:14:00.786Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2450/c09f0528e1b5e76161cb0f86ae05ee19bb2fe00f63603d2fcada464267bb9525.json",
+      "catalogVersion": "c09f0528e1b5e76161cb0f86ae05ee19bb2fe00f63603d2fcada464267bb9525",
+      "generatedAt": "2026-12-02T03:12:14.604Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1514
+      "count": 828
     },
     "kaufland/CZ2700": {
-      "path": "catalogs/kaufland/CZ2700/7db3d2b4d34a5715a510bbd9ede51f383fcab323607de9d6a9ae5f5929aeb740.json",
-      "catalogVersion": "7db3d2b4d34a5715a510bbd9ede51f383fcab323607de9d6a9ae5f5929aeb740",
-      "generatedAt": "2026-12-01T12:14:00.099Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2700/e68b87e85dd81b2153b2594082b6a43c4804af8920fe3cf54327b960653a226f.json",
+      "catalogVersion": "e68b87e85dd81b2153b2594082b6a43c4804af8920fe3cf54327b960653a226f",
+      "generatedAt": "2026-12-02T03:12:13.966Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 828
     },
     "kaufland/CZ4400": {
-      "path": "catalogs/kaufland/CZ4400/f1f8cd1877e41aa79cf8a02519ab39699c13a78db2ccfb30b6d4adfff1dd840c.json",
-      "catalogVersion": "f1f8cd1877e41aa79cf8a02519ab39699c13a78db2ccfb30b6d4adfff1dd840c",
-      "generatedAt": "2026-12-01T12:14:04.245Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4400/5af1812df4fbd5313ae2cdf6983cc02cb5083449de0cd248e7a508844878c025.json",
+      "catalogVersion": "5af1812df4fbd5313ae2cdf6983cc02cb5083449de0cd248e7a508844878c025",
+      "generatedAt": "2026-12-02T03:12:14.871Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 828
     },
     "kaufland/CZ1450": {
-      "path": "catalogs/kaufland/CZ1450/21240f413515193973bb8bb30c1cb41598494445464c90538ebf6732dd9562d5.json",
-      "catalogVersion": "21240f413515193973bb8bb30c1cb41598494445464c90538ebf6732dd9562d5",
-      "generatedAt": "2026-12-01T16:39:45.802Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1450/d8737c63c37e410074bcd72c6397c409728f10b1910538789256e011e8838222.json",
+      "catalogVersion": "d8737c63c37e410074bcd72c6397c409728f10b1910538789256e011e8838222",
+      "generatedAt": "2026-12-02T03:12:17.353Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1510
+      "count": 825
     },
     "kaufland/CZ2250": {
-      "path": "catalogs/kaufland/CZ2250/06d4619e2cc71e451956f228dadb13df37fbd7e575052aef8095dd688bf85911.json",
-      "catalogVersion": "06d4619e2cc71e451956f228dadb13df37fbd7e575052aef8095dd688bf85911",
-      "generatedAt": "2026-12-01T17:43:02.269Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2250/c49ac4ccde0170dddb7573a51f07e7b69b602ff56365e553041fb2c96283fa3d.json",
+      "catalogVersion": "c49ac4ccde0170dddb7573a51f07e7b69b602ff56365e553041fb2c96283fa3d",
+      "generatedAt": "2026-12-02T03:12:14.817Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1514
+      "count": 826
     },
     "kaufland/CZ4100": {
-      "path": "catalogs/kaufland/CZ4100/539f4f887eb3805b55280357d7461ebb63f48f6ec0ec6fedd745abcd8f6c5566.json",
-      "catalogVersion": "539f4f887eb3805b55280357d7461ebb63f48f6ec0ec6fedd745abcd8f6c5566",
-      "generatedAt": "2026-12-01T17:43:02.397Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4100/bb54d7a72abc77acddcf894c0d905d3f34ec5843947038e4a08e6ce174413baf.json",
+      "catalogVersion": "bb54d7a72abc77acddcf894c0d905d3f34ec5843947038e4a08e6ce174413baf",
+      "generatedAt": "2026-12-02T03:12:16.599Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1495
+      "count": 822
     },
     "kaufland/CZ4650": {
-      "path": "catalogs/kaufland/CZ4650/bdcfa427e007be988ce24c3fdb18337993e5ce76e96f2ff3b53facac59f964e5.json",
-      "catalogVersion": "bdcfa427e007be988ce24c3fdb18337993e5ce76e96f2ff3b53facac59f964e5",
-      "generatedAt": "2026-12-01T17:43:03.430Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4650/96143b391fe2d6cc46db8f26234cc623ca6c624f2580b01de714f00a43081890.json",
+      "catalogVersion": "96143b391fe2d6cc46db8f26234cc623ca6c624f2580b01de714f00a43081890",
+      "generatedAt": "2026-12-02T03:12:19.299Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1509
+      "count": 828
     },
     "kaufland/CZ2350": {
-      "path": "catalogs/kaufland/CZ2350/651a3108863e5e0bd68e4e2dded716424af167940486529cd55ca0e3ed369f39.json",
-      "catalogVersion": "651a3108863e5e0bd68e4e2dded716424af167940486529cd55ca0e3ed369f39",
-      "generatedAt": "2026-12-01T17:43:03.667Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2350/78cc7385f532446c92df0316761f9284d9ccf9842a9e6c95372fc84a0e5288d2.json",
+      "catalogVersion": "78cc7385f532446c92df0316761f9284d9ccf9842a9e6c95372fc84a0e5288d2",
+      "generatedAt": "2026-12-02T03:12:17.476Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1509
+      "count": 826
     },
     "kaufland/CZ2010": {
-      "path": "catalogs/kaufland/CZ2010/797d138156b9ecdf4c4a61e8f6aef26bdb1ed14368c88e9110bb2e9e9f99a63a.json",
-      "catalogVersion": "797d138156b9ecdf4c4a61e8f6aef26bdb1ed14368c88e9110bb2e9e9f99a63a",
-      "generatedAt": "2026-12-01T17:43:07.027Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2010/51a70c99832cdb3e80dd922c80f8242c9ad1e30e43609afdddc25c3acd31cc53.json",
+      "catalogVersion": "51a70c99832cdb3e80dd922c80f8242c9ad1e30e43609afdddc25c3acd31cc53",
+      "generatedAt": "2026-12-02T03:12:20.169Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1515
+      "count": 825
     },
     "kaufland/CZ2900": {
-      "path": "catalogs/kaufland/CZ2900/bf320ef00305169bc2cab8875a34d5072b31e4f61db03c50a3aec891be07b09d.json",
-      "catalogVersion": "bf320ef00305169bc2cab8875a34d5072b31e4f61db03c50a3aec891be07b09d",
-      "generatedAt": "2026-12-01T16:39:47.147Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2900/2bbaf6e3bd79d61e600e258247495f1f323c068d2d6f8de49542d948790d5b67.json",
+      "catalogVersion": "2bbaf6e3bd79d61e600e258247495f1f323c068d2d6f8de49542d948790d5b67",
+      "generatedAt": "2026-12-02T03:12:21.884Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1517
+      "count": 826
     },
     "kaufland/CZ6510": {
-      "path": "catalogs/kaufland/CZ6510/70b0f5287a2d560bdbc74b336668f93d7077df298ff260c0582e09cea67b50a8.json",
-      "catalogVersion": "70b0f5287a2d560bdbc74b336668f93d7077df298ff260c0582e09cea67b50a8",
-      "generatedAt": "2026-12-01T16:39:50.574Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6510/c81b81dff6541878cc03b23cb13b8858d8ebfb6b094e20f672e87c10126a8bf2.json",
+      "catalogVersion": "c81b81dff6541878cc03b23cb13b8858d8ebfb6b094e20f672e87c10126a8bf2",
+      "generatedAt": "2026-12-02T03:12:25.025Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1506
+      "count": 826
     },
     "kaufland/CZ4610": {
-      "path": "catalogs/kaufland/CZ4610/254b1b783df4cb30a0e142710da179c8abd063c5baabe316d6a644ed71761129.json",
-      "catalogVersion": "254b1b783df4cb30a0e142710da179c8abd063c5baabe316d6a644ed71761129",
-      "generatedAt": "2026-12-01T12:14:07.199Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4610/f79d2579608d5fa8d71b44efd55c5d7171d6cb2a4dc0cedf492f016c47b28097.json",
+      "catalogVersion": "f79d2579608d5fa8d71b44efd55c5d7171d6cb2a4dc0cedf492f016c47b28097",
+      "generatedAt": "2026-12-02T03:12:22.090Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1499
+      "count": 825
     },
     "kaufland/CZ7600": {
-      "path": "catalogs/kaufland/CZ7600/175a9a9421b148166c5d1570c983a9f5fd803898d57272cca43fe216f8759813.json",
-      "catalogVersion": "175a9a9421b148166c5d1570c983a9f5fd803898d57272cca43fe216f8759813",
-      "generatedAt": "2026-12-01T17:43:08.179Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ7600/24f2a065b1d7a6e868da0f6d204198bf611c3e15e739ae32043e967f128dedd8.json",
+      "catalogVersion": "24f2a065b1d7a6e868da0f6d204198bf611c3e15e739ae32043e967f128dedd8",
+      "generatedAt": "2026-12-02T03:12:22.934Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1521
+      "count": 826
     },
     "kaufland/CZ7500": {
-      "path": "catalogs/kaufland/CZ7500/9cf7b7390ed338c422f0179f8c7568fb3e6b465cb408ffbe339a937bc5c1095b.json",
-      "catalogVersion": "9cf7b7390ed338c422f0179f8c7568fb3e6b465cb408ffbe339a937bc5c1095b",
-      "generatedAt": "2026-12-01T17:43:09.318Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ7500/cc1ee9b392993d7de274d7b53337f2a016a94f90ab08a5784026f99ad7250cf1.json",
+      "catalogVersion": "cc1ee9b392993d7de274d7b53337f2a016a94f90ab08a5784026f99ad7250cf1",
+      "generatedAt": "2026-12-02T03:12:27.529Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 828
     },
     "kaufland/CZ1750": {
-      "path": "catalogs/kaufland/CZ1750/5e9881c82cefdd8d1109b61e2d9ae383120bb605ee4b06cc564853d6b26d1088.json",
-      "catalogVersion": "5e9881c82cefdd8d1109b61e2d9ae383120bb605ee4b06cc564853d6b26d1088",
-      "generatedAt": "2026-12-01T12:14:10.579Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1750/b042d7a36a9f81909b56d8a887da116081a66ca6f0b43faaada5a18ec60d2022.json",
+      "catalogVersion": "b042d7a36a9f81909b56d8a887da116081a66ca6f0b43faaada5a18ec60d2022",
+      "generatedAt": "2026-12-02T03:12:24.580Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 828
     },
     "kaufland/CZ6910": {
-      "path": "catalogs/kaufland/CZ6910/2a8580ed3204b19e47f565cbcd62bfc38ec11c54c69f14d5dec023d49b55bbba.json",
-      "catalogVersion": "2a8580ed3204b19e47f565cbcd62bfc38ec11c54c69f14d5dec023d49b55bbba",
-      "generatedAt": "2026-12-01T12:14:13.060Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6910/306bd691fc00ddb10a829de88d6e99d764fec3d20ec25f9b15627a3d1c32b135.json",
+      "catalogVersion": "306bd691fc00ddb10a829de88d6e99d764fec3d20ec25f9b15627a3d1c32b135",
+      "generatedAt": "2026-12-02T03:12:27.676Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1512
+      "count": 828
     },
     "kaufland/CZ5850": {
-      "path": "catalogs/kaufland/CZ5850/db6fb488357d454bc178427631895d167c6207ed05506db796f0703897f99909.json",
-      "catalogVersion": "db6fb488357d454bc178427631895d167c6207ed05506db796f0703897f99909",
-      "generatedAt": "2026-12-01T17:43:09.201Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5850/7eb7faeef1405383c3c46327558f4d5907045b6ebc4db8599bea1ac5633c3a67.json",
+      "catalogVersion": "7eb7faeef1405383c3c46327558f4d5907045b6ebc4db8599bea1ac5633c3a67",
+      "generatedAt": "2026-12-02T03:12:27.728Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1513
+      "count": 825
     },
     "kaufland/CZ1550": {
-      "path": "catalogs/kaufland/CZ1550/ac813b781bf03efd3cdd3f7e693e322a19d15ebebbf5f80d21e35b3ad5362f51.json",
-      "catalogVersion": "ac813b781bf03efd3cdd3f7e693e322a19d15ebebbf5f80d21e35b3ad5362f51",
-      "generatedAt": "2026-12-01T16:39:54.614Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ1550/6cc73273f2654a68a5c28a0c5132d59c1f49251c0ed962c0b0778e6409925d93.json",
+      "catalogVersion": "6cc73273f2654a68a5c28a0c5132d59c1f49251c0ed962c0b0778e6409925d93",
+      "generatedAt": "2026-12-02T03:12:27.998Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1510
+      "count": 825
     },
     "kaufland/CZ4900": {
-      "path": "catalogs/kaufland/CZ4900/3f646085bccfbf9881053778319bb1556a08f94d16867edd16c992ca029b1f38.json",
-      "catalogVersion": "3f646085bccfbf9881053778319bb1556a08f94d16867edd16c992ca029b1f38",
-      "generatedAt": "2026-12-01T17:43:10.283Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ4900/e4c495eff0e6f782738e5295061f7d32ec788e6594bab661c7589766309ddf2c.json",
+      "catalogVersion": "e4c495eff0e6f782738e5295061f7d32ec788e6594bab661c7589766309ddf2c",
+      "generatedAt": "2026-12-02T03:12:29.841Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1516
+      "count": 825
     },
     "kaufland/CZ5210": {
-      "path": "catalogs/kaufland/CZ5210/95371b79c6a1e0cb1c8a7fcb7ab39680f760b266f1480f5bc6df324ee3392392.json",
-      "catalogVersion": "95371b79c6a1e0cb1c8a7fcb7ab39680f760b266f1480f5bc6df324ee3392392",
-      "generatedAt": "2026-12-01T12:14:13.394Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ5210/43f3fe643754484fd0668382104d75951b1013cf1de13fb36bde06b0d4b53641.json",
+      "catalogVersion": "43f3fe643754484fd0668382104d75951b1013cf1de13fb36bde06b0d4b53641",
+      "generatedAt": "2026-12-02T03:12:27.951Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1510
+      "count": 825
     },
     "kaufland/CZ6210": {
-      "path": "catalogs/kaufland/CZ6210/fc7a5c977a74cd731102f8022ebee746ca33c7287d58f57b14d7d670e8abfb6a.json",
-      "catalogVersion": "fc7a5c977a74cd731102f8022ebee746ca33c7287d58f57b14d7d670e8abfb6a",
-      "generatedAt": "2026-12-01T17:43:11.132Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6210/733f1bcda94535e153e377557b03977d0bdfd79c262f46a9db1290826cd4d378.json",
+      "catalogVersion": "733f1bcda94535e153e377557b03977d0bdfd79c262f46a9db1290826cd4d378",
+      "generatedAt": "2026-12-02T03:12:30.218Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1518
+      "count": 828
     },
     "kaufland/CZ2000": {
-      "path": "catalogs/kaufland/CZ2000/67784e22ff49d71b5baeb250394aca7fc9e6dc5f8d304489cb80ba8b6aa42e96.json",
-      "catalogVersion": "67784e22ff49d71b5baeb250394aca7fc9e6dc5f8d304489cb80ba8b6aa42e96",
-      "generatedAt": "2026-12-01T12:14:19.456Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2000/b552dad03e343e1192c5aa083090c98dfea75e27b398fe5c935b2d61a03c0379.json",
+      "catalogVersion": "b552dad03e343e1192c5aa083090c98dfea75e27b398fe5c935b2d61a03c0379",
+      "generatedAt": "2026-12-02T03:12:31.922Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1503
+      "count": 827
     },
     "kaufland/CZ2510": {
-      "path": "catalogs/kaufland/CZ2510/0ea42fc383d55e482e08e99bf485475440ba73724b8735490d2df5ed42029bd2.json",
-      "catalogVersion": "0ea42fc383d55e482e08e99bf485475440ba73724b8735490d2df5ed42029bd2",
-      "generatedAt": "2026-12-01T16:39:58.183Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2510/1308b9cccfbdc9f390fb9667e96cee1dcb6fd131cd4495b1c1dfd2bbe477afcb.json",
+      "catalogVersion": "1308b9cccfbdc9f390fb9667e96cee1dcb6fd131cd4495b1c1dfd2bbe477afcb",
+      "generatedAt": "2026-12-02T03:12:32.580Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1513
+      "count": 826
     },
     "kaufland/CZ2800": {
-      "path": "catalogs/kaufland/CZ2800/14dffb5590cb8c324fb3fe33e8cb126929ec8538f6f3703dba852ddd4675e454.json",
-      "catalogVersion": "14dffb5590cb8c324fb3fe33e8cb126929ec8538f6f3703dba852ddd4675e454",
-      "generatedAt": "2026-12-01T17:43:16.297Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2800/3cb36b4d43927607e6b85d21e0a4b8cc13afed356be5c1e473d242ba3883641f.json",
+      "catalogVersion": "3cb36b4d43927607e6b85d21e0a4b8cc13afed356be5c1e473d242ba3883641f",
+      "generatedAt": "2026-12-02T03:12:32.962Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1516
+      "count": 825
     },
     "kaufland/CZ2810": {
-      "path": "catalogs/kaufland/CZ2810/8cb2fac09ed7dd4de8405ef79031dce559a363d3478ad9b7dfaf0eb65d78a5aa.json",
-      "catalogVersion": "8cb2fac09ed7dd4de8405ef79031dce559a363d3478ad9b7dfaf0eb65d78a5aa",
-      "generatedAt": "2026-12-01T12:14:19.783Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ2810/06fcac7b105c89f7a89b69baf000ec07f9b279f85702a75bd782f14c8917045d.json",
+      "catalogVersion": "06fcac7b105c89f7a89b69baf000ec07f9b279f85702a75bd782f14c8917045d",
+      "generatedAt": "2026-12-02T03:12:34.634Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 825
     },
     "kaufland/CZ3510": {
-      "path": "catalogs/kaufland/CZ3510/89fa2a5774d0c158352c192ad1a9d86fc1cffa131ea52e5988bcb5d5048c86d4.json",
-      "catalogVersion": "89fa2a5774d0c158352c192ad1a9d86fc1cffa131ea52e5988bcb5d5048c86d4",
-      "generatedAt": "2026-12-01T12:14:22.893Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ3510/d781afeea8a92e1302f3dabd7114baf1520bd0f80941cdf514c02ea7adf09d4d.json",
+      "catalogVersion": "d781afeea8a92e1302f3dabd7114baf1520bd0f80941cdf514c02ea7adf09d4d",
+      "generatedAt": "2026-12-02T03:12:35.272Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1511
+      "count": 828
     },
     "kaufland/CZ6000": {
-      "path": "catalogs/kaufland/CZ6000/c763e0c815a272d6ec18cdbf6f3afdb9d89cb20c0b86ebd23907d38cb0212384.json",
-      "catalogVersion": "c763e0c815a272d6ec18cdbf6f3afdb9d89cb20c0b86ebd23907d38cb0212384",
-      "generatedAt": "2026-12-01T17:43:17.816Z",
-      "validFrom": "2026-11-04",
+      "path": "catalogs/kaufland/CZ6000/fb896fb703e2f2cab36e683181a3d9405a872c314c84d2b2b55fcbbea3697480.json",
+      "catalogVersion": "fb896fb703e2f2cab36e683181a3d9405a872c314c84d2b2b55fcbbea3697480",
+      "generatedAt": "2026-12-02T03:12:37.677Z",
+      "validFrom": "2026-11-25",
       "validTo": "2026-12-26",
-      "count": 1509
+      "count": 825
     },
     "globus/praha-sterboholy": {
-      "path": "catalogs/globus/praha-sterboholy/8d9430bcdcbc9fdf577f7b41b0a6e0de882182b211c16ce767c0c035c3b5fa7f.json",
-      "catalogVersion": "8d9430bcdcbc9fdf577f7b41b0a6e0de882182b211c16ce767c0c035c3b5fa7f",
-      "generatedAt": "2026-12-01T16:43:22.771Z",
+      "path": "catalogs/globus/praha-sterboholy/f4971a4118843ded231560e408986de4b3d9a05bf0c66b6feb86ee19caa3e81d.json",
+      "catalogVersion": "f4971a4118843ded231560e408986de4b3d9a05bf0c66b6feb86ee19caa3e81d",
+      "generatedAt": "2026-12-02T03:14:47.772Z",
       "validFrom": "2026-09-29",
       "validTo": "2027-01-04",
-      "count": 1157
+      "count": 1143
     },
     "globus/praha-cakovice": {
-      "path": "catalogs/globus/praha-cakovice/7fbed7cede6275f68d4736208e8a122cce7de3a0c309b7db75a8611c7f1b9b6f.json",
-      "catalogVersion": "7fbed7cede6275f68d4736208e8a122cce7de3a0c309b7db75a8611c7f1b9b6f",
-      "generatedAt": "2026-12-01T17:44:39.907Z",
+      "path": "catalogs/globus/praha-cakovice/d9b65c7c229e6f022f08fd2c0a7d438d81e4275ee074ef267671f3f4818a4263.json",
+      "catalogVersion": "d9b65c7c229e6f022f08fd2c0a7d438d81e4275ee074ef267671f3f4818a4263",
+      "generatedAt": "2026-12-02T03:13:43.192Z",
       "validFrom": "2026-09-29",
       "validTo": "2027-01-04",
-      "count": 1529
+      "count": 1496
     },
     "globus/ceske-budejovice": {
-      "path": "catalogs/globus/ceske-budejovice/e42ed1ff587fd31a0b2f9a074a45b11fe0d15e2bce328017f5e343c904c0b25b.json",
-      "catalogVersion": "e42ed1ff587fd31a0b2f9a074a45b11fe0d15e2bce328017f5e343c904c0b25b",
-      "generatedAt": "2026-12-01T17:48:17.864Z",
+      "path": "catalogs/globus/ceske-budejovice/fc8a7b9296b2795fda4b817b408454130ed45c18a45408b7743df9b4eb082800.json",
+      "catalogVersion": "fc8a7b9296b2795fda4b817b408454130ed45c18a45408b7743df9b4eb082800",
+      "generatedAt": "2026-12-02T03:16:40.638Z",
       "validFrom": "2026-09-29",
       "validTo": "2027-01-04",
-      "count": 1546
+      "count": 1522
     },
     "globus/praha-zlicin": {
-      "path": "catalogs/globus/praha-zlicin/03e2c22ed8a6a0f63f2b7b327d2e9d8ee7390e0ad6bbb593363ca6ea9882202f.json",
-      "catalogVersion": "03e2c22ed8a6a0f63f2b7b327d2e9d8ee7390e0ad6bbb593363ca6ea9882202f",
-      "generatedAt": "2026-12-01T16:43:42.258Z",
+      "path": "catalogs/globus/praha-zlicin/d13f88fa260e6e0d7a9b719965fbdea58a2f3ae106740a66a4b6acbc38889b85.json",
+      "catalogVersion": "d13f88fa260e6e0d7a9b719965fbdea58a2f3ae106740a66a4b6acbc38889b85",
+      "generatedAt": "2026-12-02T03:15:12.472Z",
       "validFrom": "2026-09-29",
-      "validTo": "2027-01-04",
-      "count": 1544
-    },
-    "globus/chotikov": {
-      "path": "catalogs/globus/chotikov/3c5034eb06c936c940b9124a6d8d72a10fb2009a633476974e4cce2b19e3e7d6.json",
-      "catalogVersion": "3c5034eb06c936c940b9124a6d8d72a10fb2009a633476974e4cce2b19e3e7d6",
-      "generatedAt": "2026-12-01T17:48:17.986Z",
-      "validFrom": "2026-09-29",
-      "validTo": "2027-01-04",
-      "count": 1528
-    },
-    "globus/havirov": {
-      "path": "catalogs/globus/havirov/218fffab16945023323b84179ab9eba44018aab112801be74334b94ae772a851.json",
-      "catalogVersion": "218fffab16945023323b84179ab9eba44018aab112801be74334b94ae772a851",
-      "generatedAt": "2026-12-01T17:50:18.051Z",
-      "validFrom": "2026-09-27",
       "validTo": "2027-01-04",
       "count": 1514
     },
-    "globus/chomutov": {
-      "path": "catalogs/globus/chomutov/c2e4fcda2977df03731ff030c1b51cb42db17f490ab7997d883f5ad62959f00d.json",
-      "catalogVersion": "c2e4fcda2977df03731ff030c1b51cb42db17f490ab7997d883f5ad62959f00d",
-      "generatedAt": "2026-12-01T17:48:17.926Z",
+    "globus/chotikov": {
+      "path": "catalogs/globus/chotikov/83ee1991ef91aae1ed8fefc736dad88e239f406d1cd1d91b1725653e22fa9ae2.json",
+      "catalogVersion": "83ee1991ef91aae1ed8fefc736dad88e239f406d1cd1d91b1725653e22fa9ae2",
+      "generatedAt": "2026-12-02T03:16:44.456Z",
       "validFrom": "2026-09-29",
       "validTo": "2027-01-04",
-      "count": 1536
+      "count": 1495
+    },
+    "globus/havirov": {
+      "path": "catalogs/globus/havirov/d93011cbdd7ee9f4e71cfb5cec2f8dc5e9d348939746e3bb2a1ba0785fa046cf.json",
+      "catalogVersion": "d93011cbdd7ee9f4e71cfb5cec2f8dc5e9d348939746e3bb2a1ba0785fa046cf",
+      "generatedAt": "2026-12-02T03:18:31.531Z",
+      "validFrom": "2026-09-27",
+      "validTo": "2027-01-04",
+      "count": 1494
+    },
+    "globus/chomutov": {
+      "path": "catalogs/globus/chomutov/f02e5806b96a676228f3c1a21aeb719e5adf480fd9c83ac93101eafd9ae47bd7.json",
+      "catalogVersion": "f02e5806b96a676228f3c1a21aeb719e5adf480fd9c83ac93101eafd9ae47bd7",
+      "generatedAt": "2026-12-02T03:16:50.616Z",
+      "validFrom": "2026-09-29",
+      "validTo": "2027-01-04",
+      "count": 1517
     },
     "globus/liberec": {
-      "path": "catalogs/globus/liberec/4044cf22c243701a9e39518434688b47bd1898a3868ffdc0d795eb4613ed76ba.json",
-      "catalogVersion": "4044cf22c243701a9e39518434688b47bd1898a3868ffdc0d795eb4613ed76ba",
-      "generatedAt": "2026-12-01T17:50:18.174Z",
+      "path": "catalogs/globus/liberec/bf8344679396c6b75f1c80e2e2dce6e63418c7e88f414bd8514f2bd84a414871.json",
+      "catalogVersion": "bf8344679396c6b75f1c80e2e2dce6e63418c7e88f414bd8514f2bd84a414871",
+      "generatedAt": "2026-12-02T03:18:30.075Z",
       "validFrom": "2026-09-29",
       "validTo": "2027-01-04",
-      "count": 1540
+      "count": 1488
     },
     "globus/olomouc": {
-      "path": "catalogs/globus/olomouc/ae17733d718194f249ac58fe1f3cc0f47c2d69cf0b96a68f8c6d929d0f9e2ccf.json",
-      "catalogVersion": "ae17733d718194f249ac58fe1f3cc0f47c2d69cf0b96a68f8c6d929d0f9e2ccf",
-      "generatedAt": "2026-12-01T17:52:18.241Z",
+      "path": "catalogs/globus/olomouc/8cf9d91d5783f99c41573b2799e5762d38a3a3af94e9ff7d6b13907323cd4ab9.json",
+      "catalogVersion": "8cf9d91d5783f99c41573b2799e5762d38a3a3af94e9ff7d6b13907323cd4ab9",
+      "generatedAt": "2026-12-02T03:20:12.972Z",
       "validFrom": "2026-09-29",
       "validTo": "2027-01-04",
-      "count": 1527
+      "count": 1508
     },
     "globus/jenisov": {
-      "path": "catalogs/globus/jenisov/0ba50bebd6a957a78534ad1bd9a35cd7e31db28468096adca099b217d497cde2.json",
-      "catalogVersion": "0ba50bebd6a957a78534ad1bd9a35cd7e31db28468096adca099b217d497cde2",
-      "generatedAt": "2026-12-01T17:50:18.113Z",
+      "path": "catalogs/globus/jenisov/235364cdff3ed557ab28d85feeeaa77baa9715276be601bbe162e6d48a2e60c1.json",
+      "catalogVersion": "235364cdff3ed557ab28d85feeeaa77baa9715276be601bbe162e6d48a2e60c1",
+      "generatedAt": "2026-12-02T03:18:24.110Z",
       "validFrom": "2026-09-29",
       "validTo": "2027-01-04",
-      "count": 1527
+      "count": 1495
     },
     "globus/pardubice": {
-      "path": "catalogs/globus/pardubice/96d9283bc54b24e5070d8cbec7c3a838b544744f8b7a98562c6ea56e8b091630.json",
-      "catalogVersion": "96d9283bc54b24e5070d8cbec7c3a838b544744f8b7a98562c6ea56e8b091630",
-      "generatedAt": "2026-12-01T16:51:05.323Z",
+      "path": "catalogs/globus/pardubice/03d4dd880f50f03f1233802053f9eae7d2ca2116884b05699a88b4722dd818cc.json",
+      "catalogVersion": "03d4dd880f50f03f1233802053f9eae7d2ca2116884b05699a88b4722dd818cc",
+      "generatedAt": "2026-12-02T03:21:45.546Z",
       "validFrom": "2026-09-29",
       "validTo": "2027-01-04",
-      "count": 1563
+      "count": 1516
     },
     "globus/ostrava": {
-      "path": "catalogs/globus/ostrava/978925854ffcfecc24786e3cbc84e0ec11db3e1e128a37afbb63f3404078bee2.json",
-      "catalogVersion": "978925854ffcfecc24786e3cbc84e0ec11db3e1e128a37afbb63f3404078bee2",
-      "generatedAt": "2026-12-01T17:52:18.379Z",
+      "path": "catalogs/globus/ostrava/d7f05be6fc0855ccd3ab7a2ca58596cba6024655fe4b5efbf8734ca74cd1c77b.json",
+      "catalogVersion": "d7f05be6fc0855ccd3ab7a2ca58596cba6024655fe4b5efbf8734ca74cd1c77b",
+      "generatedAt": "2026-12-02T03:20:02.881Z",
       "validFrom": "2026-09-29",
       "validTo": "2027-01-04",
-      "count": 1515
+      "count": 1499
     },
     "globus/opava": {
-      "path": "catalogs/globus/opava/690aabf6d297418f6b3e827b3f8207d9c545ad25da1af5c878a508dc5ba9771c.json",
-      "catalogVersion": "690aabf6d297418f6b3e827b3f8207d9c545ad25da1af5c878a508dc5ba9771c",
-      "generatedAt": "2026-12-01T17:52:18.322Z",
+      "path": "catalogs/globus/opava/04ea912bd922604bc68a20dbbe29c8a7d3a70be39b3139835981c3738debc3c4.json",
+      "catalogVersion": "04ea912bd922604bc68a20dbbe29c8a7d3a70be39b3139835981c3738debc3c4",
+      "generatedAt": "2026-12-02T03:20:07.280Z",
       "validFrom": "2026-09-29",
       "validTo": "2027-01-04",
-      "count": 1521
+      "count": 1487
     },
     "globus/trmice": {
-      "path": "catalogs/globus/trmice/8da4685f243c4643828dce045ccbc435ac4d2b50b8a4a2e43f7536fc1fd40f9c.json",
-      "catalogVersion": "8da4685f243c4643828dce045ccbc435ac4d2b50b8a4a2e43f7536fc1fd40f9c",
-      "generatedAt": "2026-12-01T16:51:00.641Z",
+      "path": "catalogs/globus/trmice/277de81e4ca14ea41c6afbf6911d579516da121a56d7571a8bdc8e6bd51b944f.json",
+      "catalogVersion": "277de81e4ca14ea41c6afbf6911d579516da121a56d7571a8bdc8e6bd51b944f",
+      "generatedAt": "2026-12-02T03:21:47.188Z",
       "validFrom": "2026-09-28",
       "validTo": "2027-01-04",
-      "count": 1522
+      "count": 1507
     }
   }
 }
