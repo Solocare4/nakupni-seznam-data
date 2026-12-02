@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nákupní seznam – ochrana soukromí</title>
+  <meta name="description" content="Zásady ochrany soukromí mobilní aplikace Nákupní seznam.">
+  <style>
+    :root { --bg: #f6f8f7; --card: #ffffff; --ink: #14231d; --muted: #5b6b64; --green: #1f8a5b; --line: #dfe7e3; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #0d1513; --card: #15201c; --ink: #e8f0ec; --muted: #9db0a7; --green: #5fd3a0; --line: #26352f; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+    h1 { font-size: 28px; line-height: 1.2; margin: 0 0 4px; }
+    .updated { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+    .intro { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 12px; padding: 14px 16px; margin-bottom: 20px; }
+    section { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 12px; }
+    h2 { font-size: 18px; margin: 0 0 6px; }
+    p { margin: 0; }
+    a { color: var(--green); overflow-wrap: anywhere; }
+    footer { color: var(--muted); font-size: 14px; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Nákupní seznam – ochrana soukromí</h1>
+    <p class="updated">Platné od 2. prosince 2026</p>
+    <p class="intro">Tvoje seznamy a nastavení zůstávají v telefonu. Máš nad nimi kontrolu.</p>
+    <section>
+      <h2>Věrnostní karty a účtenky</h2>
+      <p>Kódy karet a fotografie účtenek ukládáme pouze v zařízení. Fotoaparát použijeme po tvém svolení ke skenování kódu nebo pořízení fotografie. Z galerie získáme jen vybrané snímky. Archiv nikam automaticky neodesíláme a není součástí zálohy nákupního seznamu. Záznamy lze obnovit z koše nebo trvale vymazat. Vymazání dat aplikace či prohlížeče odstraní i archiv. Odkazy na služby obchodů otevírají externí web s vlastními pravidly soukromí.</p>
+    </section>
+    <section>
+      <h2>Co se ukládá</h2>
+      <p>Nákupní položky, profilové jméno, nastavení, vybrané pobočky, oblíbené produkty, rozpočet, historie nákupů, hlídané ceny a historie hledání se ukládají v tomto zařízení. Výjimkou je nákupní seznam, který sám zapneš jako sdílený – viz Sdílený rodinný seznam. Veřejné katalogy slev stahuje aplikace také z GitHubu (GitHub, Inc.); poskytovatel při připojení zpracuje IP adresu a adresu požadovaného katalogu, případně katalogu vybrané pobočky. Nákupní seznam ani profilové jméno mu neposíláme.</p>
+    </section>
+    <section>
+      <h2>Sdílený rodinný seznam</h2>
+      <p>Sdílení je dobrovolné a zapíná se v Nastavení → Sdílený seznam. Poté se obsah sdíleného seznamu (názvy položek, množství, odškrtnutí, případná vlastní cena a označení konkrétního výrobku) ukládá ve službě Google Firebase (Google Ireland Ltd.) v datovém centru v EU, aby jej viděli ostatní členové. Aplikace k tomu vytvoří anonymní účet bez e-mailu, jména a hesla; ostatní členové vidí jen obsah seznamu. Seznam mohou číst a měnit jen jeho členové, pozvat lze pouze kódem s platností 7 dní. Profilové jméno, rozpočet, oblíbené, historie ani poloha se nesdílejí. Opuštěním seznamu přestanou do telefonu chodit změny ostatních. Zakladatel může sdílený seznam smazat ze serveru pro všechny v Nastavení → Sdílený seznam; smazání si lze vyžádat také na <a href="mailto:podpora.nakupniseznam@gmail.com">podpora.nakupniseznam@gmail.com</a>.</p>
+    </section>
+    <section>
+      <h2>Poloha</h2>
+      <p>Poloha se načte jen po stisknutí volby pro vyhledání nejbližší prodejny. Použije se v telefonu k výpočtu vzdálenosti. Neukládáme ji a neposíláme ji provozovateli aplikace. Přístup lze kdykoli odebrat v nastavení telefonu.</p>
+    </section>
+    <section>
+      <h2>Nabídky a fotografie</h2>
+      <p>Aplikace stahuje veřejné nabídky a fotografie z webů obchodních řetězců. Daný web obdrží technické údaje, například IP adresu, a při načítání místní nabídky také označení vybrané prodejny. Nákupní seznam, profilové jméno ani souřadnice z telefonu se k požadavkům nepřipojují. Po otevření externího letáku platí také pravidla soukromí příslušného webu.</p>
+    </section>
+    <section>
+      <h2>Oznámení</h2>
+      <p>Oznámení jsou volitelná. Slouží k upozornění na nové nabídky a dosažení hlídané ceny a vytvářejí se místně v zařízení. Aplikace nepoužívá oznámení pro reklamu.</p>
+    </section>
+    <section>
+      <h2>Sdílení a záloha</h2>
+      <p>Seznam nebo zálohu odešle aplikace pouze tehdy, když uživatel sám zvolí Sdílet a vybere cílovou aplikaci. Za další zpracování pak odpovídá zvolená služba. Zálohu lze také zkopírovat a později obnovit.</p>
+    </section>
+    <section>
+      <h2>Hlášení chyby a kontaktování podpory</h2>
+      <p>Po stisknutí Odeslat hlášení se tvůj popis problému, případné kroky k zopakování a volitelně verze aplikace a systému odešlou službě Formspree, která zajistí předání na <a href="mailto:podpora.nakupniseznam@gmail.com">podpora.nakupniseznam@gmail.com</a>. Služba také zpracuje technické údaje připojení včetně IP adresy. Provozovatel zprávu použije k řešení chyby. Nákupní seznam, profil, polohu ani vybrané prodejny automaticky nepřikládáme. Přenos proběhne až na tvůj pokyn. Při ručním sdílení e-mailem se předají také údaje podle zvolené poštovní služby.</p>
+    </section>
+    <section>
+      <h2>Reklamy a analytika</h2>
+      <p>Aplikace neobsahuje reklamy ani nástroje pro sledování reklamního chování. Dobrovolně odeslaná hlášení používáme k opravám chyb. Osobní údaje neprodáváme.</p>
+    </section>
+    <section>
+      <h2>Zkušební doba a placené odemčení</h2>
+      <p>Zkušební doba začíná na tvůj pokyn a trvá 7 dní. Její začátek a poslední ověření ukládáme v telefonu. Zkouška se automaticky nemění na placený nákup. Jednorázové odemčení zpracovává přímo Google Play. Aplikace od Google Play načítá produkt, cenu a stav vlastnictví nákupu, včetně identifikátoru produktu a nákupního tokenu, aby mohla odemknout Premium, potvrdit transakci a obnovit nákup. Tyto údaje neposíláme jiné platební službě ani na vlastní server. Nákupní seznam, profilové jméno ani souřadnice nejsou součástí platebního požadavku. Údaje o platební kartě aplikace ani její provozovatel nezískává. Google uchovává záznamy nákupů podle svých pravidel; odstranění aplikace je nesmaže. Další informace: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+    </section>
+    <section>
+      <h2>Smazání údajů</h2>
+      <p>Jednotlivé položky lze odstranit přímo v aplikaci. Všechna místní data lze odstranit odinstalováním aplikace nebo vymazáním jejích dat v nastavení telefonu. Sdílený seznam smaže ze serveru jeho zakladatel v Nastavení → Sdílený seznam; ostatní členové jej mohou opustit. Smazání anonymního účtu a všech údajů sdíleného seznamu ze serveru provedeme také na žádost zaslanou na <a href="mailto:podpora.nakupniseznam@gmail.com">podpora.nakupniseznam@gmail.com</a>, a to do 30 dnů.</p>
+    </section>
+    <section>
+      <h2>Provozovatel a kontakt</h2>
+      <p>Provozovatel aplikace: Jan Macháček<br><a href="mailto:podpora.nakupniseznam@gmail.com">podpora.nakupniseznam@gmail.com</a></p>
+      <p style="margin-top:8px">Na tuto adresu lze poslat dotazy k aplikaci i ochraně soukromí. Při významné změně zpracování údajů aktualizujeme toto znění a datum účinnosti.</p>
+    </section>
+    <footer>Stejné znění najdeš v aplikaci v Nastavení → Data a soukromí → Ochrana soukromí.</footer>
+  </main>
+</body>
+</html>
