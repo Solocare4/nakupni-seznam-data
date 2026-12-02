@@ -2352,6 +2352,7 @@ async function processPage(
 
     offers,
     rejected,
+    validity: pageValidity,
 
     stats: {
       titles:
@@ -2424,36 +2425,39 @@ function deduplicate(
 // Products priced "per kg", "per piece" or without a printed unit price cannot
 // be proven by arithmetic. The page's vector layer positions every title and
 // price; penny-layout.cjs pairs them, calibrated on this page's proven offers.
-async function addLayoutOffers(root, pageNumber, result) {
-  result.stats.layoutResolved = 0;
-  try {
-    const svg = await fetchText(new URL(`files/assets/common/page-vectorlayers/${String(pageNumber).padStart(4, '0')}.svg`, root).href);
-    const pageUrl = new URL(`${pageNumber}/`, root).href;
-    const added = pennyLayout.layoutOffers(result, svg, item => ({
-      id: makeId(item.name, item.price, item.validFrom, item.validTo),
-      retailer: 'Penny',
-      name: item.name,
-      price: item.price,
-      currency: 'CZK',
-      packageText: item.packageText,
-      unitPriceText: item.unitPriceText,
-      validFrom: item.validFrom,
-      validTo: item.validTo,
-      sourceUrl: pageUrl,
-      page: pageNumber,
-      verification: 'layout-calibrated',
-    }));
-    result.offers.push(...added);
-    result.stats.layoutResolved = added.length;
-    for (const rejected of result.rejected ?? []) {
-      if (rejected.resolvedBy !== 'layout-calibrated') continue;
-      if (rejected.reason === 'package-or-unit-price') result.stats.unresolved--;
-      else if (rejected.reason === 'unmatched-price') result.stats.suspicious--;
-    }
-  } catch (error) {
-    // The vector layer is an optional second source; the page keeps its proven offers.
-    console.warn(`Strana ${pageNumber}: vektorová vrstva nedostupná (${error instanceof Error ? error.message : error})`);
+async function addLayoutOffers(root, pages, allOffers) {
+  for (const page of pages) {
+    page.stats.layoutResolved = 0;
+    try { page.svg = await fetchText(new URL(`files/assets/common/page-vectorlayers/${String(page.pageNumber).padStart(4, '0')}.svg`, root).href); }
+    catch (error) { console.warn(`Strana ${page.pageNumber}: vektorová vrstva nedostupná (${error instanceof Error ? error.message : error})`); }
   }
+  const result = pennyLayout.layoutPublication(pages, item => ({
+    id: makeId(item.name, item.price, item.validFrom, item.validTo),
+    retailer: 'Penny',
+    name: item.name,
+    price: item.price,
+    currency: 'CZK',
+    packageText: item.packageText,
+    unitPriceText: item.unitPriceText,
+    validFrom: item.validFrom,
+    validTo: item.validTo,
+    sourceUrl: new URL(`${item.page}/`, root).href,
+    page: item.page,
+    verification: item.verification,
+  }));
+  for (const offer of result.removed) { const index = allOffers.indexOf(offer); if (index >= 0) allOffers.splice(index, 1); }
+  allOffers.push(...result.added);
+  for (const page of pages) {
+    delete page.svg; delete page.layout; delete page.calibrated;
+    for (const rejected of page.rejected ?? []) {
+      if (!rejected.resolvedBy) continue;
+      page.stats.layoutResolved++;
+      if (rejected.reason === 'package-or-unit-price') page.stats.unresolved--;
+      else if (rejected.reason === 'unmatched-price') page.stats.suspicious--;
+    }
+    page.stats.layoutConflicts = (page.rejected ?? []).filter(rejected => rejected.reason === 'layout-conflict').length;
+  }
+  console.log(`Rozvržení ${root}: +${result.added.length} (důvěryhodné strany ${result.trustedPages}, převzaté posuny ${result.borrowedPages}), vyřazeno pro rozpor ${result.removed.length}`);
 }
 
 async function main() {
@@ -2498,7 +2502,6 @@ async function main() {
 
           if (!result) throw new Error(`Chybí stránka ${pageNumber} z ${lastPage}; neúplný PENNY katalog nebyl uložen.`);
 
-          await addLayoutOffers(root, pageNumber, result);
 
           pageResults.push(
             result
@@ -2539,6 +2542,7 @@ async function main() {
           );
         }
       for (const page of pageResults.slice(pagesBefore)) page.root = root;
+      await addLayoutOffers(root, pageResults.slice(pagesBefore), allOffers);
       processed.push({ root, validFrom: globalValidity.validFrom, validTo: globalValidity.validTo, expectedPages: lastPage });
     } catch (error) {
       // The current weekly leaflet is mandatory; extra publications are best effort.

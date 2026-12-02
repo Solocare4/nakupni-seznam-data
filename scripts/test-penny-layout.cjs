@@ -68,3 +68,28 @@ assert.equal(page.rejected[2].resolvedBy, undefined, 'purchase conditions stay e
 const mixed = { ...page, offers: [...page.offers, { name: 'X', price: 1, validFrom: '2026-12-04', validTo: '2026-12-06' }] };
 assert.equal(L.layoutOffers(mixed, svg, item => item).length, 0, 'pages with several validity periods are skipped');
 console.log('OK: PENNY layout prices, page calibration, anchors, exact titles, packages and importer guard');
+
+// Whole publication: a trusted page lends its offsets to pages without proven offers,
+// and a proven offer that the layout prices differently is removed as contradicted.
+{
+  const pageSvg = tiles => `<svg:svg>${tiles.map(([title, price, kind, i]) => kind === 'A'
+    ? text(20, 700 - i * 150, 5.4, title) + text(140, 705 - i * 150, 20, `${price}Ǻ`)
+    : text(260, 700 - i * 150, 5.4, title) + text(262, 610 - i * 150, 20, `${price}Ǻ`)).join('')}</svg:svg>`;
+  const proven = (name, price) => ({ name, price, validFrom: '2026-12-02', validTo: '2026-12-08', verification: 'unit-price-arithmetic' });
+  const pages = [
+    { pageNumber: 1, svg, validity: { validFrom: '2026-12-02', validTo: '2026-12-08' }, offers: known.map(k => proven(k.name, k.price)), rejected: [{ name: 'BANÁNY', text: 'BANÁNY cena za 1 kg', reason: 'package-or-unit-price' }], stats: {} },
+    { pageNumber: 2, svg: pageSvg([['KACHNA', 79, 'A', 0], ['CIBULE', 12, 'A', 1], ['MRKEV', 9, 'A', 2], ['ZELÍ BÍLÉ', 14, 'B', 0], ['CELER', 19, 'B', 1]]), validity: { validFrom: '2026-12-02', validTo: '2026-12-08' }, offers: [proven('CIBULE', 89.9)],
+      rejected: ['KACHNA', 'MRKEV', 'ZELÍ BÍLÉ', 'CELER'].map(name => ({ name, text: `${name} cena za 1 kg`, reason: 'package-or-unit-price' })), stats: {} },
+  ];
+  const result = L.layoutPublication(pages, item => item);
+  const added = Object.fromEntries(result.added.map(o => [o.name, `${o.price}|${o.verification}`]));
+  assert.equal(added['BANÁNY'], '21.9|layout-calibrated');
+  assert.equal(added['KACHNA'], '79.9|layout-borrowed');
+  assert.equal(added['CELER'], '19.9|layout-borrowed');
+  assert.equal(result.removed.map(o => `${o.name} ${o.price}`).join(), 'CIBULE 89.9', 'arithmetic offer contradicted by the layout');
+  assert.ok(pages[1].rejected.some(r => r.reason === 'layout-conflict'));
+  // Without a trusted page nothing is borrowed.
+  const lonely = [{ ...pages[1], offers: [], rejected: [{ name: 'KACHNA', text: 'KACHNA cena za 1 kg', reason: 'package-or-unit-price' }] }];
+  assert.equal(L.layoutPublication(lonely, item => item).added.length, 0);
+  console.log('OK: PENNY publication layout – borrowed offsets, validity without offers, contradicted arithmetic removed');
+}

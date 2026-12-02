@@ -63,7 +63,7 @@ function prices(runs, minimumSize = 15) {
 /** Title lines: bold capitals at body size, grouped into blocks per tile. */
 function titleBlocks(runs) {
   const lines = runs
-    .filter(run => run.size >= 4.8 && run.size <= 9)
+    .filter(run => run.size >= 4.5 && run.size <= 9)
     .map(run => ({ text: run.text.join('').trim(), x: run.xs[0], y: run.y, size: run.size, end: run.xs[run.xs.length - 1] + run.size * 0.6 }))
     .filter(line => line.text);
   const isTitle = text => {
@@ -200,6 +200,7 @@ function calibratedPairs(layout, known, { minimumAnchors = 3, radius = Number(pr
   report.recovered = recovered;
   if (recovered < 2) return report;
   report.trusted = true;
+  report.offsets = anchors.map(anchor => ({ dx: anchor.dx, dy: anchor.dy }));
   const claimed = new Set(anchors.map(anchor => anchor.price));
   const anchored = new Set(anchors.map(anchor => anchor.block));
   const predicted = [];
@@ -291,3 +292,88 @@ function layoutOffers(page, svg, makeOffer) {
 
 module.exports.layoutPackage = layoutPackage;
 module.exports.layoutOffers = layoutOffers;
+
+/**
+ * Pages without proven offers (fresh meat, fruit, non-food) cannot calibrate
+ * themselves. Tile layouts repeat across a leaflet, so offsets learned on its
+ * trusted pages are borrowed. Stricter than calibratedPairs: every accepted
+ * price must be the only free price hit by the title, owned by no better
+ * fitting title, used once, and the page must pair most of its titles
+ * consistently; otherwise nothing is returned.
+ */
+function borrowedPairs(layout, offsets, { radius = 14, minimumPairs = 3, minimumShare = 0.6 } = {}) {
+  const { blocks, prices: priceList } = layout;
+  if (!offsets.length || !blocks.length) return [];
+  const fit = (block, price) => Math.min(...offsets.map(o => Math.hypot(block.x + o.dx - price.x, block.top + o.dy - price.y)));
+  const chosen = new Map();
+  for (const block of blocks) {
+    if (blocks.some(other => other !== block && sameTitle(other.title, block.title))) continue;
+    const hits = priceList.filter(price => fit(block, price) <= radius);
+    if (hits.length !== 1) continue;
+    const price = hits[0];
+    if (blocks.some(other => other !== block && fit(other, price) < fit(block, price))) continue;
+    chosen.set(block, price);
+  }
+  const uses = new Map();
+  for (const price of chosen.values()) uses.set(price, (uses.get(price) ?? 0) + 1);
+  const pairs = [...chosen].filter(([, price]) => uses.get(price) === 1).map(([block, price]) => ({ ...block, price: price.price }));
+  const titled = blocks.filter(block => !blocks.some(other => other !== block && sameTitle(other.title, block.title))).length;
+  return pairs.length >= minimumPairs && pairs.length / titled >= minimumShare ? pairs : [];
+}
+
+module.exports.borrowedPairs = borrowedPairs;
+
+const UNRESOLVED = ['package-or-unit-price', 'unmatched-price'];
+
+/**
+ * Layout pass over one whole publication. `pages` are importer page results
+ * ({ pageNumber, offers, rejected, validity, stats }) with their vector layer
+ * `svg`. Pass 1 calibrates every page on its proven offers and collects the
+ * offsets of trusted pages; pass 2 prices unresolved blocks — on trusted
+ * pages with their own calibration, elsewhere with the borrowed offsets.
+ * A proven offer the layout prices differently on a borrowed page is
+ * removed as contradicted (unit-price arithmetic can pair a pack with a
+ * neighbour's unit price).
+ */
+function layoutPublication(pages, makeOffer) {
+  for (const page of pages) {
+    page.layout = page.svg ? pageLayout(page.svg) : null;
+    const known = page.offers.filter(offer => offer.verification !== 'layout-calibrated' && offer.verification !== 'layout-borrowed');
+    page.calibrated = page.layout && known.length ? calibratedPairs(page.layout, known.map(offer => ({ name: offer.name, price: offer.price }))) : { trusted: false };
+  }
+  const offsets = pages.filter(page => page.calibrated.trusted).flatMap(page => page.calibrated.offsets);
+  const added = [], removed = [];
+  for (const page of pages) {
+    if (!page.layout) continue;
+    const validities = new Set(page.offers.map(offer => `${offer.validFrom}|${offer.validTo}`));
+    const validity = validities.size === 1 ? [...validities][0].split('|') : validities.size === 0 && page.validity ? [page.validity.validFrom, page.validity.validTo] : null;
+    if (!validity) continue;
+    const mode = page.calibrated.trusted ? 'layout-calibrated' : 'layout-borrowed';
+    const pairs = page.calibrated.trusted ? page.calibrated.pairs : borrowedPairs(page.layout, offsets);
+    if (!pairs.length) continue;
+    if (mode === 'layout-borrowed') {
+      for (const offer of [...page.offers]) {
+        const pair = pairs.filter(item => sameTitle(item.title, offer.name));
+        if (pair.length !== 1 || Math.abs(pair[0].price - offer.price) < 0.005) continue;
+        page.offers.splice(page.offers.indexOf(offer), 1);
+        page.rejected = [...(page.rejected ?? []), { name: offer.name, reason: 'layout-conflict', text: `arithmetic ${offer.price}, layout ${pair[0].price}` }];
+        removed.push(offer);
+      }
+    }
+    for (const rejected of page.rejected ?? []) {
+      if (!UNRESOLVED.includes(rejected.reason) || rejected.resolvedBy) continue;
+      if (page.offers.some(offer => sameTitle(offer.name, rejected.name))) continue;
+      const matches = pairs.filter(pair => sameTitle(pair.title, rejected.name));
+      if (matches.length !== 1) continue;
+      const pack = layoutPackage(rejected.text, rejected.name, matches[0].price);
+      if (!pack) continue;
+      const offer = makeOffer({ name: rejected.name, price: matches[0].price, ...pack, validFrom: validity[0], validTo: validity[1], page: page.pageNumber, verification: mode });
+      page.offers.push(offer);
+      added.push(offer);
+      rejected.resolvedBy = mode;
+    }
+  }
+  return { added, removed, trustedPages: pages.filter(page => page.calibrated.trusted).length, borrowedPages: pages.filter(page => !page.calibrated.trusted && page.offers.some(offer => offer.verification === 'layout-borrowed')).length };
+}
+
+module.exports.layoutPublication = layoutPublication;
