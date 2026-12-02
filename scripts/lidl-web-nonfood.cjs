@@ -79,13 +79,46 @@ function leafletPage(tile, pages) {
   return hits.length === 1 ? hits[0].number : null;
 }
 
+// Words describing who or how rather than what; they cannot identify a product.
+const GENERIC = new Set(['damsk', 'pansk', 'detsk', 'divci', 'chlap', 'unise', 'mater', 'velik', 'barev', 'ruzne', 'sezon', 'jemne', 'jemny', 'podil', 'stylo', 'moder']);
+const NEAR = 160; // points; a leaflet tile's title and price sit within this distance
+
+/**
+ * Leaflets often name a product differently than lidl.cz ("Celoroční
+ * přikrývka" vs "Prošívaná přikrývka"), and common prices appear on many
+ * pages. With text positions, a distinctive title word printed next to the
+ * exact price identifies the tile. Returns the page number or null.
+ */
+function nearbyPage(tile, pages) {
+  const price = tile.price.toFixed(2);
+  const stems = [...new Set(words(tile.title).map(stem))].filter(s => !GENERIC.has(s));
+  let best = null;
+  for (const page of pages) {
+    if (!Array.isArray(page.items)) continue;
+    const priceItems = page.items.filter(item => { const s = plain(item.str).replace(/\s/g, ''); return s === price || s === price.replace('.', ','); });
+    if (!priceItems.length) continue;
+    for (const item of page.items) {
+      if (!words(item.str).some(word => stems.includes(stem(word)))) continue;
+      for (const at of priceItems) {
+        const distance = Math.hypot(at.x - item.x, at.y - item.y);
+        if (distance <= NEAR && (!best || distance < best.distance)) best = { page: page.number, distance };
+      }
+    }
+  }
+  return best ? best.page : null;
+}
+
 /** Offers for tiles valid within the national non-food leaflet's period. */
 function webOffers(tiles, leaflet) {
-  const offers = [], rejected = [];
+  const offers = [], rejected = [], seen = new Set();
   for (const tile of tiles) {
+    // lidl.cz lists colour variants as separate tiles with the same title and price.
+    const variant = `${plain(tile.title)}|${tile.price}`;
+    if (seen.has(variant)) continue;
+    seen.add(variant);
     const range = tile.ranges.find(r => r.validFrom >= leaflet.validFrom && r.validTo <= leaflet.validTo);
     if (!range) continue;
-    const page = leafletPage(tile, leaflet.pages);
+    const page = leafletPage(tile, leaflet.pages) ?? nearbyPage(tile, leaflet.pages);
     if (!page) { rejected.push({ title: tile.title, price: tile.price, reason: 'not-in-leaflet' }); continue; }
     const key = crypto.createHash('sha1').update(`${tile.id}|${tile.title}`).digest('hex').slice(0, 14);
     offers.push({
@@ -114,4 +147,4 @@ function webOffers(tiles, leaflet) {
   return { offers, rejected };
 }
 
-module.exports = { parseTiles, crawlTiles, leafletPage, webOffers, words };
+module.exports = { parseTiles, crawlTiles, leafletPage, nearbyPage, webOffers, words };

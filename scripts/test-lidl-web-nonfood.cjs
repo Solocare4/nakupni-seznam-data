@@ -41,3 +41,20 @@ assert.ok(offer.id.startsWith('lidl-web-') && offer.productKey.startsWith('lidl-
 // Outside the leaflet period: not published.
 assert.equal(W.webOffers(tiles, { ...leaflet, validFrom: '2026-12-07', validTo: '2026-12-13' }).offers.length, 0);
 console.log('OK: Lidl non-food web tiles, in-store dates, leaflet verification and offer shape');
+
+// Leaflet wording differs from the web title: a distinctive word next to the price identifies it.
+{
+  const tile = { title: 'LIVARNO Prošívaná přikrývka, 140 x 200 cm', price: 299.9 };
+  const pages = [
+    { number: 3, text: 'Přikrývka 499.90', items: [{ str: 'Přikrývka', x: 10, y: 10 }, { str: '499.90', x: 50, y: 20 }, { str: '299.90', x: 900, y: 900 }] },
+    { number: 5, text: 'LIVARNO Celoroční přikrývka 299.90', items: [{ str: 'LIVARNO Celoroční přikrývka', x: 100, y: 400 }, { str: '299.90', x: 180, y: 320 }] },
+  ];
+  assert.equal(W.leafletPage(tile, pages), null, 'one shared word is not enough without positions');
+  assert.equal(W.nearbyPage(tile, pages), 5);
+  assert.equal(W.nearbyPage(tile, [{ ...pages[1], items: [{ str: 'Celoroční přikrývka', x: 0, y: 0 }, { str: '299.90', x: 400, y: 400 }] }]), null, 'too far apart');
+  assert.equal(W.nearbyPage({ title: 'ESMARA Dámský kardigan', price: 279.9 }, [{ number: 1, items: [{ str: 'Dámský svetr', x: 0, y: 0 }, { str: '279.90', x: 10, y: 10 }] }]), null, 'generic words do not identify a product');
+  const twin = { id: '9', title: 'LIVARNO Povlečení', price: 199.9, ranges: [{ validFrom: '2026-11-30', validTo: '2026-12-06' }], url: 'https://www.lidl.cz/p/x/p9' };
+  const result = W.webOffers([twin, { ...twin, id: '10' }], { validFrom: '2026-11-30', validTo: '2026-12-06', pdfUrl: 'https://assets.leaflets.schwarz/x.pdf', pages: [{ number: 2, text: 'LIVARNO povlečení 199.90', items: [{ str: 'povlečení', x: 0, y: 0 }, { str: '199.90', x: 5, y: 5 }] }] });
+  assert.equal(result.offers.length, 1, 'colour variants with the same title and price are one offer');
+  console.log('OK: Lidl leaflet proximity matching, generic words, distance limit and variant de-duplication');
+}

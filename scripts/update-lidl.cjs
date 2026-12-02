@@ -954,7 +954,12 @@ async function collectWebNonFood(flyers) {
     try {
       const pdf = await getPdfjsLib().getDocument({ data: await fetchBuffer(clean(leaflet.pdfUrl)), disableFontFace: true }).promise;
       const pages = [];
-      try { for (let number = 1; number <= pdf.numPages; number++) pages.push({ number, text: (await (await pdf.getPage(number)).getTextContent()).items.map((item) => item.str ?? '').join(' ') }); }
+      try {
+        for (let number = 1; number <= pdf.numPages; number++) {
+          const items = (await (await pdf.getPage(number)).getTextContent()).items.filter((item) => item.str?.trim());
+          pages.push({ number, text: items.map((item) => item.str).join(' '), items: items.map((item) => ({ str: item.str, x: item.transform[4], y: item.transform[5] })) });
+        }
+      }
       finally { await pdf.destroy(); }
       const result = web.webOffers(crawl.tiles, { validFrom: dateValue(leaflet, true), validTo: dateValue(leaflet, false), pdfUrl: clean(leaflet.pdfUrl), pages });
       offers.push(...result.offers);
