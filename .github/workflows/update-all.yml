@@ -42,7 +42,14 @@ jobs:
           git add public
           if ! git diff --cached --quiet; then
             git commit -m 'Update validated offer catalogs'
-            git push
+            for attempt in 1 2 3 4 5; do
+              if git push; then exit 0; fi
+              echo "Push rejected (attempt $attempt), rebasing on the latest main."
+              git fetch --depth=50 origin main
+              git rebase origin/main || { git rebase --abort; exit 1; }
+              sleep $((attempt * 10))
+            done
+            echo "Could not publish after 5 attempts."; exit 1
           fi
       # Fails only when the app would lack current offers for a retailer; other
       # source errors become warnings in the run summary.
