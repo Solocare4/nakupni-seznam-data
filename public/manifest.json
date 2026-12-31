@@ -42,28 +42,28 @@
       "count": 547
     },
     "albert": {
-      "path": "catalogs/albert/7f2d02bc73ad7872f326142d403e405ba7401e86173a0736b0d0f8580e056a29.json",
-      "catalogVersion": "7f2d02bc73ad7872f326142d403e405ba7401e86173a0736b0d0f8580e056a29",
-      "generatedAt": "2026-12-25T06:35:03.755Z",
+      "path": "catalogs/albert/98c584c8af14874e5d6b98420d3d07c761923b8b5a3c8600201524d284f79b0c.json",
+      "catalogVersion": "98c584c8af14874e5d6b98420d3d07c761923b8b5a3c8600201524d284f79b0c",
+      "generatedAt": "2026-12-31T06:59:34.413Z",
       "validFrom": "2026-11-11",
-      "validTo": "2027-01-03",
-      "count": 933
+      "validTo": "2027-01-19",
+      "count": 1492
     },
     "globus/brno": {
-      "path": "catalogs/globus/brno/f545ce1979dd0b6aec751564916e7d76a03130b3388ad132b0531c8bd2f7f1a9.json",
-      "catalogVersion": "f545ce1979dd0b6aec751564916e7d76a03130b3388ad132b0531c8bd2f7f1a9",
-      "generatedAt": "2026-12-30T06:58:28.750Z",
+      "path": "catalogs/globus/brno/1aa39ed17f9035b43616eae738cfe226c5a7f9e7dc7464bc25faf9f5a9d18387.json",
+      "catalogVersion": "1aa39ed17f9035b43616eae738cfe226c5a7f9e7dc7464bc25faf9f5a9d18387",
+      "generatedAt": "2026-12-31T06:58:27.788Z",
       "validFrom": "2026-10-06",
       "validTo": "2027-01-12",
       "count": 1242
     },
     "globus/cerny-most": {
-      "path": "catalogs/globus/cerny-most/41d69760870329c2354f28a6a610937a79fd7b7bc84757fc33398301c2af3edf.json",
-      "catalogVersion": "41d69760870329c2354f28a6a610937a79fd7b7bc84757fc33398301c2af3edf",
-      "generatedAt": "2026-12-30T06:58:07.079Z",
+      "path": "catalogs/globus/cerny-most/57537947ed2bf159dbfd14933d9cc8bc800d461e01a663ded01abcca18effcdf.json",
+      "catalogVersion": "57537947ed2bf159dbfd14933d9cc8bc800d461e01a663ded01abcca18effcdf",
+      "generatedAt": "2026-12-31T06:58:11.246Z",
       "validFrom": "2026-10-06",
       "validTo": "2027-01-12",
-      "count": 1176
+      "count": 1180
     },
     "kaufland/CZ2210": {
       "path": "catalogs/kaufland/CZ2210/92df5440e14b985d8a639a9e62bfcf5e2ac3199b53681a19b9d9b87a9375a8b4.json",
@@ -1266,9 +1266,9 @@
       "count": 1174
     },
     "globus/praha-zlicin": {
-      "path": "catalogs/globus/praha-zlicin/927d840078d77e165a82ee41915af7dd4428bfc38575462d613883acf36c0d3d.json",
-      "catalogVersion": "927d840078d77e165a82ee41915af7dd4428bfc38575462d613883acf36c0d3d",
-      "generatedAt": "2026-12-30T06:58:30.814Z",
+      "path": "catalogs/globus/praha-zlicin/c854c02bcf449069c2f6135d6059f3355aa78ccfce3c76127e1696c74d184606.json",
+      "catalogVersion": "c854c02bcf449069c2f6135d6059f3355aa78ccfce3c76127e1696c74d184606",
+      "generatedAt": "2026-12-31T06:58:28.765Z",
       "validFrom": "2026-10-06",
       "validTo": "2027-01-12",
       "count": 1179
@@ -1282,28 +1282,28 @@
       "count": 1185
     },
     "globus/havirov": {
-      "path": "catalogs/globus/havirov/d34394140f6953a2bf58174a9f4b16ee0a140690c2b0a710ebe66904023bcfc9.json",
-      "catalogVersion": "d34394140f6953a2bf58174a9f4b16ee0a140690c2b0a710ebe66904023bcfc9",
-      "generatedAt": "2026-12-30T06:59:30.770Z",
+      "path": "catalogs/globus/havirov/c513b828e981ab02ff78efdc49961eabbece62f0deb6ba87a8f23735444407eb.json",
+      "catalogVersion": "c513b828e981ab02ff78efdc49961eabbece62f0deb6ba87a8f23735444407eb",
+      "generatedAt": "2026-12-31T06:58:59.260Z",
       "validFrom": "2026-10-06",
       "validTo": "2027-01-12",
-      "count": 1198
+      "count": 1199
     },
     "globus/chomutov": {
-      "path": "catalogs/globus/chomutov/7225d2ecde8e9c91af03db38602b5f21815a5ed36f24293a3781bc6751f4f071.json",
-      "catalogVersion": "7225d2ecde8e9c91af03db38602b5f21815a5ed36f24293a3781bc6751f4f071",
-      "generatedAt": "2026-12-30T23:51:10.675Z",
+      "path": "catalogs/globus/chomutov/bce8618d0bca6884cc794fcb150c01c67039e2de27a6815629f6cad348a78adc.json",
+      "catalogVersion": "bce8618d0bca6884cc794fcb150c01c67039e2de27a6815629f6cad348a78adc",
+      "generatedAt": "2026-12-31T06:58:45.753Z",
       "validFrom": "2026-10-06",
       "validTo": "2027-01-12",
-      "count": 1215
+      "count": 1220
     },
     "globus/liberec": {
-      "path": "catalogs/globus/liberec/d3564d46f8b6d507ceb0f29e995a29c60609633d69684734bfcf4b5d8c5b1a17.json",
-      "catalogVersion": "d3564d46f8b6d507ceb0f29e995a29c60609633d69684734bfcf4b5d8c5b1a17",
-      "generatedAt": "2026-12-30T23:51:27.989Z",
+      "path": "catalogs/globus/liberec/43550776a44e2bd6e9f2adc75d3411d228a5977a589fc26e0ee924b4c03d54c0.json",
+      "catalogVersion": "43550776a44e2bd6e9f2adc75d3411d228a5977a589fc26e0ee924b4c03d54c0",
+      "generatedAt": "2026-12-31T06:59:00.494Z",
       "validFrom": "2026-10-06",
       "validTo": "2027-01-12",
-      "count": 1206
+      "count": 1209
     },
     "globus/olomouc": {
       "path": "catalogs/globus/olomouc/d1a7f8b408243ca88445a114130bd740c5cfe945ec285c9c721611292f8881af.json",
@@ -1330,28 +1330,28 @@
       "count": 1219
     },
     "globus/ostrava": {
-      "path": "catalogs/globus/ostrava/85acdb5251a73b23a9b543613d1a9ed84ba836f3546f825ae09dc23d7b8b0420.json",
-      "catalogVersion": "85acdb5251a73b23a9b543613d1a9ed84ba836f3546f825ae09dc23d7b8b0420",
-      "generatedAt": "2026-12-30T23:51:46.389Z",
+      "path": "catalogs/globus/ostrava/f59776ccf28e16ec7f69a3fecd500b89243414056b0aeef3df5401bc0ebc1403.json",
+      "catalogVersion": "f59776ccf28e16ec7f69a3fecd500b89243414056b0aeef3df5401bc0ebc1403",
+      "generatedAt": "2026-12-31T06:59:18.982Z",
       "validFrom": "2026-10-06",
       "validTo": "2027-01-12",
       "count": 1187
     },
     "globus/opava": {
-      "path": "catalogs/globus/opava/33a03d879f658a4143a43d92c73826bdfdcc9cc336022fbdc1d57ddca7b4525b.json",
-      "catalogVersion": "33a03d879f658a4143a43d92c73826bdfdcc9cc336022fbdc1d57ddca7b4525b",
-      "generatedAt": "2026-12-30T23:51:44.874Z",
+      "path": "catalogs/globus/opava/08daf5e193a277c75ec867566f371c8e43cae7ed20e9ee4e2d92a5aaa3a68a55.json",
+      "catalogVersion": "08daf5e193a277c75ec867566f371c8e43cae7ed20e9ee4e2d92a5aaa3a68a55",
+      "generatedAt": "2026-12-31T06:59:14.634Z",
       "validFrom": "2026-10-06",
       "validTo": "2027-01-12",
-      "count": 1194
+      "count": 1195
     },
     "globus/trmice": {
-      "path": "catalogs/globus/trmice/a9554cc5176c6b2c066e4f16e16646d66e46d1e8846cc1466b675f23f58437cf.json",
-      "catalogVersion": "a9554cc5176c6b2c066e4f16e16646d66e46d1e8846cc1466b675f23f58437cf",
-      "generatedAt": "2026-12-30T23:52:00.797Z",
+      "path": "catalogs/globus/trmice/b0ffec95e7a835e1c745735b63289e46ee46155e9529f8d1a0f14980f380cdb7.json",
+      "catalogVersion": "b0ffec95e7a835e1c745735b63289e46ee46155e9529f8d1a0f14980f380cdb7",
+      "generatedAt": "2026-12-31T06:59:33.848Z",
       "validFrom": "2026-10-06",
       "validTo": "2027-01-12",
-      "count": 1235
+      "count": 1239
     }
   }
 }
